@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Glow Biosthetic · Estética facial y corporal en El Ejido</title>
 <meta name="claude:search" content="Demo de la web de un centro de estética: negro café y oro champán, guirnaldas de luces que reaccionan al dedo, test para elegir tratamiento, mapa del cuerpo tocable, carta de precios con selección, tarjeta regalo personalizable y horario en vivo. Página de aterrizaje de belleza con reserva por WhatsApp.">
-<meta name="description" content="Johanna Hernández, esteticista en El Ejido: tratamientos faciales y corporales a tu medida, con aparatología avanzada y productos profesionales. Tu primera experiencia corporal a 50 € hasta el 6 de enero.">
+<meta name="description" content="Johanna Hernández, esteticista en El Ejido: tratamientos faciales y corporales para mujeres y hombres, con aparatología avanzada y productos profesionales. Tu primera experiencia corporal a 50 € hasta el 6 de enero.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Glow Biosthetic","image":"https://joaquinlupionlinares-blip.github.io/glow-biosthetic/media/johanna-pared-ancha.jpg","telephone":"+34722570586","address":{"@type":"PostalAddress","streetAddress":"Paseo de las Lomas, 114","postalCode":"04700","addressLocality":"El Ejido","addressRegion":"Almería","addressCountry":"ES"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"13:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"16:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"12:00"}]}</script>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#16100C">
 <meta property="og:title" content="Glow Biosthetic · El Ejido">
-<meta property="og:description" content="Johanna te cuida en persona. Primera experiencia corporal a 50 € hasta el 6 de enero.">
+<meta property="og:description" content="Johanna te cuida en persona: para ella, para él y en pareja. Primera experiencia corporal a 50 € hasta el 6 de enero.">
 <meta property="og:image" content="https://joaquinlupionlinares-blip.github.io/glow-biosthetic/media/johanna-pared-ancha.jpg">
 <meta property="og:url" content="https://joaquinlupionlinares-blip.github.io/glow-biosthetic/">
 <meta property="og:locale" content="es_ES">
@@ -728,6 +728,24 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
 .pest-demo a[aria-current]{color:var(--oro);background:rgba(217,184,119,.12)}
 .pest-demo a[aria-current]::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:2px;border-radius:2px;background:var(--oro)}
 
+/* bonos: hombre, parejas y trae a una amiga */
+.bonos{display:grid;gap:18px}
+@media(min-width:900px){.bonos{grid-template-columns:repeat(3,1fr);align-items:stretch}}
+.bono{position:relative;display:flex;flex-direction:column;background:var(--marfil-tarjeta);border:1px solid #e6d6bd;border-radius:24px;padding:28px 24px 24px;box-shadow:0 18px 40px rgba(80,55,30,.10);color:var(--tinta)}
+.bono.destacado{background:linear-gradient(160deg,#211812,#2E2219);color:var(--texto);border-color:rgba(217,184,119,.55);box-shadow:0 22px 50px rgba(40,25,10,.35)}
+.bono .b-ic{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--oro-metal);color:var(--cafe-noche);margin-bottom:16px;box-shadow:0 8px 20px rgba(184,145,79,.3)}
+.bono .b-ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.bono .b-tag{font:600 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--oro-marfil);margin:0 0 6px}
+.bono.destacado .b-tag{color:var(--oro)}
+.bono h3{font:500 30px/1.1 var(--serif);margin:0 0 12px}
+.bono .b-tx{margin:0 0 16px;color:#5a4535;font-size:16px;line-height:1.55}
+.bono.destacado .b-tx{color:var(--texto-2)}
+.bono ul{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-direction:column;gap:9px}
+.bono li{position:relative;padding-left:24px;font-size:15.5px}
+.bono li::before{content:"";position:absolute;left:3px;top:.48em;width:8px;height:8px;transform:rotate(45deg);background:var(--oro-metal)}
+.bono .b-pie{margin:auto 0 16px;font-size:13.5px;color:#7a6350}
+.bono.destacado .b-pie{color:var(--texto-2)}
+
 </style>
 </head>
 <body>
@@ -761,7 +779,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
   <div class="envoltura">
     <a class="logo" href="#inicio" aria-label="Glow Biosthetic, inicio"><img src="media/glow-biosthetic-dorado.png" alt="Glow Biosthetic" width="68" height="42"></a>
     <nav aria-label="Principal">
-      <a href="#oferta">Oferta</a><a href="#test">Tu tratamiento</a><a href="#johanna">Johanna</a><a href="#carta">Precios</a><a href="#regalo">Regala</a><a href="#visita">Te espero</a>
+      <a href="#oferta">Oferta</a><a href="#test">Tu tratamiento</a><a href="#johanna">Johanna</a><a href="#carta">Precios</a><a href="#bonos">Bonos</a><a href="#regalo">Regala</a><a href="#visita">Te espero</a>
     </nav>
     <a class="estado" href="#visita"><span class="punto"></span><span class="estado-t">Horario</span></a>
     <a class="btn oro pedir wa-gen" href="#" target="_blank" rel="noopener">Pedir cita</a>
@@ -778,6 +796,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
     <li><a href="#johanna"><b>III</b>Conoce a Johanna</a></li>
     <li><a href="#mapa"><b>IV</b>Tu cuerpo, tu rostro</a></li>
     <li><a href="#carta"><b>V</b>Precios</a></li>
+    <li><a href="#bonos"><b>VI</b>Bonos: él, pareja y amigas</a></li>
     <li><a href="#regalo"><b>VI</b>Regala Glow</a></li>
     <li><a href="#opiniones"><b>VII</b>Lo que dicen de mí</a></li>
     <li><a href="#visita"><b>VIII</b>Cómo llegar y horario</a></li>
@@ -811,7 +830,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
   </div>
   <div class="hero-txt envoltura">
     <p class="versal rev" data-navidad="Felices fiestas · Glow Biosthetic">Glow Biosthetic · El Ejido</p>
-    <h1 class="partir">¡Hola, hola, <em>guapa!</em></h1>
+    <h1 class="partir">¡Hola, <em>hola!</em></h1>
     <p class="entrada rev">Soy Johanna Hernández, esteticista formada en Colombia. Diseño cada tratamiento facial y corporal a tu medida, con aparatología de última generación y productos profesionales, para conseguir el mejor acabado.</p>
     <div class="btns rev">
       <a class="btn oro mag wa-gen" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escríbeme por WhatsApp</a>
@@ -858,7 +877,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
           <span class="vh" id="relojTxt"></span>
           <a class="btn oro mag" id="waOferta" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero mi experiencia</a>
         </div>
-        <p class="nota rev">Para clientas que nunca han ido a una estética. Sujeto a valoración previa y disponibilidad de agenda. Los resultados varían en cada persona.</p>
+        <p class="nota rev">Para quien nunca ha ido a una estética. Sujeto a valoración previa y disponibilidad de agenda. Los resultados varían en cada persona.</p>
       </div>
       <div class="solo-fin">
         <p class="versal">I · Tu primera vez</p>
@@ -882,15 +901,15 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
   <canvas class="polvo" data-n="18"></canvas>
   <div class="envoltura">
     <div class="cabeza centro">
-      <p class="versal rev">II · En tres toques</p>
+      <p class="versal rev">II · En cuatro toques</p>
       <h2 class="partir">¿Qué te <em>apetece</em> hoy?</h2>
-      <p class="entrada rev">Tres preguntas y te digo por dónde empezaría yo. Sin compromiso.</p>
+      <p class="entrada rev">Cuatro preguntas y te digo por dónde empezaría yo. Sin compromiso.</p>
     </div>
     <div class="test rev">
       <div class="test-c" id="testC">
         <div class="cara pregs">
-          <div class="prog"><i class="on"></i><i></i><i></i></div>
-          <div class="test-top"><span id="pasoTxt">Paso 1 de 3</span><button id="atras" hidden>‹ Atrás</button></div>
+          <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+          <div class="test-top"><span id="pasoTxt">Paso 1 de 4</span><button id="atras" hidden>‹ Atrás</button></div>
           <div class="preg" id="preg"></div>
         </div>
         <div class="cara res" id="res" aria-live="polite"></div>
@@ -917,7 +936,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
       <p class="sub rev">Esteticista · Formada en Colombia · Más de 10 años de experiencia</p>
       <blockquote class="rev">
         <p>«Llevo más de diez años dedicada a la estética facial y corporal. Trabajo con aparatología de última generación y con productos profesionales de primeras marcas, porque es la forma de llegar a los mejores acabados.</p>
-        <p>En 2021 abrí Glow en El Ejido con una idea muy clara: que cada clienta tenga un plan pensado para ella y un seguimiento real, con medidas y fotos desde el primer día.</p>
+        <p>En 2021 abrí Glow en El Ejido con una idea muy clara: que cada persona tenga un plan pensado para ella y un seguimiento real, con medidas y fotos desde el primer día.</p>
         <p>Te escucho, te valoro y te explico cada paso con sinceridad. Conmigo nunca eres un número.»</p>
       </blockquote>
       <div class="numeros rev">
@@ -1011,13 +1030,53 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
   </div>
 </section>
 
-<!-- VIII · REGALO -->
+<!-- VIII · BONOS -->
+<section id="bonos" class="sec marfil">
+  <div class="envoltura">
+    <div class="cabeza centro">
+      <p class="versal rev">VIII · Para ella, para él y para los dos</p>
+      <h2 class="partir">Cuidarse es de <em>todos</em></h2>
+      <p class="entrada rev">Cada vez más hombres se cuidan, y en pareja o con una amiga sabe todavía mejor. Estos bonos te los preparo a tu medida.</p>
+    </div>
+    <div class="bonos">
+      <article class="bono rev">
+        <span class="b-ic"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="9" r="4.2"/><path d="M5.5 24.5c.9-5.2 4.2-7.8 8.5-7.8s7.6 2.6 8.5 7.8"/><path d="M10.5 11.5c1 2.4 2.2 3.4 3.5 3.4s2.5-1 3.5-3.4"/></svg></span>
+        <p class="b-tag">Para él</p>
+        <h3>Bono Hombre</h3>
+        <p class="b-tx">Piel limpia, espalda descargada y un acabado cuidado. Pensado para ti, sin complicaciones.</p>
+        <ul><li>Limpieza facial profunda</li><li>Descarga de espalda y cuello</li><li>Arreglo de cejas</li></ul>
+        <p class="b-pie">Lo ajusto a lo que necesites. Precio a consultar.</p>
+        <a class="btn oro ancho" data-wa="Me interesa el Bono Hombre. ¿Me cuentas qué lleva?" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero el Bono Hombre</a>
+      </article>
+      <article class="bono destacado rev">
+        <span class="b-ic"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="9.5" cy="9.5" r="3.4"/><circle cx="18.5" cy="9.5" r="3.4"/><path d="M3 23.5c.6-4.3 3.2-6.5 6.5-6.5 2.4 0 4.3 1.2 5.4 3.4M13 23.5c.6-4.3 3.1-6.5 5.5-6.5 3.3 0 5.9 2.2 6.5 6.5"/></svg></span>
+        <p class="b-tag">Para los dos</p>
+        <h3>Bono Parejas</h3>
+        <p class="b-tx">Una experiencia para compartir. Venís juntos y a cada uno le preparo lo que más le apetece.</p>
+        <ul><li>Un tratamiento a la medida de cada uno</li><li>Juntos, el mismo día</li><li>Perfecto para regalar</li></ul>
+        <p class="b-pie">Os lo preparo a medida. Precio a consultar.</p>
+        <a class="btn oro ancho" data-wa="Nos interesa el Bono Parejas. ¿Nos cuentas cómo es?" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Lo queremos</a>
+      </article>
+      <article class="bono rev">
+        <span class="b-ic"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 23.5S4.5 17.6 4.5 11a5 5 0 0 1 9.5-2.2A5 5 0 0 1 23.5 11c0 6.6-9.5 12.5-9.5 12.5Z"/><path d="M10 13.5h8M14 9.5v8"/></svg></span>
+        <p class="b-tag">Juntos, mejor</p>
+        <h3>Trae a una amiga</h3>
+        <p class="b-tx">¿Conoces a alguien que aún no ha venido a Glow? Ven con ella, o con él, y los dos tenéis un descuento en el tratamiento que os hagáis.</p>
+        <ul><li>Descuento para ti</li><li>Descuento para quien traes</li><li>En el tratamiento que elijáis</li></ul>
+        <p class="b-pie">Para quien viene por primera vez. El descuento te lo confirmo por WhatsApp.</p>
+        <a class="btn oro ancho" data-wa="Quiero ir con una amiga (o un amigo) con el descuento de «Trae a una amiga». ¿Cómo lo hacemos?" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero traer a alguien</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- IX · REGALO -->
 <section id="regalo" class="sec">
   <div class="guirnalda" data-hebras="1" data-caida="30" data-dens="34" data-fina="1"></div>
   <canvas class="polvo" data-n="20"></canvas>
   <div class="envoltura">
     <div class="cabeza centro">
-      <p class="versal rev">VIII · Especial fiestas</p>
+      <p class="versal rev">IX · Especial fiestas</p>
       <h2 class="partir">Regala <em>Glow</em></h2>
       <p class="entrada rev">Una tarjeta regalo con su nombre y tus palabras. Tú la escribes y yo la preparo con todo el mimo.</p>
     </div>
@@ -1048,7 +1107,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
           <div class="sug"><button type="button" class="chip">Porque te lo mereces todo 💛</button><button type="button" class="chip">Para que brilles este año ✨</button><button type="button" class="chip">Un ratito solo para ti</button></div></div>
         <div class="campo"><label for="iDe">De parte de</label><input id="iDe" maxlength="24" autocomplete="off"></div>
         <div class="campo"><label>¿Qué le quieres regalar?</label>
-          <div class="chips" id="queReg" style="justify-content:flex-start"><button type="button" class="chip" aria-pressed="false">Un mimo facial</button><button type="button" class="chip" aria-pressed="false">Un mimo corporal</button><button type="button" class="chip" aria-pressed="false">Un masaje</button><button type="button" class="chip" aria-pressed="false">Uñas o pestañas</button><button type="button" class="chip" aria-pressed="true">Que elija ella</button></div></div>
+          <div class="chips" id="queReg" style="justify-content:flex-start"><button type="button" class="chip" aria-pressed="false">Un mimo facial</button><button type="button" class="chip" aria-pressed="false">Un mimo corporal</button><button type="button" class="chip" aria-pressed="false">Un masaje</button><button type="button" class="chip" aria-pressed="false">Uñas o pestañas</button><button type="button" class="chip" aria-pressed="false">Bono Hombre</button><button type="button" class="chip" aria-pressed="false">Bono Parejas</button><button type="button" class="chip" aria-pressed="true">Que elija quien lo recibe</button></div></div>
         <p class="nota">Te cuento por WhatsApp las opciones y cómo recogerla o enviarla. Esta web no guarda tus datos: solo viajan en tu mensaje.</p>
         <a class="btn oro ancho" id="waRegalo" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Pedir mi tarjeta regalo</a>
       </form>
@@ -1060,7 +1119,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
 <section id="opiniones" class="sec marfil">
   <div class="envoltura">
     <div class="cabeza centro">
-      <p class="versal rev">IX · Glowlowers</p>
+      <p class="versal rev">X · Glowlowers</p>
       <h2 class="partir">Lo que dicen <em>de mí</em></h2>
     </div>
     <div class="baraja rev" id="baraja" aria-roledescription="carrusel" aria-label="Opiniones de clientas"></div>
@@ -1074,7 +1133,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
   <div class="guirnalda sep" data-hebras="1" data-caida="28" data-dens="34" data-fina="1"></div>
   <div class="envoltura">
     <div class="cabeza">
-      <p class="versal rev">X · Ven a verme</p>
+      <p class="versal rev">XI · Ven a verme</p>
       <h2 class="partir">Te espero en <em>El Ejido</em></h2>
     </div>
     <div class="vis-grid">
@@ -1195,15 +1254,15 @@ let ofertaActiva = Date.now() < FIN;
 var cartaLista = false;
 
 /* ---------- datos ---------- */
-const CATS = [['todo', 'Todo'], ['facial', 'Facial'], ['corporal', 'Corporal'], ['masajes', 'Masajes'], ['unas', 'Uñas'], ['cejas', 'Cejas y pestañas'], ['micro', 'Micropigmentación'], ['laser', 'Láser y aparatos']];
-const GRUPOS = { corporal: ['I', 'Corporal'], facial: ['II', 'Facial'], masajes: ['III', 'Masajes'], unas: ['IV', 'Uñas'], cejas: ['V', 'Cejas y pestañas'], micro: ['VI', 'Micropigmentación'], laser: ['VII', 'Láser y aparatos'] };
+const CATS = [['todo', 'Todo'], ['el', 'Para él'], ['bonos', 'Bonos'], ['facial', 'Facial'], ['corporal', 'Corporal'], ['masajes', 'Masajes'], ['unas', 'Uñas'], ['cejas', 'Cejas y pestañas'], ['micro', 'Micropigmentación'], ['laser', 'Láser y aparatos']];
+const GRUPOS = { bonos: ['✦', 'Bonos especiales'], corporal: ['I', 'Corporal'], facial: ['II', 'Facial'], masajes: ['III', 'Masajes'], unas: ['IV', 'Uñas'], cejas: ['V', 'Cejas y pestañas'], micro: ['VI', 'Micropigmentación'], laser: ['VII', 'Láser y aparatos'] };
 const P = (id, cat, nm, precio, ds = '', kw = '', ses = '') => ({ id, cat, nm, precio, ds, kw, ses });
 const CARTA = [
   P('gbe', 'corporal', 'Glow Body Experience', 50, 'Tu primera vez: valoración, medidas, fotos y sesión de 60 min.', 'primera vez oferta maderoterapia drenaje'),
   P('madero', 'corporal', 'Maderoterapia', 379, 'Maderoterapia y radiofrecuencia para mimar tu piel y trabajar su textura.', 'madera colombiana celulitis piel de naranja', '5 sesiones'),
   P('moldeado', 'corporal', 'Moldeado corporal', 450, 'Técnica manual y aparatología para trabajar cintura y silueta.', 'silueta cintura', '5 sesiones'),
   P('abdomen', 'corporal', 'Plan abdomen y cintura', 450, 'Masaje modelador y aparatología centrados en abdomen y cintura.', 'tripa barriga', '5 sesiones'),
-  P('drenante', 'corporal', 'Plan drenante y moldeador', 300, 'Drenaje linfático, vacumterapia y presoterapia para sentirte ligera.', 'retencion piernas hinchazon linfatico', '5 sesiones'),
+  P('drenante', 'corporal', 'Plan drenante y moldeador', 300, 'Drenaje linfático, vacumterapia y presoterapia para notar las piernas ligeras.', 'retencion piernas hinchazon linfatico', '5 sesiones'),
   P('brazos', 'corporal', 'Brazos firmes', 299, 'Un plan para trabajar la firmeza de tus brazos.', 'flacidez', '5 sesiones'),
   P('exfol', 'corporal', 'Exfoliación corporal', 50, 'Piel suave y renovada de pies a cabeza.'),
   P('tono', 'corporal', 'Tratamiento del tono de la piel', 50, 'Para unificar el tono y la luz de tu piel.', 'manchas pigmentacion'),
@@ -1243,7 +1302,14 @@ const CARTA = [
   P('laser-diodo', 'laser', 'Depilación láser diodo', null, 'Para mujeres y hombres, con frío que protege la piel.', 'depilar vello'),
   P('preso', 'laser', 'Presoterapia', 20, 'Presión suave para una sensación de piernas ligeras.', 'retencion piernas hinchazon'),
   P('medida', 'laser', 'Un tratamiento a tu medida', null, '¿No ves lo que buscas? Lo preparo para ti.'),
+  P('bono-hombre', 'bonos', 'Bono Hombre', null, 'Limpieza facial profunda, descarga de espalda y cuello, y arreglo de cejas. Lo ajusto a lo que necesites.', 'hombre chico el facial espalda cejas'),
+  P('bono-pareja', 'bonos', 'Bono Parejas', null, 'Una experiencia para los dos: a cada uno le preparo lo que más le apetece.', 'pareja dos novios san valentin aniversario regalo'),
+  P('bono-amiga', 'bonos', 'Trae a una amiga', null, 'Si vienes con alguien que aún no conoce Glow, los dos tenéis un descuento en vuestro tratamiento.', 'amiga amigo descuento juntas juntos'),
 ];
+/* lo que también piden ellos: filtro «Para él» y búsqueda por «hombre» */
+const PARA_EL = ['bono-hombre', 'bono-pareja', 'bono-amiga', 'limpieza', 'acne', 'peeling', 'lifting', 'abdomen', 'm-dren', 'm-relcc', 'm-piedras', 'm-antic', 'm-corp', 'm-dep', 'm-esp', 'm-pies', 'reflexo', 'm-facial', 'm-cabeza', 'mani-h', 'cejas', 'cejas-hilo', 'laser-diodo', 'preso', 'medida'];
+CARTA.forEach(p => { if (PARA_EL.includes(p.id)) { p.el = true; if (!/hombre/.test(p.kw)) p.kw += ' hombre chico el' } });
+CARTA.find(p => p.id === 'bono-amiga').pt = 'Descuento para los dos';
 const POR_ID = Object.fromEntries(CARTA.map(p => [p.id, p]));
 
 /* ---------- temporadas ----------
@@ -1265,7 +1331,7 @@ if (TEMP) {
   document.documentElement.classList.add('t-' + TEMP.id);
   $$(`[data-${TEMP.id}]`).forEach(el => el.innerHTML = el.getAttribute(`data-${TEMP.id}`));
 }
-const precioTxt = p => p.precio == null ? 'A consultar' : p.precio + ' €' + (p.ses ? ' · ' + p.ses : '');
+const precioTxt = p => p.pt ? p.pt : p.precio == null ? 'A consultar' : p.precio + ' €' + (p.ses ? ' · ' + p.ses : '');
 const disponibles = () => CARTA.filter(p => p.id !== 'gbe' || ofertaActiva);
 
 /* ---------- utilidades visuales ---------- */
@@ -1500,6 +1566,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.cont
 
 /* ---------- enlaces de WhatsApp generales ---------- */
 $$('.wa-gen').forEach(a => a.href = wa(GENERAL));
+$$('[data-wa]').forEach(a => a.href = wa(HOLA + '\n' + a.dataset.wa));
 $('#waOpinion').href = wa(HOLA + ' Quiero dejarte mi opinión:');
 const MSG_OFERTA = HOLA + ' Quiero mi Glow Body Experience de 50 €. Es mi primera vez en una estética. ¿Qué días tienes libres?';
 $('#waOferta').href = wa(MSG_OFERTA);
@@ -1591,7 +1658,7 @@ $$('[data-cuenta]').forEach(b => {
 { const s = $('.sol'); let h = ''; for (let i = 0; i < 64; i++) { const a = i / 64 * Math.PI * 2, r1 = 250, r2 = i % 2 ? 330 : 400; h += `<line x1="${(Math.cos(a) * r1).toFixed(1)}" y1="${(Math.sin(a) * r1).toFixed(1)}" x2="${(Math.cos(a) * r2).toFixed(1)}" y2="${(Math.sin(a) * r2).toFixed(1)}" stroke="#B8914F" stroke-width="1"/>` } s.innerHTML = h + '<circle r="248" fill="none" stroke="#B8914F" stroke-width=".8"/>' }
 
 /* cinta */
-{ const t = ['Aparatología de última generación', 'Productos Casmara y Bruno Vassari', 'En El Ejido desde 2021', 'Atención personal, sin prisas', 'Seguimiento con medidas y fotos', 'Cita por WhatsApp']; const h = t.map(x => `<span>${x}</span>`).join(''); $('.cinta .pista').innerHTML = h + h + h + h }
+{ const t = ['Aparatología de última generación', 'Productos Casmara y Bruno Vassari', 'En El Ejido desde 2021', 'Atención personal, sin prisas', 'Para ella, para él y en pareja', 'Seguimiento con medidas y fotos', 'Cita por WhatsApp']; const h = t.map(x => `<span>${x}</span>`).join(''); $('.cinta .pista').innerHTML = h + h + h + h }
 
 /* etiquetas colgantes: toque fuerte */
 $$('.etiqueta').forEach(e => e.addEventListener('click', () => { e.classList.remove('fuerte'); void e.offsetWidth; e.classList.add('fuerte'); setTimeout(() => e.classList.remove('fuerte'), 900) }));
@@ -1664,7 +1731,7 @@ $$('.hoja-inf').forEach(h => {
 function pintaSel() {
   const c = $('#hojaSel .cuerpo');
   const items = sel.map(id => POR_ID[id]); const total = items.reduce((a, p) => a + (p.precio || 0), 0), consulta = items.some(p => p.precio == null);
-  c.innerHTML = `<h3 id="hsT">Tu selección</h3>` + (items.length ? `<ul class="lista-t">${items.map(p => `<li data-id="${p.id}"><span class="nm">${esc(p.nm)}</span><span class="pr">${p.precio == null ? 'A consultar' : p.precio + ' €'}</span><button class="quitar" data-quita="${p.id}" aria-label="Quitar ${esc(p.nm)}">×</button></li>`).join('')}</ul>
+  c.innerHTML = `<h3 id="hsT">Tu selección</h3>` + (items.length ? `<ul class="lista-t">${items.map(p => `<li data-id="${p.id}"><span class="nm">${esc(p.nm)}</span><span class="pr">${p.pt ? p.pt : p.precio == null ? 'A consultar' : p.precio + ' €'}</span><button class="quitar" data-quita="${p.id}" aria-label="Quitar ${esc(p.nm)}">×</button></li>`).join('')}</ul>
     <div class="sel-tot"><span>Total orientativo</span><b>${total} €</b></div>${consulta ? '<p class="nota">+ lo que te confirme en la valoración</p>' : ''}
     <div class="sel-cuando"><p>¿Cuándo te viene mejor?</p><div class="chips">${['Mañanas', 'Tardes', 'Sábado'].map(x => `<button class="chip" aria-pressed="${cuando === x}" data-cuando="${x}">${x}</button>`).join('')}</div></div>
     <a class="btn oro ancho" target="_blank" rel="noopener" href="${wa(msgSel())}"><svg><use href="#i-wa"/></svg>Enviar mi selección a Johanna</a>
@@ -1693,7 +1760,7 @@ $('#limpiar').addEventListener('click', () => { $('#buscar').value = ''; busca =
 function alaVista() { if (!cartaLista) return; const L = $('#cartaL'), tope = $('#carta .herr').getBoundingClientRect().bottom, y = L.getBoundingClientRect().top; if (y < tope - 1) scrollBy({ top: y - tope - 8, behavior: RM ? 'auto' : 'smooth' }) }
 function pintaCarta() {
   const q = norm(busca.trim());
-  const lista = disponibles().filter(p => (filtro === 'todo' || p.cat === filtro) && (!q || norm(p.nm + ' ' + p.ds + ' ' + p.kw + ' ' + GRUPOS[p.cat][1]).includes(q)));
+  const lista = disponibles().filter(p => (filtro === 'todo' || p.cat === filtro || (filtro === 'el' && p.el)) && (!q || norm(p.nm + ' ' + p.ds + ' ' + p.kw + ' ' + GRUPOS[p.cat][1]).includes(q)));
   const L = $('#cartaL');
   if (!lista.length) { L.innerHTML = `<div class="vacia"><p>No lo encuentro en la carta, pero seguro que te puedo ayudar.</p><a class="btn oro" target="_blank" rel="noopener" href="${wa(HOLA + ` Busco «${busca.trim()}». ¿Lo haces?`)}"><svg><use href="#i-wa"/></svg>Pregúntame por WhatsApp</a></div>`; alaVista(); return }
   let h = '', n = 0;
@@ -1702,7 +1769,7 @@ function pintaCarta() {
     h += `<div class="grupo"><div class="grupo-h"><b>${GRUPOS[cat][0]}</b><h3>${GRUPOS[cat][1]}</h3></div><div class="filete"></div>`;
     for (const p of ps) {
       const est = p.id === 'gbe';
-      h += `<div class="plato${est ? ' estrella' : ''}" style="animation-delay:${Math.min(n++, 14) * 30}ms"><div>${est ? '<span class="sello">Oferta hasta el 6 de enero</span>' : ''}<div class="l1"><span class="nm">${esc(p.nm)}</span><span class="pt"></span><span class="pr">${p.precio == null ? 'A consultar' : p.precio + ' €'}${p.ses ? `<small>${p.ses}</small>` : ''}</span></div>${p.ds ? `<p class="ds">${esc(p.ds)}</p>` : ''}</div>${botonMas(p.id)}</div>`;
+      h += `<div class="plato${est ? ' estrella' : ''}" style="animation-delay:${Math.min(n++, 14) * 30}ms"><div>${est ? '<span class="sello">Oferta hasta el 6 de enero</span>' : ''}<div class="l1"><span class="nm">${esc(p.nm)}</span><span class="pt"></span><span class="pr">${p.pt ? p.pt : p.precio == null ? 'A consultar' : p.precio + ' €'}${p.ses ? `<small>${p.ses}</small>` : ''}</span></div>${p.ds ? `<p class="ds">${esc(p.ds)}</p>` : ''}</div>${botonMas(p.id)}</div>`;
     }
     h += '</div>';
   }
@@ -1730,25 +1797,40 @@ const IC = {
   espalda: '<path d="M14 4v20"/><path d="M10 7h8M10.5 11h7M11 15h6M11.5 19h5"/>',
   piedras: '<ellipse cx="14" cy="20.5" rx="8.5" ry="3"/><ellipse cx="14" cy="14.5" rx="6.5" ry="2.5"/><ellipse cx="14" cy="9" rx="4.5" ry="2"/>',
   bebe: '<circle cx="14" cy="6" r="2.5"/><path d="M11 10.5c-1 3.5-1 6 1 8.5l-1 5.5M17 10.5c3 1.5 4.5 4 3 7-1 2-3.5 2.5-5.5 2"/>',
+  persona: '<circle cx="14" cy="9" r="4.2"/><path d="M5.5 24.5c.9-5.2 4.2-7.8 8.5-7.8s7.6 2.6 8.5 7.8"/>',
+  pareja: '<circle cx="9.5" cy="9.5" r="3.4"/><circle cx="18.5" cy="9.5" r="3.4"/><path d="M3 23.5c.6-4.3 3.2-6.5 6.5-6.5 2.4 0 4.3 1.2 5.4 3.4M13 23.5c.6-4.3 3.1-6.5 5.5-6.5 3.3 0 5.9 2.2 6.5 6.5"/>',
   si: '<path d="M6 14.5 11.5 20 22.5 8"/>', estrella: '<path d="M14 4.5l2.6 6.2 6.4.5-4.9 4.2 1.5 6.3L14 18.4l-5.6 3.3 1.5-6.3L5 11.2l6.4-.5Z"/>'
 };
 const ico = k => `<svg viewBox="0 0 28 28" aria-hidden="true">${IC[k]}</svg>`;
-const Q1 = [['rostro', 'Mi rostro', 'rostro', 'mi rostro'], ['cuerpo', 'Mi cuerpo', 'cuerpo', 'mi cuerpo'], ['mirada', 'Mirada y manos', 'mirada', 'mi mirada y mis manos'], ['desc', 'Desconectar', 'hoja', 'desconectar']];
+const Q0 = [['ella', 'Para ella', 'persona', 'para ella'], ['el', 'Para él', 'persona', 'para él'], ['pareja', 'Para los dos, en pareja', 'pareja', 'para los dos, en pareja']];
+const Q1 = [['rostro', 'El rostro', 'rostro', 'el rostro'], ['cuerpo', 'El cuerpo', 'cuerpo', 'el cuerpo'], ['mirada', 'Mirada y manos', 'mirada', 'la mirada y las manos'], ['desc', 'Desconectar', 'hoja', 'desconectar']];
+const Q1H = { mirada: ['mirada', 'Manos, cejas y vello', 'mirada', 'las manos, las cejas y el vello'] };
 const Q2 = {
   rostro: [['Piel con más luz', 'sol', 'limpieza', 'peeling'], ['Adiós granitos y poros', 'puntos', 'acne', 'limpieza'], ['Más firmeza y frescura', 'firme', 'lifting', 'rejuv'], ['Unificar manchas y tono', 'luna', 'peeling', 'rejuv']],
   cuerpo: [['Sentirme ligera', 'pluma', 'm-dren', 'preso'], ['Moldear mi silueta', 'reloj', 'madero', 'moldeado'], ['Piel más firme', 'firme', 'brazos', 'm-antic'], ['Un mimo para mí', 'corazon', 'm-relcc', 'm-piedras']],
   mirada: [['Uñas bonitas', 'una', 'mani-semi', 'mani-gel'], ['Cejas perfectas', 'ceja', 'microblading', 'cejas-hilo'], ['Pestañas de impacto', 'mirada', 'lift-pest', 'ext-nat'], ['Maquillaje permanente', 'pinc', 'micro-cejas', 'henna']],
   desc: [['Espalda y cuello', 'espalda', 'm-esp', 'm-cabeza'], ['Cuerpo completo', 'cuerpo', 'm-relcc', 'reflexo'], ['Calor y piedras', 'piedras', 'm-piedras', 'm-pies'], ['Estoy embarazada', 'bebe', 'm-emb', 'm-pies']],
 };
-const st = { paso: 1, a1: null, a2: null, a3: null };
+const Q2H = {
+  rostro: [['Piel limpia y sin brillos', 'sol', 'limpieza', 'bono-hombre'], ['Adiós granitos y poros', 'puntos', 'acne', 'limpieza'], ['Cara más descansada', 'firme', 'lifting', 'limpieza'], ['Unificar manchas y tono', 'luna', 'peeling', 'limpieza']],
+  cuerpo: [['Piernas ligeras', 'pluma', 'm-dren', 'preso'], ['Abdomen y cintura', 'reloj', 'abdomen', 'm-antic'], ['Músculos cargados', 'espalda', 'm-dep', 'm-esp'], ['Un rato para mí', 'corazon', 'm-relcc', 'm-piedras']],
+  mirada: [['Manos y pies cuidados', 'una', 'mani-h', 'm-pies'], ['Cejas arregladas', 'ceja', 'cejas-hilo', 'cejas'], ['Depilación láser', 'pinc', 'laser-diodo', 'cejas'], ['Pies cansados', 'espalda', 'reflexo', 'mani-h']],
+  desc: [['Espalda y cuello', 'espalda', 'm-esp', 'm-dep'], ['Cuerpo completo', 'cuerpo', 'm-relcc', 'reflexo'], ['Calor y piedras', 'piedras', 'm-piedras', 'm-pies'], ['Cabeza y estrés', 'hoja', 'm-cabeza', 'm-facial']],
+};
+const Q2P = { rostro: Q2.rostro, mirada: Q2.mirada, cuerpo: [['Piernas ligeras', 'pluma', 'm-dren', 'preso'], ['Moldear la silueta', 'reloj', 'madero', 'moldeado'], ['Piel más firme', 'firme', 'brazos', 'm-antic'], ['Un mimo para los dos', 'corazon', 'm-relcc', 'm-piedras']], desc: Q2H.desc };
+const q2de = () => st.a0 === 1 ? Q2H : st.a0 === 2 ? Q2P : Q2;
+const q1de = () => Q1.map(q => st.a0 === 1 && Q1H[q[0]] ? Q1H[q[0]] : q);
+const st = { paso: 1, a0: null, a1: null, a2: null, a3: null };
 const pregEl = $('#preg');
 function pintaPaso(dir = 1) {
   const prog = $$('.prog i'); prog.forEach((p, i) => p.classList.toggle('on', i < st.paso));
-  $('#pasoTxt').textContent = `Paso ${st.paso} de 3`; $('#atras').hidden = st.paso === 1;
+  $('#pasoTxt').textContent = `Paso ${st.paso} de 4`; $('#atras').hidden = st.paso === 1;
   let h = '';
-  if (st.paso === 1) h = `<h3>¿Qué te apetece cuidar?</h3><div class="opciones cuatro">${Q1.map((q, i) => `<button class="op" data-op="${i}">${ico(q[2])}<span>${q[1]}</span></button>`).join('')}</div>`;
-  if (st.paso === 2) h = `<h3>¿Qué te gustaría?</h3><div class="opciones cuatro">${Q2[Q1[st.a1][0]].map((q, i) => `<button class="op" data-op="${i}">${ico(q[1])}<span>${q[0]}</span></button>`).join('')}</div>`;
-  if (st.paso === 3) h = `<h3>¿Has ido antes a una estética?</h3><div class="opciones">${[['Sí, alguna vez', 'si'], ['No, sería mi primera vez', 'estrella']].map((q, i) => `<button class="op ancha" data-op="${i}">${ico(q[1])}<span>${q[0]}</span></button>`).join('')}</div>`;
+  const dos = st.a0 === 2;
+  if (st.paso === 1) h = `<h3>¿Para quién es?</h3><div class="opciones">${Q0.map((q, i) => `<button class="op ancha" data-op="${i}">${ico(q[2])}<span>${q[1]}</span></button>`).join('')}</div>`;
+  if (st.paso === 2) h = `<h3>${dos ? '¿Qué os apetece cuidar?' : '¿Qué te apetece cuidar?'}</h3><div class="opciones cuatro">${q1de().map((q, i) => `<button class="op" data-op="${i}">${ico(q[2])}<span>${q[1]}</span></button>`).join('')}</div>`;
+  if (st.paso === 3) h = `<h3>${dos ? '¿Qué os gustaría?' : '¿Qué te gustaría?'}</h3><div class="opciones cuatro">${q2de()[Q1[st.a1][0]].map((q, i) => `<button class="op" data-op="${i}">${ico(q[1])}<span>${q[0]}</span></button>`).join('')}</div>`;
+  if (st.paso === 4) h = `<h3>${dos ? '¿Habéis ido antes a una estética?' : '¿Has ido antes a una estética?'}</h3><div class="opciones">${[['Sí, alguna vez', 'si'], [dos ? 'No, sería la primera vez' : 'No, sería mi primera vez', 'estrella']].map((q, i) => `<button class="op ancha" data-op="${i}">${ico(q[1])}<span>${q[0]}</span></button>`).join('')}</div>`;
   if (RM) { pregEl.innerHTML = h; return }
   pregEl.classList.add('fuera');
   setTimeout(() => { pregEl.innerHTML = h; pregEl.classList.remove('fuera'); pregEl.classList.add('dentro'); pregEl.style.transform = `translateX(${24 * dir}px)`; void pregEl.offsetWidth; pregEl.classList.remove('dentro'); pregEl.style.transform = '' }, st.inicial ? 0 : 220);
@@ -1758,15 +1840,17 @@ st.inicial = true; pintaPaso();
 pregEl.addEventListener('click', e => {
   const b = e.target.closest('[data-op]'); if (!b || st.bloq) return; st.bloq = true;
   b.classList.add('sel'); const k = +b.dataset.op;
-  setTimeout(() => { st.bloq = false; if (st.paso === 1) { st.a1 = k; st.paso = 2; pintaPaso() } else if (st.paso === 2) { st.a2 = k; st.paso = 3; pintaPaso() } else { st.a3 = k; resultado() } }, 350);
+  setTimeout(() => { st.bloq = false; if (st.paso === 1) { st.a0 = k; st.paso = 2; pintaPaso() } else if (st.paso === 2) { st.a1 = k; st.paso = 3; pintaPaso() } else if (st.paso === 3) { st.a2 = k; st.paso = 4; pintaPaso() } else { st.a3 = k; resultado() } }, 350);
 });
 $('#atras').addEventListener('click', () => { st.paso--; pintaPaso(-1) });
 function resultado() {
-  const area = Q1[st.a1], obj = Q2[area[0]][st.a2], primera = st.a3 === 1;
+  const quien = Q0[st.a0], dos = st.a0 === 2, area = q1de()[st.a1], obj = q2de()[Q1[st.a1][0]][st.a2], primera = st.a3 === 1;
   let pri = POR_ID[obj[2]], sec = POR_ID[obj[3]], sello = '';
-  if (area[0] === 'cuerpo' && primera && ofertaActiva) { sec = pri; pri = POR_ID.gbe; sello = 'Para tu primera vez' }
+  if (dos) { sec = pri; pri = POR_ID['bono-pareja']; sello = 'Para los dos' }
+  else if (area[0] === 'cuerpo' && primera && ofertaActiva) { sec = pri; pri = POR_ID.gbe; sello = 'Para tu primera vez' }
+  else if (st.a0 === 1 && sec.id !== 'bono-hombre' && pri.id !== 'bono-hombre') sec = POR_ID['bono-hombre'];
   const objTxt = obj[0] === 'Estoy embarazada' ? 'un masaje para embarazadas' : obj[0].toLowerCase();
-  const msg = [HOLA, `He hecho el test: quiero cuidar ${area[3]} y me gustaría ${objTxt}.`, primera ? 'Es mi primera vez en una estética.' : 'Ya he ido alguna vez a una estética.', `Me ha salido: ${pri.nm}. ¿Me asesoras?`].join('\n');
+  const msg = [HOLA, `He hecho el test. Es ${quien[3]}.`, `${dos ? 'Queremos' : 'Quiero'} cuidar ${area[3]}: ${objTxt}.`, primera ? (dos ? 'Sería nuestra primera vez en una estética.' : 'Sería mi primera vez en una estética.') : 'Ya hemos ido alguna vez a una estética.'.replace('hemos', dos ? 'hemos' : 'he'), `Me ha salido: ${pri.nm}. ¿Me asesoras?`].join('\n');
   const r = $('#res');
   r.innerHTML = `<div class="res-top"><span class="av"><img src="media/johanna-pared-cara.jpg" alt="Johanna" width="640" height="640"></span><p class="bocadillo" id="boc"></p></div>
   <div class="rec">${sello ? `<span class="sello">${sello}</span>` : ''}<h4>${esc(pri.nm)}</h4>${pri.ds ? `<p>${esc(pri.ds)}</p>` : ''}<div class="fila"><span class="precio">${pri.id === 'gbe' ? '50 €' : precioTxt(pri)}</span>${botonMas(pri.id, true)}</div></div>
@@ -1777,7 +1861,7 @@ function resultado() {
   const txt = '¡Listo! Esto es lo que yo te recomiendo:', boc = $('#boc');
   if (RM) boc.textContent = txt; else { let i = 0; const t = setInterval(() => { boc.textContent = txt.slice(0, ++i); if (i >= txt.length) clearInterval(t) }, 28) }
   setTimeout(() => { const a = $('.res-top .av', r).getBoundingClientRect(); motas(a.left + a.width / 2, a.top + a.height / 2, 14, { sube: true, ancho: 40 }) }, 700);
-  $('#repetir').addEventListener('click', () => { $('#testC').classList.remove('girada'); $('#testC').style.minHeight = ''; Object.assign(st, { paso: 1, a1: null, a2: null, a3: null }); setTimeout(() => pintaPaso(-1), 350) });
+  $('#repetir').addEventListener('click', () => { $('#testC').classList.remove('girada'); $('#testC').style.minHeight = ''; Object.assign(st, { paso: 1, a0: null, a1: null, a2: null, a3: null }); setTimeout(() => pintaPaso(-1), 350) });
 }
 
 /* ---------- mapa del cuerpo y del rostro ---------- */
@@ -1847,7 +1931,7 @@ function pintaFigura() {
 function limpiaZona() { zonaSel = null; figura.classList.remove('foco'); $$('.pto,.zona-luz', figura).forEach(p => p.classList.remove('on')); $$('#chipsZona .chip').forEach(c => c.setAttribute('aria-pressed', 'false')); $('#panelZona').classList.remove('on') }
 function contenidoZona(z) {
   const ids = z[3].filter(id => id !== 'gbe' || ofertaActiva);
-  return `<h3 id="hzT">${z[1]}</h3><ul class="lista-t">${ids.map(id => { const p = POR_ID[id]; return `<li><span class="nm">${esc(p.nm)}${id === 'gbe' ? ' <span class="sello" style="display:inline-block;padding:2px 8px;border-radius:999px;background:var(--granate);color:#fff;font:600 9px var(--sans);letter-spacing:.12em;vertical-align:2px">OFERTA</span>' : ''}</span><span class="pr">${p.precio == null ? 'A consultar' : p.precio + ' €'}${p.ses ? `<small style="display:block;font:500 11px var(--sans);color:var(--texto-2);text-align:right">${p.ses}</small>` : ''}</span>${botonMas(id)}</li>` }).join('')}</ul>
+  return `<h3 id="hzT">${z[1]}</h3><ul class="lista-t">${ids.map(id => { const p = POR_ID[id]; return `<li><span class="nm">${esc(p.nm)}${id === 'gbe' ? ' <span class="sello" style="display:inline-block;padding:2px 8px;border-radius:999px;background:var(--granate);color:#fff;font:600 9px var(--sans);letter-spacing:.12em;vertical-align:2px">OFERTA</span>' : ''}</span><span class="pr">${p.pt ? p.pt : p.precio == null ? 'A consultar' : p.precio + ' €'}${p.ses ? `<small style="display:block;font:500 11px var(--sans);color:var(--texto-2);text-align:right">${p.ses}</small>` : ''}</span>${botonMas(id)}</li>` }).join('')}</ul>
   <a class="btn oro ancho" id="waZona" target="_blank" rel="noopener" style="margin-top:20px" href="#"><svg><use href="#i-wa"/></svg>Preguntar a Johanna</a>`;
 }
 function msgZona(z) { const el = z[3].filter(id => sel.includes(id)).map(id => POR_ID[id].nm); return `${HOLA} Me interesa cuidar ${z[0] === 'todo' ? 'todo el cuerpo' : z[1].toLowerCase()} (${el.length ? el.join(', ') : 'aún no sé cuál'}). ¿Me cuentas más?` }
@@ -1893,7 +1977,7 @@ if (PC()) $('#panelZona').innerHTML = `<h3>Toca una zona</h3><p class="entrada">
   let girada = false, rotDrag = 0, tx = 0, ty = 0, tpx = 0, tpy = 0;
   const pinta = (trans = true) => { tar.style.transition = trans ? '' : 'none'; tar.style.transform = `rotateY(${(girada ? 180 : 0) + rotDrag + ty}deg) rotateX(${tx}deg)` };
   const gira = v => { if (girada === v) return; girada = v; pinta() };
-  let regalo = 'Que elija ella';
+  let regalo = 'Que elija quien lo recibe';
   function actualiza() {
     const p = iP.value.trim(), d = iD.value.trim(), de = iDe.value.trim();
     const tp = $('#tPara'), nuevo = p || 'Alguien especial';
@@ -1964,7 +2048,7 @@ if (PC()) $('#panelZona').innerHTML = `<h3>Toca una zona</h3><p class="entrada">
 
 /* ---------- dudas ---------- */
 {
-  const D = [['¿La valoración tiene coste?', 'No. La valoración es gratuita: vemos juntas qué necesitas antes de empezar nada.'], ['¿Necesito cita previa?', 'Sí, para atenderte con calma. Escríbeme por WhatsApp o reserva en Booksy.'], ['¿Puedo pedir cita por WhatsApp?', '¡Claro! Es lo más rápido: 722 57 05 86.'], ['¿Los tratamientos son a medida?', 'Todos. No hay dos cuerpos ni dos pieles iguales, así que adapto cada sesión a ti.'], ['¿Atiendes también a hombres?', 'Sí: manicura y pedicura para hombres, masajes y depilación láser.']];
+  const D = [['¿La valoración tiene coste?', 'No. La valoración es gratuita: vemos con calma qué necesitas antes de empezar nada.'], ['¿Necesito cita previa?', 'Sí, para atenderte con calma. Escríbeme por WhatsApp o reserva en Booksy.'], ['¿Puedo pedir cita por WhatsApp?', '¡Claro! Es lo más rápido: 722 57 05 86.'], ['¿Los tratamientos son a medida?', 'Todos. No hay dos cuerpos ni dos pieles iguales, así que adapto cada sesión a ti.'], ['¿Atiendes también a hombres?', 'Sí: manicura y pedicura para hombres, masajes y depilación láser.']];
   $('#dudas').innerHTML = D.map(([q, r], i) => `<div class="duda"><button aria-expanded="false" aria-controls="dr${i}">${q}<i>+</i></button><div class="r" id="dr${i}"><div><p>${r}</p></div></div></div>`).join('');
   $('#dudas').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = b.parentElement, on = !d.classList.contains('on'); d.classList.toggle('on', on); b.setAttribute('aria-expanded', on) });
 }

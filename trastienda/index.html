@@ -335,7 +335,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
 .lead .sig{font-size:12px;color:var(--texto-2);display:flex;gap:6px;align-items:center}
 .lead .mover{display:flex;gap:6px;margin-top:8px}
 .palabras{display:grid;gap:10px}
-@media(min-width:700px){.palabras{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:700px){.palabras{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
 .palabra{padding:14px;border-radius:14px;background:var(--tarjeta);border:1px solid var(--linea);text-align:center}
 .palabra code{display:inline-block;font:700 15px var(--sans);letter-spacing:.12em;color:var(--oro);padding:4px 10px;border-radius:8px;background:var(--oro-suave)}
 .palabra .de{font-size:12px;color:var(--texto-2);margin:6px 0}
@@ -506,7 +506,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
       <div><b style="font-family:var(--serif);font-weight:500;font-size:16px">Johanna</b><div class="mini">Tu trastienda</div></div>
     </div>
     <nav id="navLat"></nav>
-    <div class="pie-lat">Solo la ves tú. Tus clientas ven <a href="../index.html">tu web</a>.</div>
+    <div class="pie-lat">Solo la ves tú. Tus clientes ven <a href="../index.html">tu web</a>.</div>
   </aside>
 
   <div>
@@ -516,7 +516,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
     </header>
 
     <main id="main">
-      <div class="demo-aviso"><b>Demo</b> Las clientas, mensajes y reseñas de esta demo son inventados. Ninguno es real.</div>
+      <div class="demo-aviso"><b>Demo</b> Los clientes, mensajes y reseñas de esta demo son inventados. Ninguno es real.</div>
 
       <!-- ================= HOY ================= -->
       <section class="seccion" id="s-hoy" aria-labelledby="t-hoy">
@@ -545,7 +545,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
         </div>
 
         <div class="tarjeta mt">
-          <div class="cab-t"><div><div class="versal">Tu web, ahora mismo</div><h2>Lo que ven tus clientas</h2></div></div>
+          <div class="cab-t"><div><div class="versal">Tu web, ahora mismo</div><h2>Lo que ven tus clientes</h2></div></div>
           <div class="web-vivo">
             <div class="movil" id="movilWeb">
               <div class="pant">
@@ -556,7 +556,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
             <div class="estado-web">
               <div class="fila"><span class="ic">🎄</span><div><b id="ewTemp">Temporada: Navidad</b><span id="ewTempSub">Guirnaldas, nieve dorada y música navideña hasta el 6 de enero.</span></div></div>
               <div class="fila"><span class="ic">✨</span><div><b>Oferta activa: Glow Body Experience · 50 €</b><span id="ewOferta">Se quita sola el 6 de enero a medianoche.</span></div><button class="btn peq der" data-ir="campanas">Cambiar</button></div>
-              <div class="fila"><span class="ic">🎵</span><div><b>Música: Navidad (jazz suave)</b><span>Suena al entrar; la clienta la quita con un toque.</span></div></div>
+              <div class="fila"><span class="ic">🎵</span><div><b>Música: Navidad (jazz suave)</b><span>Suena al entrar; el cliente la quita con un toque.</span></div></div>
               <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn oro" id="verWeb"><svg><use href="#i-web"/></svg>Ver tu web aquí</button><a class="btn" href="../index.html">Ir a tu web</a></div>
             </div>
           </div>
@@ -625,8 +625,8 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
                 <li><span class="ic">📏</span><div><b>Promesas de resultados</b>: nunca dice centímetros, kilos ni «en X sesiones».</div></li>
                 <li><span class="ic">🎁</span><div><b>Bono regalo</b>: no cuenta qué lleva ni cuánto vale. Pregunta para quién es y te lo pasa.</div></li>
                 <li><span class="ic">💶</span><div><b>Precios que no están en tu carta</b>, descuentos o cambios de precio.</div></li>
-                <li><span class="ic">😟</span><div><b>Quejas</b> o una clienta molesta: te avisa enseguida.</div></li>
-                <li><span class="ic">🔒</span><div><b>Datos de otras clientas</b>: jamás.</div></li>
+                <li><span class="ic">😟</span><div><b>Quejas</b> o un cliente molesto: te avisa enseguida.</div></li>
+                <li><span class="ic">🔒</span><div><b>Datos de otros clientes</b>: jamás.</div></li>
               </ul>
             </div>
           </div>
@@ -634,9 +634,9 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
       </section>
 
       <!-- ================= CLIENTAS ================= -->
-      <section class="seccion" id="s-clientas" aria-labelledby="t-cli">
-        <div class="titulo"><div><h1 id="t-cli">Tus clientas</h1><p>Todas en un sitio: qué se han hecho, su bono, cuándo vuelven y de dónde vinieron.</p></div>
-          <div class="acciones"><button class="btn" data-aviso="Para empezar, se importa tu lista de clientas desde un Excel.">Importar tu lista</button><button class="btn oro" data-aviso="Demo: aquí se abre el formulario de nueva clienta.">+ Nueva clienta</button></div></div>
+      <section class="seccion" id="s-clientes" aria-labelledby="t-cli">
+        <div class="titulo"><div><h1 id="t-cli">Tus clientes</h1><p>Todos en un sitio: qué se han hecho, su bono, cuándo vuelven y de dónde vinieron.</p></div>
+          <div class="acciones"><button class="btn" data-aviso="Para empezar, se importa tu lista de clientes desde un Excel.">Importar tu lista</button><button class="btn oro" data-aviso="Demo: aquí se abre el formulario de nuevo cliente.">+ Nuevo cliente</button></div></div>
         <div class="buscador"><svg><use href="#i-bus"/></svg><input id="busca" type="search" placeholder="Buscar por nombre, pueblo o tratamiento" autocomplete="off"></div>
         <div class="filtros" id="filtrosCli"></div>
         <div class="lista-c" id="listaCli"></div>
@@ -644,44 +644,44 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
 
       <!-- ================= CAPTACIÓN ================= -->
       <section class="seccion" id="s-captacion" aria-labelledby="t-cap">
-        <div class="titulo"><div><h1 id="t-cap">Clientas nuevas</h1><p>De dónde llegan, en qué paso se quedan y a quién hay que escribir hoy.</p></div></div>
+        <div class="titulo"><div><h1 id="t-cap">Clientes nuevos</h1><p>De dónde llegan, en qué paso se quedan y a quién hay que escribir hoy.</p></div></div>
         <div class="r-21">
           <div class="tarjeta">
-            <div class="cab-t"><div><div class="versal">Este mes</div><h2>El camino de la clienta nueva</h2></div></div>
+            <div class="cab-t"><div><div class="versal">Este mes</div><h2>El camino de el cliente nuevo</h2></div></div>
             <div class="embudo" id="embudo"></div>
             <div class="nota-real"><span>💡</span><div><b>Dónde se pierden:</b> <span id="pierden"></span></div></div>
           </div>
           <div class="tarjeta">
-            <div class="cab-t"><div><div class="versal">Cuánto cuesta</div><h2>Una clienta nueva</h2></div></div>
+            <div class="cab-t"><div><div class="versal">Cuánto cuesta</div><h2>Un cliente nuevo</h2></div></div>
             <div class="calc" style="grid-template-columns:1fr 1fr">
               <div><small>Gastado en anuncios</small><b>300 €</b></div>
-              <div><small>Clientas nuevas</small><b id="cnNuevas">14</b></div>
-              <div><small>Te cuesta cada una</small><b id="cnCoste">21 €</b></div>
+              <div><small>Clientes nuevos</small><b id="cnNuevas">14</b></div>
+              <div><small>Te cuesta cada uno</small><b id="cnCoste">21 €</b></div>
               <div><small>Te dejan de media</small><b>142 €</b></div>
             </div>
-            <p class="mini" style="margin-top:10px">El dato que importa no es cuántos «me gusta», sino cuánto te cuesta cada clienta que viene y cuánto te deja.</p>
+            <p class="mini" style="margin-top:10px">El dato que importa no es cuántos «me gusta», sino cuánto te cuesta cada cliente que viene y cuánto te deja.</p>
           </div>
         </div>
 
         <div class="tarjeta mt">
           <div class="cab-t"><div><div class="versal">Para saber de dónde viene cada una</div><h2>Palabras clave por canal</h2></div></div>
-          <p class="suave" style="font-size:13.5px;margin:0 0 12px">Cada sitio lleva su palabra. Cuando una clienta te escribe «GLOW», sabes que viene del anuncio, sin herramientas caras.</p>
+          <p class="suave" style="font-size:13.5px;margin:0 0 12px">Cada sitio lleva su palabra. Cuando un cliente te escribe «GLOW», sabes que viene del anuncio, sin herramientas caras.</p>
           <div class="palabras" id="palabras"></div>
         </div>
 
         <div class="tarjeta mt">
-          <div class="cab-t"><div><div class="versal">Arrastra cada tarjeta</div><h2>Interesadas, paso a paso</h2></div><span class="der mini">En el móvil, usa las flechas</span></div>
+          <div class="cab-t"><div><div class="versal">Arrastra cada tarjeta</div><h2>Interesados, paso a paso</h2></div><span class="der mini">En el móvil, usa las flechas</span></div>
           <div class="kanban" id="kanban"></div>
         </div>
 
         <div class="rejilla r2 mt">
           <div class="tarjeta">
-            <div class="cab-t"><span style="color:var(--oro)"><svg width="22" height="22"><use href="#i-gift"/></svg></span><div><h2>Trae a una amiga</h2><div class="mini">Las dos reciben un detalle, no un descuento.</div></div></div>
+            <div class="cab-t"><span style="color:var(--oro)"><svg width="22" height="22"><use href="#i-gift"/></svg></span><div><h2>Trae a una amiga</h2><div class="mini">Quien trae y quien viene tienen un descuento en su tratamiento.</div></div></div>
             <div class="barras" id="barAmigas"></div>
             <button class="btn mt" data-aviso="Demo: se prepara la tarjeta para imprimir y el mensaje de WhatsApp.">Preparar tarjetas y mensaje</button>
           </div>
           <div class="tarjeta">
-            <div class="cab-t"><div><div class="versal">De qué pueblo vienen</div><h2>Tu zona <span class="mini" style="font-family:var(--sans)">· clientas por pueblo</span></h2></div></div>
+            <div class="cab-t"><div><div class="versal">De qué pueblo vienen</div><h2>Tu zona <span class="mini" style="font-family:var(--sans)">· clientes por pueblo</span></h2></div></div>
             <div class="barras" id="barPueblos"></div>
             <p class="mini" style="margin-top:10px">Si de Motril o Albuñol ya vienen varias, merece la pena un anuncio allí.</p>
           </div>
@@ -709,7 +709,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
             <div class="tarjeta">
               <h2>Tu texto</h2>
               <p class="suave" style="font-size:13.5px;margin:4px 0 12px">Pega lo que ibas a publicar o escríbelo como te salga.</p>
-              <div class="campo"><label for="txOrig">Texto</label><textarea id="txOrig">hoy maderoterapia con una clienta, me encanta como queda la piel!! venid a probar</textarea></div>
+              <div class="campo"><label for="txOrig">Texto</label><textarea id="txOrig">hoy maderoterapia con un cliente, me encanta como queda la piel!! venid a probar</textarea></div>
               <div class="campo"><label for="txRed">Para</label><select id="txRed"><option>Instagram</option><option>TikTok</option><option>Facebook</option><option>Estado de WhatsApp</option></select></div>
               <button class="btn oro" id="mejorar"><svg><use href="#i-ia"/></svg>Mejorar</button>
             </div>
@@ -729,7 +729,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
 
       <!-- ================= CAMPAÑAS ================= -->
       <section class="seccion" id="s-campanas" aria-labelledby="t-cam">
-        <div class="titulo"><div><h1 id="t-cam">Campañas y promociones</h1><p>Cada temporada, todo a la vez: tu web, un mensaje para tus clientas, publicaciones y anuncio.</p></div></div>
+        <div class="titulo"><div><h1 id="t-cam">Campañas y promociones</h1><p>Cada temporada, todo a la vez: tu web, un mensaje para tus clientes, publicaciones y anuncio.</p></div></div>
         <div class="pestanas">
           <button class="on" data-pp="c-anio">Tu año</button>
           <button data-pp="c-promo">Crear una promoción</button>
@@ -745,7 +745,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
               <h2>Tu promoción</h2>
               <div class="campo mt"><label for="pTrat">Tratamiento</label><select id="pTrat"></select></div>
               <div class="rejilla r2" style="gap:10px"><div class="campo"><label for="pPrecio">Precio de la promoción (€)</label><input id="pPrecio" type="number" min="0" value="45"></div><div class="campo"><label for="pFin">Termina el</label><input id="pFin" type="date"></div></div>
-              <div class="campo"><label for="pPara">Para quién</label><select id="pPara"><option value="nuevas">Clientas nuevas</option><option value="todas">Todas</option><option value="dormidas">Las que no vienen hace más de 2 meses</option></select></div>
+              <div class="campo"><label for="pPara">Para quién</label><select id="pPara"><option value="nuevas">Clientes nuevos</option><option value="todas">Todos</option><option value="dormidas">Quienes no vienen hace más de 2 meses</option></select></div>
               <div class="campo"><label for="pFrase">Frase</label><input id="pFrase" value="Empieza el año pensando en ti"></div>
               <p class="mini">Se quita sola de la web el día que termina. Los mensajes solo van a quien aceptó promociones.</p>
             </div>
@@ -782,7 +782,7 @@ main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
         <div class="rejilla r3">
           <div class="tarjeta"><div class="nota-g"><div class="grande">4,9</div><div><div class="estrellas">★★★★★</div><div class="mini" id="numRes"></div></div></div></div>
           <div class="tarjeta"><div class="versal">Objetivo: 50 nuevas en 90 días</div><div class="objetivo"><i id="objBar"></i></div><div class="mini" id="objTx"></div></div>
-          <div class="tarjeta" style="display:flex;gap:14px;align-items:center"><svg class="qr" viewBox="0 0 29 29" id="qrRes" aria-label="Código QR de ejemplo"></svg><div><b style="font-size:14px">QR del mostrador</b><div class="mini">Se pide a todas las clientas por igual, sin nada a cambio.</div><button class="btn peq mt" data-aviso="Demo: se descargaría el cartel con tu QR real de Google.">Descargar cartel</button></div></div>
+          <div class="tarjeta" style="display:flex;gap:14px;align-items:center"><svg class="qr" viewBox="0 0 29 29" id="qrRes" aria-label="Código QR de ejemplo"></svg><div><b style="font-size:14px">QR del mostrador</b><div class="mini">Se pide a todos los clientes por igual, sin nada a cambio.</div><button class="btn peq mt" data-aviso="Demo: se descargaría el cartel con tu QR real de Google.">Descargar cartel</button></div></div>
         </div>
         <div class="filtros mt" id="filtrosRes"></div>
         <div id="listaRes"></div>
@@ -829,7 +829,8 @@ const TRAT = [
   ['gbe', 'Glow Body Experience', 50], ['madero', 'Maderoterapia (bono 5)', 379], ['drenante', 'Plan drenante y moldeador', 300],
   ['limpieza', 'Limpieza facial profunda', 50], ['lifting', 'Lifting facial sin cirugía', 85], ['m-relcc', 'Masaje relajante cuerpo completo', 50],
   ['m-piedras', 'Masaje con piedras calientes', 60], ['peeling', 'Peeling', 45], ['preso', 'Presoterapia', 20], ['lift-pest', 'Lifting de pestañas', 25],
-  ['micro-cejas', 'Micropigmentación de cejas', 150], ['abdomen', 'Plan abdomen y cintura', 450]
+  ['micro-cejas', 'Micropigmentación de cejas', 150], ['abdomen', 'Plan abdomen y cintura', 450],
+  ['m-esp', 'Masaje de espalda', 40], ['m-dep', 'Masaje deportivo', 45], ['bono-hombre', 'Bono Hombre', null], ['bono-pareja', 'Bono Parejas', null]
 ];
 const TN = Object.fromEntries(TRAT.map(t => [t[0], t[1]]));
 
@@ -845,6 +846,9 @@ const CLI = [
   { id: 9, n: 'Elena S.', ini: 'ES', col: '', pue: 'Berja', tel: '600 000 009', desde: 'oct 2024', origen: 'MAPS', ult: -21, prox: null, bono: null, gasto: 380, visitas: 8, cumple: '08-14', etq: [], hist: [['m-relcc', -21], ['limpieza', -55]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: '' },
   { id: 10, n: 'Noelia C.', ini: 'NC', col: 'b', pue: 'Albuñol', tel: '600 000 010', desde: 'nov 2026', origen: 'HOLA', ult: -18, prox: null, bono: null, gasto: 50, visitas: 1, cumple: '02-25', etq: ['nueva', 'seguir'], hist: [['gbe', -18]], perm: { rgpd: 1, com: 1, fotos: 1 }, med: [[-18, 'Primera visita']], nota: 'Le recomendé maderoterapia. Escribirle.' },
   { id: 11, n: 'Raquel J.', ini: 'RJ', col: 'c', pue: 'Santa María del Águila', tel: '600 000 011', desde: 'jul 2025', origen: 'AMIGA', ult: -6, prox: 0, bono: null, gasto: 290, visitas: 6, cumple: '11-03', etq: ['hoy'], hist: [['peeling', -6], ['limpieza', -48]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: '' },
+  { id: 13, n: 'Antonio G.', ini: 'AG', col: 'd', pue: 'El Ejido', tel: '600 000 013', desde: 'nov 2026', origen: 'DEPORTE', ult: -10, prox: 3, bono: { t: 'bono-hombre', u: 2, de: 4 }, gasto: null, visitas: 2, cumple: '10-07', etq: ['hombre', 'bono'], hist: [['m-esp', -10], ['limpieza', -24]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: 'Espalda cargada del gimnasio. Prefiere los sábados.' },
+  { id: 14, n: 'David P.', ini: 'DP', col: 'b', pue: 'Roquetas de Mar', tel: '600 000 014', desde: 'dic 2026', origen: 'PAREJA', ult: -6, prox: 8, bono: { t: 'bono-pareja', u: 1, de: 4 }, gasto: null, visitas: 1, cumple: '01-15', etq: ['hombre', 'pareja', 'bono'], hist: [['bono-pareja', -6]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: 'Viene con su pareja, Laura P. (bono parejas). Fichas enlazadas.' },
+  { id: 15, n: 'Laura P.', ini: 'LP', col: 'c', pue: 'Roquetas de Mar', tel: '600 000 015', desde: 'dic 2026', origen: 'PAREJA', ult: -6, prox: 8, bono: { t: 'bono-pareja', u: 1, de: 4 }, gasto: null, visitas: 1, cumple: '05-21', etq: ['pareja', 'bono'], hist: [['bono-pareja', -6]], perm: { rgpd: 1, com: 1, fotos: 1 }, nota: 'Viene con su pareja, David P. Le regaló el bono por su aniversario.' },
   { id: 12, n: 'Cristina V.', ini: 'CV', col: 'd', pue: 'Roquetas de Mar', tel: '600 000 012', desde: 'may 2026', origen: 'GLOW', ult: -64, prox: null, bono: { t: 'madero', u: 5, de: 5 }, gasto: 429, visitas: 6, cumple: '06-08', etq: ['dormida'], hist: [['madero', -64], ['madero', -71], ['gbe', -120]], perm: { rgpd: 1, com: 1, fotos: 1 }, nota: 'Terminó su bono. Ofrecer mantenimiento.' }
 ];
 const CPID = Object.fromEntries(CLI.map(c => [c.id, c]));
@@ -856,7 +860,7 @@ const esCumpleMes = c => +c.cumple.slice(0, 2) === HOY.getMonth() + 1;
 const SECC = [
   { id: 'hoy', t: 'Hoy', i: 'hoy' },
   { id: 'mensajes', t: 'Mensajes', i: 'msg', n: 0 },
-  { id: 'clientas', t: 'Clientas', i: 'cli' },
+  { id: 'clientes', t: 'Clientes', i: 'cli' },
   { id: 'captacion', t: 'Captación', i: 'cap' },
   { id: 'redes', t: 'Redes y vídeos', i: 'redes', mk: 1 },
   { id: 'campanas', t: 'Campañas', i: 'camp', mk: 1 },
@@ -946,14 +950,14 @@ function pintaHoy() {
     ['cal', citas, 'Citas hoy', `${libres} huecos libres`, 'hoy'],
     ['msg', porContestar, 'Mensajes por contestar', 'Respuestas ya escritas', 'mensajes'],
     ['star', resSin, 'Reseñas sin contestar', '4,9 de media', 'resenas'],
-    ['cap', 14, 'Clientas nuevas este mes', '+5 que el mes pasado', 'captacion']
+    ['cap', 14, 'Clientes nuevos este mes', '+5 que el mes pasado', 'captacion']
   ];
   $('#kpis').innerHTML = K.map(([i, n, q, v, d]) => `<button class="kpi" data-ir="${d}"><div class="ic">${ico(i)}</div><div class="num">${n}</div><div class="que">${q}</div><div class="var">${v}</div></button>`).join('');
 
   const TAREAS = [
     ['msg', '3 recordatorios de cita para mañana', 'Listos para mandar por WhatsApp', 'm-auto'],
     ['cli', 'Noelia vino hace 18 días y no ha vuelto', 'Mensaje de seguimiento preparado', 'seguir'],
-    ['gift', `${CLI.filter(esCumpleMes).length} clientas cumplen años este mes`, 'Felicitación con un detalle', 'cumple'],
+    ['gift', `${CLI.filter(esCumpleMes).length} clientes cumplen años este mes`, 'Felicitación con un detalle', 'cumple'],
     ['star', `${resSin} reseñas con respuesta escrita`, 'Revisar y publicar', 'resenas'],
     ['redes', 'Publicación de hoy lista', 'Vídeo + texto para Instagram', 'redes']
   ];
@@ -977,7 +981,7 @@ document.addEventListener('click', e => {
   const d = t.dataset.tarea, li = t.closest('li');
   if (d === 'm-auto') { ir('mensajes'); $('[data-pp="m-auto"]').click() }
   else if (d === 'seguir') { ir('mensajes'); abreConv('noelia') }
-  else if (d === 'cumple') { ir('clientas'); filtroCli = 'cumple'; pintaCli() }
+  else if (d === 'cumple') { ir('clientes'); filtroCli = 'cumple'; pintaCli() }
   else ir(d);
   li && li.classList.add('hecha');
 });
@@ -985,7 +989,7 @@ $('#verWeb').addEventListener('click', () => {
   const m = $('#movilWeb');
   if (m.querySelector('iframe')) return;
   const f = document.createElement('iframe');
-  f.src = WEB; f.title = 'Tu web, como la ve la clienta'; f.loading = 'lazy';
+  f.src = WEB; f.title = 'Tu web, como la ve el cliente'; f.loading = 'lazy';
   m.appendChild(f);
   $('#verWeb').innerHTML = ico('web') + 'Tu web, en vivo';
   aviso('Es tu web real: tócala para moverte por ella');
@@ -1003,6 +1007,10 @@ const CONV = [
     hilo: [['dia', 'Hoy'], ['ella', 'Buenas, cuánto cuesta la limpieza facial? Y tenéis algo esta semana?', '9:12']],
     props: ['¡Hola, Yolanda! Soy Johanna, de Glow 😊\nLa limpieza facial profunda son 50 €: limpieza, extracción, hidratación, mascarilla y luz LED. Sales con la piel fresca y luminosa.\nEsta semana tengo hueco hoy a las 11:15 o el viernes a las 12:00. ¿Cuál te viene mejor?',
       '¡Hola, Yolanda! La limpieza facial profunda son 50 € y dura una hora, con luz LED al final ✨\n¿Te viene bien hoy a las 11:15 o prefieres el viernes?'] },
+  { id: 'sergio', nombre: 'Sergio', ini: 'SE', col: 'b', hora: '9:30', canal: 'DEPORTE', pend: 1, tipo: 'precio',
+    hilo: [['dia', 'Hoy'], ['ella', 'Buenas, he visto lo del Bono Hombre. ¿Qué lleva? Tengo la espalda fatal del gimnasio', '9:30']],
+    props: ['¡Hola, Sergio! Soy Johanna, de Glow 💪\nEl Bono Hombre lleva limpieza facial profunda, descarga de espalda y cuello, y arreglo de cejas, y te lo ajusto a ti: si la espalda es lo que más te pide, empezamos por ahí.\n¿Te viene bien el jueves a las 19:00 o el sábado por la mañana?',
+      '¡Hola, Sergio! Para esa espalda, la descarga te va a sentar genial 😉 El Bono Hombre la incluye, junto con una limpieza facial profunda y arreglo de cejas.\n¿Te guardo el sábado a las 10:00?'] },
   { id: 'embarazo', nombre: 'Marta', ini: 'MA', col: 'd', hora: '8:55', canal: 'HOLA', pend: 1, tipo: 'salud', bloqueo: 'Responde tú: habla de embarazo, que es un tema de salud. Tu asistente no escribe nada.',
     hilo: [['dia', 'Hoy'], ['ella', 'Hola! Estoy embarazada de 5 meses y tengo las piernas muy hinchadas. ¿Puedo hacerme el drenaje linfático?', '8:55']],
     props: [''] },
@@ -1039,7 +1047,7 @@ function abreConv(id, rapido) {
   convAbierta = id; pintaBandeja();
   $('#chatApp').classList.add('abierto');
   const cli = c.c ? CPID[c.c] : null;
-  $('#chat').innerHTML = `<div class="cab-chat"><button class="volver" aria-label="Volver">${ico('atras', 18)}</button><span class="ini ${CCOL(c)}">${CINI(c)}</span><div><b>${esc(CNOM(c))}</b><span>${cli ? esc(cli.pue) + ' · ' + cli.visitas + (cli.visitas === 1 ? ' visita' : ' visitas') : 'Clienta nueva · llegó por ' + c.canal}</span></div>${cli ? `<button class="btn peq" style="margin-left:auto" data-ficha="${cli.id}">Ficha</button>` : `<button class="btn peq" style="margin-left:auto" data-aviso="Demo: se crea su ficha con nombre, teléfono y de dónde vino.">Crear ficha</button>`}</div>
+  $('#chat').innerHTML = `<div class="cab-chat"><button class="volver" aria-label="Volver">${ico('atras', 18)}</button><span class="ini ${CCOL(c)}">${CINI(c)}</span><div><b>${esc(CNOM(c))}</b><span>${cli ? esc(cli.pue) + ' · ' + cli.visitas + (cli.visitas === 1 ? ' visita' : ' visitas') : 'Cliente nuevo · llegó por ' + c.canal}</span></div>${cli ? `<button class="btn peq" style="margin-left:auto" data-ficha="${cli.id}">Ficha</button>` : `<button class="btn peq" style="margin-left:auto" data-aviso="Demo: se crea su ficha con nombre, teléfono y de dónde vino.">Crear ficha</button>`}</div>
     <div class="hilo" id="hilo">${c.sugerido ? `<span class="dia-sep" style="color:var(--oro)">✦ ${esc(c.sugerido)}</span>` : ''}${c.hilo.map(burb).join('')}</div>
     <div id="zonaProp"></div>`;
   $('#chat .volver').onclick = () => { $('#chatApp').classList.remove('abierto'); convAbierta = null; pintaBandeja() };
@@ -1075,8 +1083,8 @@ const AUTOS = [
   ['💛', 'Cómo estás, a los 3 días', '«¿Qué tal te sientes después de la sesión?»', 1, '2 esta semana'],
   ['📋', 'Tu plan, a los 10 días', 'Para quien vino una vez y no ha reservado: le recuerda su plan.', 1, 'Noelia y 1 más'],
   ['🎂', 'Felicitación de cumpleaños', 'Con un detalle para su próxima visita.', 1, `${CLI.filter(esCumpleMes).length} este mes`],
-  ['🌙', 'Te echo de menos', 'Para quien lleva más de 2 meses sin venir y aceptó promociones.', 0, `${CLI.filter(c => c.ult !== null && c.ult < -60).length} clientas`],
-  ['⭐', 'Reseña después de la visita', 'A todas las clientas, el mismo mensaje, sin regalos a cambio.', 1, ''],
+  ['🌙', 'Te echo de menos', 'Para quien lleva más de 2 meses sin venir y aceptó promociones.', 0, `${CLI.filter(c => c.ult !== null && c.ult < -60).length} clientes`],
+  ['⭐', 'Reseña después de la visita', 'A todos los clientes, el mismo mensaje, sin regalos a cambio.', 1, ''],
   ['🎁', 'Bono regalo: «ya puedes usarlo»', 'A quien recibe un bono, con cómo reservar.', 1, '']
 ];
 function pintaAutos() {
@@ -1092,7 +1100,7 @@ $('#swSola').addEventListener('change', e => aviso(e.target.checked ? 'Respuesta
    ========================================================= */
 let filtroCli = 'todas';
 const FCLI = [
-  ['todas', 'Todas', () => true], ['hoy', 'Vienen hoy', c => c.prox === 0], ['nueva', 'Nuevas', c => c.etq.includes('nueva')],
+  ['todas', 'Todos', () => true], ['hoy', 'Vienen hoy', c => c.prox === 0], ['nueva', 'Nuevos', c => c.etq.includes('nueva')], ['hombres', 'Hombres', c => c.etq.includes('hombre')], ['pareja', 'En pareja', c => c.etq.includes('pareja')],
   ['bono', 'Con bono', c => c.bono && c.bono.u < c.bono.de], ['dormida', 'Sin venir +2 meses', c => c.ult !== null && c.ult < -60],
   ['cumple', 'Cumplen este mes', esCumpleMes], ['seguir', 'Por seguir', c => c.etq.includes('seguir') || (c.visitas === 1 && !c.prox)]
 ];
@@ -1111,12 +1119,12 @@ function pintaCli() {
     if (esCumpleMes(c)) chips.push('<span class="chip">🎂</span>');
     if (c.ult !== null && c.ult < -60) chips.push('<span class="chip alerta">Te echa de menos</span>');
     return `<button class="cli" data-ficha="${c.id}"><span class="ini ${c.col}">${c.ini}</span><span class="tx"><b>${esc(c.n)}</b><span>${esc(c.pue)} · ${haceDias(c.ult)}</span></span><span class="lado">${chips.join('')}</span></button>`;
-  }).join('') || '<p class="suave">No hay ninguna clienta con esa búsqueda.</p>';
+  }).join('') || '<p class="suave">No hay ningun cliente con esa búsqueda.</p>';
 }
 $('#busca').addEventListener('input', pintaCli);
 $('#filtrosCli').addEventListener('click', e => { const b = e.target.closest('[data-fc]'); if (b) { filtroCli = b.dataset.fc; pintaCli() } });
 
-const ORIG = { GLOW: 'Anuncio de Instagram', HOLA: 'Instagram o TikTok', AMIGA: 'Se lo dijo una amiga', REGALO: 'Bono regalo', MAPS: 'Google Maps' };
+const ORIG = { DEPORTE: 'Anuncio para hombres', PAREJA: 'Bono parejas', GLOW: 'Anuncio de Instagram', HOLA: 'Instagram o TikTok', AMIGA: 'Se lo dijo una amiga', REGALO: 'Bono regalo', MAPS: 'Google Maps' };
 function ficha(id) {
   const c = CPID[id]; if (!c) return;
   const bono = c.bono ? `<div class="tarjeta"><div class="cab-t"><h3>Bono · ${esc(TN[c.bono.t])}</h3><span class="der chip ${c.bono.u >= c.bono.de ? 'aviso' : 'oro'}">${c.bono.u} de ${c.bono.de}</span></div><div class="bono-barra">${Array.from({ length: c.bono.de }, (_, i) => `<i class="${i < c.bono.u ? 'u' : ''}"></i>`).join('')}</div><div class="mini">${c.bono.u >= c.bono.de ? 'Terminado: buen momento para ofrecerle mantenimiento.' : `Le quedan ${c.bono.de - c.bono.u} sesiones.`}</div></div>` : '';
@@ -1127,15 +1135,15 @@ function ficha(id) {
       <div class="mini" style="margin:8px 0 10px">Un registro solo para ti, para seguir su evolución. Nunca se publica. En la demo no hay medidas ni fotos.</div>
       <div class="siluetas"><figure>${ico('silueta')}<figcaption>Ilustración · ${esc(c.med[0][1])}</figcaption></figure><figure>${ico('silueta')}<figcaption>Ilustración · ${esc(c.med[c.med.length - 1][1])}</figcaption></figure></div></div>`
     : `<div class="protegido"><div class="cab-t">${ico('lock', 15)} Seguimiento</div><div class="mini">${P.fotos ? 'Aún sin medidas.' : 'No ha dado permiso para fotos de seguimiento.'}</div></div>`;
-  $('#hojaCaja').innerHTML = `<div class="cab-h"><span class="versal">Ficha de clienta</span><button class="cerrar" data-cierra aria-label="Cerrar">×</button></div>
+  $('#hojaCaja').innerHTML = `<div class="cab-h"><span class="versal">Ficha de cliente</span><button class="cerrar" data-cierra aria-label="Cerrar">×</button></div>
     <div class="cuerpo-h">
-      <div class="ficha-top"><span class="ini ${c.col}">${c.ini}</span><div><h2 id="hojaTit">${esc(c.n)}</h2><div class="mini">${esc(c.pue)} · clienta desde ${c.desde}</div></div></div>
+      <div class="ficha-top"><span class="ini ${c.col}">${c.ini}</span><div><h2 id="hojaTit">${esc(c.n)}</h2><div class="mini">${esc(c.pue)} · cliente desde ${c.desde}</div></div></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn wa" data-aviso="Demo: se abre su chat de WhatsApp">${ico('wa')}WhatsApp</button><button class="btn" data-aviso="Demo: se abre tu agenda para darle cita">Darle cita</button><button class="btn" data-aviso="Demo: se apunta la visita y se descuenta del bono">+ Apuntar visita</button></div>
       <div class="datos">
         <div><small>Última visita</small><b>${haceDias(c.ult)}</b></div>
         <div><small>Próxima cita</small><b>${c.prox === null ? 'Sin cita' : c.prox === 0 ? 'Hoy' : fCorta(diasA(c.prox))}</b></div>
         <div><small>Visitas</small><b>${c.visitas}</b></div>
-        <div><small>Ha gastado</small><b>${c.gasto} €</b></div>
+        <div><small>Ha gastado</small><b>${c.gasto == null ? 'Bono por definir' : c.gasto + ' €'}</b></div>
         <div><small>Llegó por</small><b>${ORIG[c.origen]} <span class="chip" style="margin-left:4px">${c.origen}</span></b></div>
         <div><small>Cumpleaños</small><b>${+c.cumple.slice(3)} de ${fmt(new Date(2026, +c.cumple.slice(0, 2) - 1, 1), { month: 'long' })}</b></div>
       </div>
@@ -1169,9 +1177,9 @@ function pintaCaptacion() {
   }).join('');
   anima($('#embudo'));
   $('#pierden').textContent = 'de 18 que vinieron, solo 6 compraron bono. Al terminar la primera visita, siéntate 5 minutos con ella y ofrécele su plan con dos opciones.';
-  const PAL = [['GLOW', 'Anuncios', 24, 9], ['HOLA', 'Instagram y TikTok', 15, 5], ['AMIGA', 'Recomendación', 8, 6], ['REGALO', 'Bono regalo', 6, 5], ['MAPS', 'Google', 5, 3]];
+  const PAL = [['GLOW', 'Anuncios', 24, 9], ['HOLA', 'Instagram y TikTok', 15, 5], ['AMIGA', 'Recomendación', 8, 6], ['REGALO', 'Bono regalo', 6, 5], ['MAPS', 'Google', 5, 3], ['PAREJA', 'Bono parejas', 4, 3], ['DEPORTE', 'Anuncio para hombres', 7, 2]];
   $('#palabras').innerHTML = PAL.map(([p, d, m, c]) => `<div class="palabra"><code>${p}</code><div class="de">${d}</div><div class="n">${m}<small>mensajes · ${c} citas</small></div></div>`).join('');
-  barras($('#barAmigas'), [['María José G.', 3, 'Ha traído a 3 amigas'], ['Lucía M.', 2], ['Raquel J.', 1], ['Elena S.', 1]]);
+  barras($('#barAmigas'), [['María José G.', 3, 'Ha traído a 3 amigas'], ['Lucía M.', 2], ['Antonio G.', 1, 'Trajo a un amigo del gimnasio'], ['Raquel J.', 1]]);
   barras($('#barPueblos'), [['El Ejido', 41], ['Roquetas de Mar', 17], ['Vícar y La Mojonera', 11], ['Adra y Berja', 9], ['Almería capital', 4], ['Costa de Granada', 3]]);
   pintaKanban();
 }
@@ -1183,9 +1191,11 @@ const LEADS = [
   { id: 'e', n: 'Sara M.', canal: 'REGALO', que: 'Glow Body Experience', col: 2, sig: `Cita ${fCorta(diasA(4))}` },
   { id: 'f', n: 'Rocío F.', canal: 'GLOW', que: 'Plan drenante', col: 3, sig: 'Ofrecer el bono: lo está pensando' },
   { id: 'g', n: 'Noelia C.', canal: 'HOLA', que: 'Maderoterapia', col: 3, sig: 'Seguimiento a los 18 días' },
+  { id: 'i', n: 'Sergio M.', canal: 'DEPORTE', que: 'Bono Hombre', col: 1, sig: 'Preguntó por la descarga de espalda' },
+  { id: 'j', n: 'Rubén y Marina', canal: 'PAREJA', que: 'Bono Parejas', col: 2, sig: `Cita ${fCorta(diasA(6))}, los dos` },
   { id: 'h', n: 'Patricia N.', canal: 'HOLA', que: 'Plan abdomen', col: 4, sig: 'Compró bono de 5' }
 ];
-const COLS = ['Nuevas', 'Hablando', 'Con cita', 'Vino una vez', 'Clienta con bono'];
+const COLS = ['Nuevos', 'Hablando', 'Con cita', 'Vino una vez', 'Con bono'];
 function pintaKanban() {
   $('#kanban').innerHTML = COLS.map((t, i) => {
     const L = LEADS.filter(l => l.col === i);
@@ -1201,7 +1211,7 @@ $('#kanban').addEventListener('click', e => { const b = e.target.closest('[data-
 function mueveLead(id, col) {
   const l = LEADS.find(x => x.id === id); if (!l || col < 0 || col >= COLS.length || l.col === col) { pintaKanban(); return }
   l.col = col; pintaKanban();
-  aviso(col === 4 ? `¡${l.n} ya es clienta con bono! 🎉` : `${l.n} → ${COLS[col]}`);
+  aviso(col === 4 ? `¡${l.n} ya es cliente con bono! 🎉` : `${l.n} → ${COLS[col]}`);
 }
 
 /* =========================================================
@@ -1214,7 +1224,7 @@ const PLAN = [
   [{ img: 'mad', t: 'Las maderas, de cerca (sonido real)', red: 'Reels · TikTok' }],
   [{ img: 'cab', t: 'Tu cabina: así es tu hora en Glow', red: 'Instagram' }],
   [{ img: 'apa', t: 'Aparatología: para qué sirve cada aparato', red: 'Reels' }, { img: 'ret', t: 'Bono regalo: quedan pocos días', red: 'Estados de WhatsApp' }],
-  [{ img: 'cin', t: 'Reseña de una clienta, leída por ti', red: 'Instagram · Facebook' }],
+  [{ img: 'cin', t: 'Reseña de un cliente, leída por ti', red: 'Instagram · Facebook' }],
   []
 ];
 function pintaSemana() {
@@ -1260,10 +1270,10 @@ $('#mejorar').addEventListener('click', () => {
   const gancho = { maderoterapia: '¿Sabes lo que hace la madera en tu piel? 🌿', 'limpieza facial': 'Tu piel después de una hora solo para ella ✨', 'drenaje linfático': 'Piernas ligeras otra vez 🍃', masaje: 'Una hora solo para ti 🤍', tratamiento: 'Hoy en Glow… ✨' }[tema];
   const corto = red === 'Estado de WhatsApp';
   const nuevo = corto ? `${gancho}\nHoy, ${tema} en la cabina. ¿Te apetece? Escríbeme «HOLA» 💬`
-    : `${gancho}\n\nHoy, sesión de ${tema} con una clienta. Me encanta ver cómo queda la piel: más suave, con más luz.\n\nEn Glow te atiendo yo, en persona, con aparatología de última generación y productos profesionales.\n\n💬 Escríbeme «HOLA» por WhatsApp y te preparo tu valoración gratis.\n📍 Paseo de las Lomas, 114 · El Ejido${red === 'TikTok' ? '\n\n#maderoterapia #estetica #elejido #almeria' : '\n\n#ElEjido #EsteticaElEjido #' + tema.replace(/\s/g, '') + ' #GlowBiosthetic #Almeria #Roquetas'}`;
+    : `${gancho}\n\nHoy, sesión de ${tema} con un cliente. Me encanta ver cómo queda la piel: más suave, con más luz.\n\nEn Glow te atiendo yo, en persona, con aparatología de última generación y productos profesionales.\n\n💬 Escríbeme «HOLA» por WhatsApp y te preparo tu valoración gratis.\n📍 Paseo de las Lomas, 114 · El Ejido${red === 'TikTok' ? '\n\n#maderoterapia #estetica #elejido #almeria' : '\n\n#ElEjido #EsteticaElEjido #' + tema.replace(/\s/g, '') + ' #GlowBiosthetic #Almeria #Roquetas'}`;
   const out = $('#txNuevo'); out.textContent = '';
   let i = 0; const paso = () => { out.textContent = nuevo.slice(0, i += 4); if (i < nuevo.length) requestAnimationFrame(paso) }; RM ? out.textContent = nuevo : paso();
-  $('#txCheck').innerHTML = [['si', '✓', 'Empieza con una pregunta o un gancho'], ['si', '✓', 'Llamada clara: la palabra «HOLA»'], ['si', '✓', 'Sin prometer centímetros ni kilos'], ['mas', '+', red === 'TikTok' ? 'Dilo tú a cámara en los 2 primeros segundos' : 'Acompáñalo con un vídeo corto de la sesión (sin cara de la clienta)']].map(([c, m, t]) => `<li class="${c}"><span class="m">${m}</span>${t}</li>`).join('');
+  $('#txCheck').innerHTML = [['si', '✓', 'Empieza con una pregunta o un gancho'], ['si', '✓', 'Llamada clara: la palabra «HOLA»'], ['si', '✓', 'Sin prometer centímetros ni kilos'], ['mas', '+', red === 'TikTok' ? 'Dilo tú a cámara en los 2 primeros segundos' : 'Acompáñalo con un vídeo corto de la sesión (sin cara de el cliente)']].map(([c, m, t]) => `<li class="${c}"><span class="m">${m}</span>${t}</li>`).join('');
 });
 $('#copiarTx').addEventListener('click', () => copiar($('#txNuevo').textContent));
 
@@ -1272,15 +1282,21 @@ const IDEAS = [
   ['navidad', 'Navidad', 'Tu cabina con luces', 'Un plano lento de la cabina con la guirnalda encendida y música navideña.'],
   ['navidad', 'Navidad', 'Antes de la cena de empresa', 'Limpieza facial: «Llega a la cena con la piel luminosa».'],
   ['siempre', 'Siempre funciona', 'Responde una pregunta', '«¿Duele la maderoterapia?» Contesta tú a cámara en 20 segundos.'],
-  ['siempre', 'Siempre funciona', 'Un día contigo', 'Desde que abres hasta la primera clienta, en 10 planos.'],
+  ['siempre', 'Siempre funciona', 'Un día contigo', 'Desde que abres hasta la primera cliente, en 10 planos.'],
   ['siempre', 'Siempre funciona', 'Lee una reseña', 'Lee una reseña real de Google y da las gracias. Cercano y creíble.'],
   ['enero', 'Enero', 'Empieza por ti', 'Plan de 5 sesiones para empezar el año cuidándote. Sin prometer kilos.'],
   ['enero', 'Enero', 'Tu piel después de las fiestas', 'Limpieza y peeling: renovar la piel tras diciembre.'],
-  ['verano', 'Primavera y verano', 'Piernas ligeras', 'Drenaje y presoterapia para el calor de Almería.']
+  ['verano', 'Primavera y verano', 'Piernas ligeras', 'Drenaje y presoterapia para el calor de Almería.'],
+  ['ellos', 'Para ellos', 'Bono Hombre en 15 segundos', 'Limpieza facial y descarga de espalda de un cliente, de espaldas y con su permiso.'],
+  ['ellos', 'Para ellos', 'Después del invernadero o del pádel', 'Descarga de espalda: «Tu espalda también se merece un rato».'],
+  ['ellos', 'Para ellos', 'Día del Padre', 'Bono regalo para él: «Los padres también se cuidan».'],
+  ['pareja', 'En pareja', 'Plan en pareja', 'La cabina preparada para dos: velas, música y vuestro bono.'],
+  ['pareja', 'En pareja', 'Ella le regala a él', 'Reel corto: el bono parejas como regalo de aniversario o San Valentín.'],
+  ['pareja', 'En pareja', 'Trae a una amiga', 'Dos amigas (o amigos) juntos en la cabina: descuento para los dos.']
 ];
 let filtroIdea = 'navidad';
 function pintaIdeas() {
-  const F = [['navidad', 'Navidad'], ['enero', 'Enero'], ['verano', 'Verano'], ['siempre', 'Siempre funcionan']];
+  const F = [['navidad', 'Navidad'], ['enero', 'Enero'], ['ellos', 'Para ellos'], ['pareja', 'En pareja'], ['verano', 'Verano'], ['siempre', 'Siempre funcionan']];
   $('#filtrosIdeas').innerHTML = F.map(([k, t]) => `<button data-fi="${k}" class="${filtroIdea === k ? 'on' : ''}">${t}</button>`).join('');
   $('#ideas').innerHTML = IDEAS.filter(i => i[0] === filtroIdea).map(([, tp, b, p]) => `<div class="idea"><span class="tipo">${tp}</span><b>${b}</b><p>${p}</p></div>`).join('');
 }
@@ -1298,7 +1314,7 @@ const TEMPS = [
   { id: 'verano', em: '☀️', t: 'Piernas ligeras', f: '15 may – 15 jul', d: [5, 15, 7, 15], web: 'Luz de verano. Plan drenante destacado.', wa: 'Con el calor llegan las piernas cansadas ☀️ Te preparo tu plan drenante.', post: 'Drenaje + presoterapia: «piernas ligeras para el verano».', ad: 'Plan drenante · 30 km.' },
   { id: 'agosto', em: '🌊', t: 'Verano en la costa', f: '16 jul – 31 ago', d: [7, 16, 8, 31], web: 'Horario de verano. Faciales con protección solar.', wa: 'Cuida tu piel este verano 🌊', post: 'Consejos de piel y sol en 20 s.', ad: 'Costa: Almerimar, Balerma, Adra.' },
   { id: 'vuelta', em: '🍂', t: 'Vuelta a ti', f: 'septiembre', d: [9, 1, 9, 30], web: 'Tonos otoño. Limpieza y peeling tras el sol.', wa: 'Después del verano tu piel pide mimos 🍂', post: 'Peeling: renovar la piel tras el verano.', ad: 'Facial · 30 km.' },
-  { id: 'black', em: '🖤', t: 'Black Friday', f: 'última sem. nov', d: [11, 23, 11, 30], web: 'Negro y oro puro. Bonos con un detalle extra.', wa: '🖤 Esta semana, tu bono con un detalle extra de regalo.', post: 'Cuenta atrás en estados de WhatsApp.', ad: 'Bonos · clientas antiguas.' }
+  { id: 'black', em: '🖤', t: 'Black Friday', f: 'última sem. nov', d: [11, 23, 11, 30], web: 'Negro y oro puro. Bonos con un detalle extra.', wa: '🖤 Esta semana, tu bono con un detalle extra de regalo.', post: 'Cuenta atrás en estados de WhatsApp.', ad: 'Bonos · clientes antiguas.' }
 ];
 const enTemp = t => { const m = HOY.getMonth() + 1, d = HOY.getDate(), v = m * 100 + d, a = t.d[0] * 100 + t.d[1], b = t.d[2] * 100 + t.d[3]; return a <= b ? v >= a && v <= b : v >= a || v <= b };
 let tempSel = (TEMPS.find(enTemp) || TEMPS[0]).id;
@@ -1308,7 +1324,7 @@ function pintaAnio() {
   $('#campDet').innerHTML = `<div class="cab-t"><span style="font-size:28px">${t.em}</span><div><div class="versal">${t.f}</div><h2>${t.t}</h2></div><span class="der">${enTemp(t) ? '<span class="chip oro">En marcha</span>' : '<span class="chip">Preparada</span>'}</span></div>
     <div class="piezas">
       <div class="pieza"><div class="cab-t">${ico('web', 18)} Tu web</div><p>${esc(t.web)}</p></div>
-      <div class="pieza"><div class="cab-t"><svg width="18" height="18" style="color:var(--wa)"><use href="#i-wa"/></svg> Mensaje a tus clientas</div><p>${esc(t.wa)}</p></div>
+      <div class="pieza"><div class="cab-t"><svg width="18" height="18" style="color:var(--wa)"><use href="#i-wa"/></svg> Mensaje a tus clientes</div><p>${esc(t.wa)}</p></div>
       <div class="pieza"><div class="cab-t">${ico('redes', 18)} Publicaciones</div><p>${esc(t.post)}</p></div>
       <div class="pieza"><div class="cab-t">${ico('mk', 18)} Anuncio</div><p>${esc(t.ad)}</p></div>
     </div>
@@ -1328,9 +1344,9 @@ function pintaPromo() {
   const fin = $('#pFin').value ? new Date($('#pFin').value + 'T12:00') : null;
   const para = $('#pPara').value, frase = $('#pFrase').value.trim();
   $('#promoPrev').innerHTML = `<span class="versal">${esc(frase || 'Promoción')}</span><h3>${esc(nombre)}</h3><div class="precio dorado">${pr} €</div><div class="hasta">${fin ? 'Hasta el ' + fmt(fin, { day: 'numeric', month: 'long' }) : ''}${para === 'nuevas' ? ' · Para tu primera vez' : ''}</div><span class="pill">Lo quiero · WhatsApp</span>${pr > base ? '<div class="mini" style="margin-top:10px;color:var(--aviso)">Ojo: es más caro que en tu carta (' + base + ' €).</div>' : ''}`;
-  $('#pParaTx').textContent = { nuevas: 'quien te escriba', todas: 'todas tus clientas (con permiso)', dormidas: 'las que no vienen hace más de 2 meses' }[para];
-  const n = { nuevas: 'quien escriba', todas: CLI.filter(c => c.perm.com).length + ' clientas', dormidas: CLI.filter(c => c.perm.com && c.ult !== null && c.ult < -60).length + ' clientas' }[para];
-  $('#pMsg').textContent = `${para === 'dormidas' ? '¡Hola! Hace tiempo que no te veo y te echo de menos 🤍 ' : '¡Hola, guapa! ✨ '}${frase ? frase + ': ' : ''}${nombre.toLowerCase()} a ${pr} €${fin ? ' hasta el ' + fmt(fin, { day: 'numeric', month: 'long' }) : ''}. ¿Te guardo un hueco?\n\n(Se prepara uno a uno para ${n}, y lo mandas tú. Las que no aceptaron promociones no lo reciben.)`;
+  $('#pParaTx').textContent = { nuevas: 'quien te escriba', todas: 'todos tus clientes (con permiso)', dormidas: 'quienes no vienen hace más de 2 meses' }[para];
+  const n = { nuevas: 'quien escriba', todas: CLI.filter(c => c.perm.com).length + ' clientes', dormidas: CLI.filter(c => c.perm.com && c.ult !== null && c.ult < -60).length + ' clientes' }[para];
+  $('#pMsg').textContent = `${para === 'dormidas' ? '¡Hola! Hace tiempo que no te veo y te echo de menos 🤍 ' : '¡Hola, guapa! ✨ '}${frase ? frase + ': ' : ''}${nombre.toLowerCase()} a ${pr} €${fin ? ' hasta el ' + fmt(fin, { day: 'numeric', month: 'long' }) : ''}. ¿Te guardo un hueco?\n\n(Se prepara uno a uno para ${n}, y lo mandas tú. Quien no aceptó promociones no lo recibe.)`;
 }
 ['pTrat', 'pPrecio', 'pFin', 'pPara', 'pFrase'].forEach(id => $('#' + id).addEventListener('input', pintaPromo));
 $('#pCopiar').addEventListener('click', () => copiar($('#pMsg').textContent.split('\n\n(')[0], 'Mensaje copiado'));
@@ -1342,7 +1358,7 @@ function pintaAnuncio() {
   $('#aZona').textContent = km <= 15 ? 'El Ejido, Almerimar, Santa María del Águila y Balerma.' : km <= 30 ? 'El Ejido, Roquetas, Vícar, La Mojonera, Berja, Dalías y Adra.' : km <= 45 ? 'Todo el Poniente y Almería capital.' : 'Poniente, Almería capital y costa de Granada (Albuñol, Castell de Ferro).';
   const lo = Math.round(tot / 20), hi = Math.round(tot / 12);
   const c = n => Math.round(n * .38 * .8);
-  $('#aCalc').innerHTML = `<div><small>Inviertes</small><b>${tot} €</b></div><div><small>Conversaciones</small><b>${lo}–${hi}</b></div><div><small>Vendrían</small><b>${c(lo)}–${c(hi)}</b></div><div><small>Cada clienta te cuesta</small><b>${c(hi) ? Math.round(tot / c(hi)) : '—'}–${c(lo) ? Math.round(tot / c(lo)) : '—'} €</b></div>`;
+  $('#aCalc').innerHTML = `<div><small>Inviertes</small><b>${tot} €</b></div><div><small>Conversaciones</small><b>${lo}–${hi}</b></div><div><small>Vendrían</small><b>${c(lo)}–${c(hi)}</b></div><div><small>Cada cliente te cuesta</small><b>${c(hi) ? Math.round(tot / c(hi)) : '—'}–${c(lo) ? Math.round(tot / c(lo)) : '—'} €</b></div>`;
 }
 ['aDia', 'aDias', 'aKm'].forEach(id => $('#' + id).addEventListener('input', pintaAnuncio));
 
@@ -1350,13 +1366,13 @@ function pintaAnuncio() {
    RESEÑAS (ejemplos inventados)
    ========================================================= */
 const RES = [
-  { id: 1, n: 'Clienta de ejemplo A', e: 5, h: 'hace 2 días', t: 'Johanna es un amor. Me hice la limpieza facial y salí con la piel increíble. El sitio es precioso y te tratan como en casa.', resp: null,
+  { id: 1, n: 'Cliente de ejemplo A', e: 5, h: 'hace 2 días', t: 'Johanna es un amor. Me hice la limpieza facial y salí con la piel increíble. El sitio es precioso y te tratan como en casa.', resp: null,
     prop: '¡Muchas gracias por tus palabras! 🤍 Me alegra muchísimo que salieras tan contenta con tu limpieza facial. Aquí tienes tu casa siempre que quieras. ¡Un abrazo!\nJohanna' },
-  { id: 2, n: 'Clienta de ejemplo B', e: 5, h: 'hace 5 días', t: 'Llevo 3 sesiones del plan de maderoterapia y estoy encantada. Me mide cada vez y lo explica todo con mucha paciencia.', resp: null,
+  { id: 2, n: 'Cliente de ejemplo B', e: 5, h: 'hace 5 días', t: 'Llevo 3 sesiones del plan de maderoterapia y estoy encantada. Me mide cada vez y lo explica todo con mucha paciencia.', resp: null,
     prop: '¡Gracias de corazón! ✨ Es un gusto acompañarte en tu plan. Seguimos juntas en las próximas sesiones. ¡Te espero!\nJohanna' },
-  { id: 3, n: 'Clienta de ejemplo C', e: 4, h: 'hace 1 semana', t: 'Muy buen trato y el masaje genial. Le pongo 4 porque me costó aparcar.', resp: null,
+  { id: 3, n: 'Cliente de ejemplo C', e: 4, h: 'hace 1 semana', t: 'Muy buen trato y el masaje genial. Le pongo 4 porque me costó aparcar.', resp: null,
     prop: '¡Gracias por venir y por tu reseña! 😊 Qué bien que disfrutaras del masaje. Lo del aparcamiento te entiendo: en el Paseo de las Lomas suele haber sitio en las calles de detrás. ¡Te espero pronto!\nJohanna' },
-  { id: 4, n: 'Clienta de ejemplo D', e: 5, h: 'hace 3 semanas', t: 'Me regalaron el bono y fue una maravilla. Repetiré seguro.', resp: '¡Qué ilusión leerte! 🎁 Gracias por confiar en mí. ¡Te espero para la próxima!\nJohanna' }
+  { id: 4, n: 'Cliente de ejemplo D', e: 5, h: 'hace 3 semanas', t: 'Me regalaron el bono y fue una maravilla. Repetiré seguro.', resp: '¡Qué ilusión leerte! 🎁 Gracias por confiar en mí. ¡Te espero para la próxima!\nJohanna' }
 ];
 const PROHIBIDAS = [/\bcm\b|cent[ií]metro|kilo|\bkg\b/i, /m[eé]dic|diagn[oó]stic|enfermedad|embaraz/i, /descuento|regalo a cambio|gratis si/i];
 function revisa(t) {
@@ -1410,7 +1426,7 @@ $('#listaRes').addEventListener('click', e => {
    ARRANQUE
    ========================================================= */
 ENTRA.hoy = pintaHoy;
-ENTRA.clientas = pintaCli;
+ENTRA.clientes = pintaCli;
 ENTRA.captacion = pintaCaptacion;
 ENTRA.redes = () => { pintaSemana(); pintaVideos(); pintaIdeas() };
 ENTRA['m-auto'] = pintaAutos;
