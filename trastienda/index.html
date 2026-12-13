@@ -1,0 +1,1425 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#120D0A">
+<title>Trastienda · Glow Biosthetic</title>
+<link rel="icon" href="media/glow-icono.png">
+<style>@font-face { font-family: 'Allura'; font-style: normal; font-weight: 400; font-display: swap; src: url(media/fuentes/allura-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 400; font-display: swap; src: url(media/fuentes/montserrat-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 500; font-display: swap; src: url(media/fuentes/montserrat-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 600; font-display: swap; src: url(media/fuentes/montserrat-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 500; font-display: swap; src: url(media/fuentes/playfair-display-italic.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 500; font-display: swap; src: url(media/fuentes/playfair-display-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 600; font-display: swap; src: url(media/fuentes/playfair-display-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+:root{
+  --noche:#120D0A;--cafe:#1B1410;--tarjeta:#231A14;--tarjeta-2:#2C2119;--linea:#3B2E24;--linea-2:#4A3a2c;
+  --oro:#D9B877;--oro-viejo:#B8914F;--oro-brillo:#F3DFAE;--oro-suave:rgba(217,184,119,.12);
+  --oro-metal:linear-gradient(135deg,#A87B3A 0%,#E8CB8A 38%,#FFF1C9 50%,#D4AE68 62%,#9C7330 100%);
+  --texto:#F4EADB;--texto-2:#C9B8A3;--texto-3:#9A8874;
+  --bien:#8BC48A;--aviso:#E6B450;--alerta:#E0727E;--wa:#25D366;
+  --serif:"Playfair Display",Georgia,serif;--sans:Montserrat,"Segoe UI",system-ui,sans-serif;--firma:Allura,"Segoe Script",cursive;
+  --ease:cubic-bezier(.22,1,.36,1);--r:18px;--lado:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--noche);color:var(--texto);font:400 15px/1.5 var(--sans);min-height:100vh;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+a{color:var(--oro)}
+:focus-visible{outline:2px solid var(--oro);outline-offset:2px;border-radius:8px}
+.oculto{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.2}
+.versal{font:600 11px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--oro)}
+.firma{font-family:var(--firma);font-weight:400;line-height:1}
+.dorado{background:var(--oro-metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.suave{color:var(--texto-2)}
+.mini{font-size:12px;color:var(--texto-3)}
+
+/* ---------- estructura ---------- */
+.app{display:grid;grid-template-columns:minmax(0,1fr);min-height:100vh}
+.app>div{min-width:0}
+.lateral{display:none}
+.cabeza{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:10px var(--lado);background:rgba(18,13,10,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--linea)}
+.cabeza .logo{height:30px;width:auto}
+.cambia{margin-left:auto;display:flex;background:var(--tarjeta);border:1px solid var(--linea);border-radius:999px;padding:3px;font-size:12px;font-weight:600}
+.cambia a,.cambia span{padding:7px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.cambia a{color:var(--texto-2)}
+.cambia span{background:var(--oro-metal);color:#2B1F17}
+img.yo{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:1.5px solid var(--oro);flex:none}
+main{padding:18px var(--lado) 110px;max-width:1180px;width:100%;margin:0 auto}
+.demo-aviso{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--texto-2);border:1px dashed var(--linea-2);border-radius:12px;padding:8px 12px;margin-bottom:16px}
+.demo-aviso b{color:var(--oro)}
+
+/* barra inferior (móvil) */
+.abajo{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(27,20,16,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--linea-2);border-radius:22px;padding:6px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.abajo button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px;border-radius:16px;font-size:10.5px;font-weight:600;color:var(--texto-3);position:relative}
+.abajo button svg{width:22px;height:22px}
+.abajo button.on{color:var(--oro);background:var(--oro-suave)}
+.punto{position:absolute;top:3px;right:calc(50% - 20px);min-width:17px;height:17px;border-radius:9px;background:var(--alerta);color:#fff;font-size:10px;line-height:17px;text-align:center;padding:0 4px}
+
+@media(min-width:1024px){
+  :root{--lado:34px}
+  .app{grid-template-columns:268px minmax(0,1fr)}
+  .lateral{display:flex;flex-direction:column;position:sticky;top:0;height:100vh;padding:26px 18px;border-right:1px solid var(--linea);background:var(--cafe)}
+  .lateral .logo{width:170px;margin:0 auto 6px}
+  .lateral .quien{display:flex;align-items:center;gap:12px;margin:22px 6px 18px;padding:12px;border-radius:16px;background:var(--tarjeta)}
+  .lateral .quien .yo{width:44px;height:44px}
+  .lateral nav{display:flex;flex-direction:column;gap:3px}
+  .lateral nav button{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:12px;color:var(--texto-2);font-weight:500;text-align:left;position:relative}
+  .lateral nav button svg{width:20px;height:20px;flex:none}
+  .lateral nav button:hover{background:var(--tarjeta);color:var(--texto)}
+  .lateral nav button.on{background:var(--oro-suave);color:var(--oro)}
+  .lateral nav button.on::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:var(--oro)}
+  .lateral nav .cuenta{margin-left:auto;background:var(--alerta);color:#fff;font-size:11px;font-weight:600;border-radius:9px;padding:1px 7px}
+  .lateral .pie-lat{margin-top:auto;font-size:11.5px;color:var(--texto-3);padding:0 8px}
+  .cabeza .logo,.cabeza .yo{display:none}
+  .cabeza{padding:14px var(--lado)}
+  .abajo{display:none}
+  main{padding:26px var(--lado) 60px}
+}
+
+/* ---------- piezas comunes ---------- */
+.seccion{display:none;animation:entra .45s var(--ease)}
+.seccion.on{display:block}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.titulo{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:4px 0 18px}
+.titulo h1{font-size:28px}
+.titulo p{margin:4px 0 0;color:var(--texto-2);font-size:14px;max-width:60ch}
+.titulo .acciones{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+@media(min-width:1024px){.titulo h1{font-size:34px}}
+.tarjeta{background:var(--tarjeta);border:1px solid var(--linea);border-radius:var(--r);padding:18px}
+.tarjeta h2{font-size:19px;margin-bottom:4px}
+.tarjeta h3{font-size:16px}
+.tarjeta .cab-t{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.tarjeta .cab-t .der{margin-left:auto}
+.rejilla{display:grid;gap:14px}
+@media(min-width:700px){.r2{grid-template-columns:1fr 1fr}.r3{grid-template-columns:repeat(3,1fr)}.r4{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:699px){.r4{grid-template-columns:1fr 1fr}}
+.r-21{display:grid;gap:14px}
+@media(min-width:1024px){.r-21{grid-template-columns:1.6fr 1fr}}
+.mt{margin-top:14px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:999px;font-weight:600;font-size:13.5px;border:1px solid var(--linea-2);background:var(--tarjeta-2);color:var(--texto);transition:transform .2s var(--ease),background .2s;white-space:nowrap;text-decoration:none}
+.btn:hover{background:#352820}
+.btn:active{transform:scale(.97)}
+.btn.oro{background:var(--oro-metal);color:#2B1F17;border-color:transparent}
+.btn.wa{background:var(--wa);color:#08361a;border-color:transparent}
+.btn.peq{padding:7px 12px;font-size:12.5px}
+.btn svg{width:16px;height:16px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:600;background:var(--tarjeta-2);color:var(--texto-2);border:1px solid var(--linea);white-space:nowrap}
+.chip.oro{color:var(--oro);border-color:rgba(217,184,119,.4);background:var(--oro-suave)}
+.chip.bien{color:var(--bien);border-color:rgba(139,196,138,.4)}
+.chip.aviso{color:var(--aviso);border-color:rgba(230,180,80,.4)}
+.chip.alerta{color:var(--alerta);border-color:rgba(224,114,126,.45)}
+.chip svg{width:13px;height:13px}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;margin-bottom:14px}
+.filtros::-webkit-scrollbar{display:none}
+.filtros button{padding:8px 14px;border-radius:999px;border:1px solid var(--linea);background:var(--tarjeta);font-size:13px;font-weight:500;color:var(--texto-2);white-space:nowrap}
+.filtros button.on{background:var(--oro-suave);border-color:rgba(217,184,119,.5);color:var(--oro)}
+.filtros button .n{opacity:.7;margin-left:4px}
+
+/* pestañas internas */
+.pestanas{display:flex;gap:4px;background:var(--tarjeta);border:1px solid var(--linea);border-radius:14px;padding:4px;margin-bottom:16px;overflow-x:auto;scrollbar-width:none}
+.pestanas button{flex:1;padding:9px 12px;border-radius:10px;font-weight:600;font-size:13px;color:var(--texto-2);white-space:nowrap}
+.pestanas button.on{background:var(--tarjeta-2);color:var(--oro);box-shadow:inset 0 0 0 1px var(--linea-2)}
+.panel-p{display:none}.panel-p.on{display:block;animation:entra .35s var(--ease)}
+
+/* ---------- HOY ---------- */
+.saludo{position:relative;overflow:hidden;border-radius:24px;padding:22px;background:radial-gradient(120% 140% at 100% 0%,rgba(217,184,119,.22),transparent 55%),linear-gradient(160deg,#2a1e15,#18110d);border:1px solid var(--linea-2);display:flex;gap:16px;align-items:center}
+.saludo .yo{width:64px;height:64px;border-width:2px}
+.saludo h1{font-size:26px}
+.saludo p{margin:4px 0 0;color:var(--texto-2);font-size:14px}
+.saludo .brillo{position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(243,223,174,.18),transparent 70%);pointer-events:none}
+@media(min-width:1024px){.saludo h1{font-size:32px}.saludo{padding:28px}}
+.kpi{padding:16px;border-radius:18px;background:var(--tarjeta);border:1px solid var(--linea);text-align:left;width:100%;transition:transform .25s var(--ease),border-color .25s}
+.kpi:hover{transform:translateY(-2px);border-color:var(--linea-2)}
+.kpi .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--oro-suave);color:var(--oro);margin-bottom:10px}
+.kpi .ic svg{width:18px;height:18px}
+.kpi .num{font:500 30px/1 var(--serif);color:var(--texto)}
+.kpi .que{font-size:12.5px;color:var(--texto-2);margin-top:4px}
+.kpi .var{font-size:11.5px;margin-top:6px;color:var(--bien)}
+.tareas{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tareas li{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;background:var(--tarjeta-2);border:1px solid var(--linea)}
+.tareas li .ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--oro-suave);color:var(--oro)}
+.tareas li .ic svg{width:18px;height:18px}
+.tareas li .tx{flex:1;min-width:0}
+.tareas li .tx b{display:block;font-size:14px;font-weight:600}
+.tareas li .tx span{font-size:12.5px;color:var(--texto-2)}
+.tareas li.hecha{opacity:.45}
+.tareas li.hecha b{text-decoration:line-through}
+.agenda{list-style:none;margin:0;padding:0}
+.agenda li{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--linea)}
+.agenda li:last-child{border:0}
+.agenda .h{font:500 17px/1 var(--serif);color:var(--oro)}
+.agenda .q b{display:block;font-weight:600;font-size:14px}
+.agenda .q span{font-size:12.5px;color:var(--texto-2)}
+.agenda li.libre .q b{color:var(--texto-3);font-weight:500}
+.agenda li.ahora{background:linear-gradient(90deg,var(--oro-suave),transparent);border-radius:10px;padding-left:8px;margin-left:-8px}
+
+/* web en vivo */
+.web-vivo{display:grid;gap:16px;align-items:center}
+@media(min-width:700px){.web-vivo{grid-template-columns:auto 1fr}}
+.movil{width:200px;height:400px;border-radius:30px;padding:8px;background:#0b0806;border:1px solid var(--linea-2);box-shadow:0 20px 50px rgba(0,0,0,.5),inset 0 0 0 1px #000;margin:0 auto;position:relative;overflow:hidden}
+.movil .pant{width:100%;height:100%;border-radius:23px;overflow:hidden;background:#16100C;position:relative}
+.movil .pant img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:brightness(.75)}
+.movil .pant .sobre{position:absolute;inset:auto 0 0 0;padding:16px 12px;background:linear-gradient(transparent,rgba(10,7,5,.95) 40%);text-align:center}
+.movil .pant .sobre .firma{font-size:30px;color:var(--oro-brillo)}
+.movil .pant .sobre small{display:block;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--oro);margin-bottom:6px}
+.movil .pant .sobre .pill{display:inline-block;margin-top:8px;font-size:9px;white-space:nowrap;font-weight:600;padding:6px 10px;border-radius:999px;background:var(--oro-metal);color:#2B1F17}
+.movil iframe{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);border:0;border-radius:23px;background:#16100C}
+.estado-web{display:flex;flex-direction:column;gap:10px}
+.estado-web .fila{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;background:var(--tarjeta-2);border:1px solid var(--linea)}
+.estado-web .fila .ic{font-size:20px;width:30px;text-align:center}
+.estado-web .fila b{display:block;font-size:14px}
+.estado-web .fila span{font-size:12.5px;color:var(--texto-2)}
+.estado-web .fila .der{margin-left:auto}
+
+/* barras (una sola serie) */
+.barras{display:flex;flex-direction:column;gap:9px}
+.barra-f{display:grid;grid-template-columns:minmax(110px,38%) 1fr 44px;gap:10px;align-items:center;font-size:13px;position:relative}
+.barra-f .et{color:var(--texto-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.barra-f .pista{height:10px;border-radius:0 4px 4px 0;background:transparent;position:relative}
+.barra-f .relleno{height:100%;border-radius:0 4px 4px 0;background:var(--oro-viejo);width:0;transition:width 1s var(--ease)}
+.barra-f:hover .relleno{background:var(--oro)}
+.barra-f .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.barra-f:hover .et{color:var(--texto)}
+.base-eje{border-left:1px solid var(--linea-2)}
+/* columnas por día */
+.cols{display:flex;align-items:flex-end;gap:6px;height:130px;padding-top:18px;border-bottom:1px solid var(--linea-2);position:relative}
+.cols .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
+.cols .c i{display:block;width:100%;max-width:26px;border-radius:4px 4px 0 0;background:var(--oro-viejo);transition:height 1s var(--ease);height:0}
+.cols .c:hover i,.cols .c.hoy i{background:var(--oro)}
+.cols .c .tip{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);background:#0b0806;border:1px solid var(--linea-2);border-radius:8px;padding:4px 8px;font-size:11.5px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s;z-index:2}
+.cols .c:hover .tip{opacity:1}
+.cols-et{display:flex;gap:6px;margin-top:6px}
+.cols-et span{flex:1;text-align:center;font-size:11px;color:var(--texto-3)}
+.tooltip-b{position:absolute;right:0;top:-24px;background:#0b0806;border:1px solid var(--linea-2);border-radius:8px;padding:3px 8px;font-size:11.5px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s}
+.barra-f:hover .tooltip-b{opacity:1}
+
+/* ---------- MENSAJES ---------- */
+.chat-app{display:grid;gap:14px}
+@media(min-width:1024px){.chat-app{grid-template-columns:330px minmax(0,1fr);height:calc(100vh - 210px);min-height:560px}}
+.bandeja{display:flex;flex-direction:column;gap:6px;overflow:auto;min-width:0}
+.bandeja>*{flex:none}
+.chat{min-width:0}
+.conv{display:flex;gap:12px;align-items:center;padding:12px;border-radius:14px;background:var(--tarjeta);border:1px solid var(--linea);text-align:left;width:100%}
+.conv.on{border-color:rgba(217,184,119,.55);background:var(--tarjeta-2)}
+.ini{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;font:600 14px var(--sans);color:#2B1F17;background:var(--oro-metal)}
+.ini.b{background:linear-gradient(135deg,#6d5a48,#a89077);color:#1b1410}
+.ini.c{background:linear-gradient(135deg,#7a4b52,#c98b93);color:#1b1410}
+.ini.d{background:linear-gradient(135deg,#4f5e4c,#9bb293);color:#1b1410}
+.conv .tx{flex:1;min-width:0}
+.conv .tx b{display:flex;gap:6px;align-items:center;font-size:14px}
+.conv .tx b .hora{margin-left:auto;font-weight:400;font-size:11px;color:var(--texto-3)}
+.conv .tx .ult{display:block;font-size:12.5px;color:var(--texto-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.conv .estado{display:flex;gap:6px;margin-top:5px;flex-wrap:wrap}
+.chat{display:flex;flex-direction:column;background:var(--cafe);border:1px solid var(--linea);border-radius:var(--r);overflow:hidden;min-height:520px}
+.chat .cab-chat{display:flex;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--linea);background:var(--tarjeta)}
+.chat .cab-chat b{display:block}
+.chat .cab-chat span{font-size:12px;color:var(--texto-2)}
+.chat .cab-chat .volver{display:none}
+.hilo{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:8px;background:radial-gradient(circle at 20% 10%,rgba(217,184,119,.05),transparent 40%)}
+.burbuja{max-width:82%;padding:9px 13px;border-radius:16px;font-size:14px;line-height:1.45;position:relative;white-space:pre-line}
+.burbuja small{display:block;font-size:10.5px;opacity:.6;margin-top:3px;text-align:right}
+.burbuja.ella{align-self:flex-start;background:var(--tarjeta-2);border-bottom-left-radius:4px}
+.burbuja.mia{align-self:flex-end;background:#3a2c1c;border:1px solid rgba(217,184,119,.25);border-bottom-right-radius:4px}
+.burbuja.auto{align-self:flex-end;background:#2b2418;border:1px dashed rgba(217,184,119,.35);border-bottom-right-radius:4px}
+.dia-sep{align-self:center;font-size:11px;color:var(--texto-3);padding:3px 10px;border-radius:999px;background:var(--tarjeta)}
+.propuesta{margin:0 12px 12px;border-radius:16px;border:1px solid rgba(217,184,119,.4);background:linear-gradient(160deg,rgba(217,184,119,.1),rgba(217,184,119,.03));padding:12px}
+.propuesta .cab-p{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--oro);margin-bottom:8px}
+.propuesta textarea{width:100%;min-height:92px;resize:vertical;background:rgba(0,0,0,.25);border:1px solid var(--linea-2);border-radius:12px;padding:10px;font-size:14px;line-height:1.45}
+.propuesta .bots{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.propuesta.bloqueo{border-color:rgba(224,114,126,.55);background:linear-gradient(160deg,rgba(224,114,126,.12),rgba(224,114,126,.03))}
+.propuesta.bloqueo .cab-p{color:var(--alerta)}
+.escritura{display:inline-flex;gap:4px;padding:12px 14px}
+.escritura i{width:7px;height:7px;border-radius:50%;background:var(--oro);opacity:.4;animation:pp 1s infinite}
+.escritura i:nth-child(2){animation-delay:.15s}.escritura i:nth-child(3){animation-delay:.3s}
+@keyframes pp{50%{opacity:1;transform:translateY(-3px)}}
+@media(max-width:1023px){
+  .chat-app.abierto .bandeja{display:none}
+  .chat-app:not(.abierto) .chat{display:none}
+  .chat .cab-chat .volver{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--tarjeta-2)}
+  .chat{min-height:calc(100vh - 190px)}
+}
+.reglas{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.reglas li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;padding:10px 12px;border-radius:12px;background:var(--tarjeta-2)}
+.reglas li .ic{flex:none;font-size:16px;line-height:1.3}
+.interruptor{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;background:var(--tarjeta-2);border:1px solid var(--linea)}
+.interruptor .tx{flex:1}
+.interruptor .tx b{display:block;font-size:14px}
+.interruptor .tx span{font-size:12.5px;color:var(--texto-2)}
+.sw{position:relative;width:46px;height:26px;flex:none}
+.sw input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0;z-index:1}
+.sw i{position:absolute;inset:0;border-radius:99px;background:#463729;transition:background .25s}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#cdbda8;transition:transform .25s var(--ease)}
+.sw input:checked+i{background:var(--oro-viejo)}
+.sw input:checked+i::after{transform:translateX(20px);background:#fff4dc}
+.tono{width:100%;accent-color:var(--oro)}
+
+/* ---------- CLIENTAS ---------- */
+.buscador{display:flex;align-items:center;gap:10px;padding:0 14px;border-radius:14px;background:var(--tarjeta);border:1px solid var(--linea);margin-bottom:12px}
+.buscador svg{width:18px;height:18px;color:var(--texto-3);flex:none}
+.buscador input{flex:1;border:0;background:none;padding:13px 0;outline:none;font-size:15px}
+.lista-c{display:grid;gap:8px}
+@media(min-width:1024px){.lista-c{grid-template-columns:1fr 1fr}}
+.cli{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--tarjeta);border:1px solid var(--linea);text-align:left;width:100%;transition:border-color .2s,transform .2s var(--ease)}
+.cli:hover{border-color:var(--linea-2);transform:translateY(-1px)}
+.cli .tx{flex:1;min-width:0}
+.cli .tx b{display:block;font-size:14.5px}
+.cli .tx span{display:block;font-size:12.5px;color:var(--texto-2)}
+.cli .lado{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.hoja{position:fixed;inset:0;z-index:60;display:none}
+.hoja.on{display:block}
+.hoja .velo{position:absolute;inset:0;background:rgba(5,3,2,.6);backdrop-filter:blur(3px);animation:fundido .3s}
+.hoja .caja{position:absolute;right:0;top:0;bottom:0;width:min(560px,100%);background:var(--cafe);border-left:1px solid var(--linea-2);overflow:auto;animation:desliza .45s var(--ease);padding:0 0 40px}
+@keyframes desliza{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes fundido{from{opacity:0}}
+.hoja .cab-h{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:14px 18px;background:rgba(27,20,16,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.hoja .cab-h .cerrar{margin-left:auto;width:36px;height:36px;border-radius:50%;background:var(--tarjeta-2);display:grid;place-items:center;font-size:18px}
+.hoja .cuerpo-h{padding:18px;display:flex;flex-direction:column;gap:14px}
+.ficha-top{display:flex;gap:14px;align-items:center}
+.ficha-top .ini{width:62px;height:62px;font-size:20px}
+.ficha-top h2{font-size:24px}
+.datos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.datos div{padding:10px 12px;border-radius:12px;background:var(--tarjeta)}
+.datos small{display:block;font-size:11px;color:var(--texto-3);text-transform:uppercase;letter-spacing:.08em}
+.datos b{font-size:14px;font-weight:600}
+.bono-barra{display:flex;gap:5px;margin:10px 0 6px}
+.bono-barra i{flex:1;height:10px;border-radius:5px;background:#3b2e24}
+.bono-barra i.u{background:var(--oro)}
+.linea-t{list-style:none;margin:0;padding:0 0 0 16px;border-left:1px solid var(--linea-2)}
+.linea-t li{position:relative;padding:0 0 14px 10px;font-size:13.5px}
+.linea-t li::before{content:"";position:absolute;left:-21px;top:5px;width:9px;height:9px;border-radius:50%;background:var(--oro);box-shadow:0 0 0 3px var(--cafe)}
+.linea-t li span{display:block;font-size:12px;color:var(--texto-3)}
+.protegido{border:1px solid rgba(217,184,119,.35);border-radius:16px;padding:14px;background:repeating-linear-gradient(135deg,rgba(217,184,119,.03) 0 10px,transparent 10px 20px)}
+.protegido .cab-t{display:flex;gap:8px;align-items:center;font-weight:600;color:var(--oro);font-size:13px;margin-bottom:8px}
+.siluetas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.siluetas figure{margin:0;border-radius:12px;background:var(--tarjeta-2);aspect-ratio:3/4;display:grid;place-items:center;position:relative;overflow:hidden}
+.siluetas figure svg{width:60%;opacity:.5;color:var(--texto-3)}
+.siluetas figcaption{position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:11px;color:var(--texto-2)}
+.permisos{display:flex;flex-wrap:wrap;gap:6px}
+.medidas{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.medidas th,.medidas td{padding:7px 6px;text-align:right;border-bottom:1px solid var(--linea)}
+.medidas th:first-child,.medidas td:first-child{text-align:left;color:var(--texto-2)}
+.medidas th{font-weight:600;font-size:11.5px;color:var(--texto-3);text-transform:uppercase;letter-spacing:.06em}
+
+/* ---------- CAPTACIÓN ---------- */
+.embudo{display:flex;flex-direction:column;gap:6px}
+.paso-e{display:grid;grid-template-columns:1fr auto;align-items:end;gap:4px 12px}
+.paso-e .t{font-size:13.5px;font-weight:600}
+.paso-e .t small{font-weight:400;color:var(--texto-3);margin-left:6px}
+.paso-e .pista-e{grid-column:1/-1;height:12px;border-radius:0 4px 4px 0;border-left:1px solid var(--linea-2)}
+.paso-e .pista-e i{display:block;height:100%;width:0;border-radius:0 4px 4px 0;background:var(--oro-viejo);transition:width 1.1s var(--ease)}
+.paso-e:hover .pista-e i{background:var(--oro)}
+.embudo{gap:12px}
+.paso-e .bar{height:42px;border-radius:10px;background:linear-gradient(90deg,rgba(217,184,119,.32),rgba(217,184,119,.12));border:1px solid rgba(217,184,119,.3);display:flex;align-items:center;padding:0 14px;font-size:13.5px;font-weight:600;margin:0 auto;transition:width 1.1s var(--ease);width:0;white-space:nowrap;overflow:hidden;min-width:0}
+.paso-e .n{font:500 20px/1 var(--serif);min-width:56px;text-align:right;color:var(--oro)}
+.paso-e .pc{position:absolute;right:68px;font-size:11px;color:var(--texto-3)}
+.kanban{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.kanban .col{background:var(--cafe);border:1px solid var(--linea);border-radius:16px;padding:10px;scroll-snap-align:start;min-height:200px;transition:background .2s}
+.kanban .col.sobre{background:#2a1f17;border-color:var(--oro-viejo)}
+.kanban .col h3{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--texto-2);display:flex;gap:8px;align-items:center;padding:4px 4px 10px}
+.kanban .col h3 .n{margin-left:auto;color:var(--oro)}
+.lead{background:var(--tarjeta);border:1px solid var(--linea);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:grab;user-select:none}
+.lead:active{cursor:grabbing}
+.lead.arrastra{opacity:.4}
+.lead b{display:block;font-size:13.5px}
+.lead .meta{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.lead .sig{font-size:12px;color:var(--texto-2);display:flex;gap:6px;align-items:center}
+.lead .mover{display:flex;gap:6px;margin-top:8px}
+.palabras{display:grid;gap:10px}
+@media(min-width:700px){.palabras{grid-template-columns:repeat(5,1fr)}}
+.palabra{padding:14px;border-radius:14px;background:var(--tarjeta);border:1px solid var(--linea);text-align:center}
+.palabra code{display:inline-block;font:700 15px var(--sans);letter-spacing:.12em;color:var(--oro);padding:4px 10px;border-radius:8px;background:var(--oro-suave)}
+.palabra .de{font-size:12px;color:var(--texto-2);margin:6px 0}
+.palabra .n{font:500 24px/1 var(--serif)}
+.palabra .n small{font:400 11px var(--sans);color:var(--texto-3);display:block;margin-top:4px}
+.qr{width:120px;height:120px;background:#fff;border-radius:12px;padding:8px}
+
+/* ---------- REDES ---------- */
+.semana{display:grid;grid-template-columns:repeat(7,minmax(110px,1fr));gap:8px;overflow-x:auto;padding-bottom:6px}
+.dia{background:var(--cafe);border:1px solid var(--linea);border-radius:14px;padding:8px;min-height:170px}
+.dia.hoy{border-color:var(--oro-viejo)}
+.dia h4{margin:0 0 8px;font:600 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--texto-2)}
+.dia h4 span{display:block;font:500 18px var(--serif);letter-spacing:0;text-transform:none;color:var(--texto)}
+.post{border-radius:10px;overflow:hidden;background:var(--tarjeta-2);border:1px solid var(--linea);margin-bottom:6px;font-size:11.5px;cursor:pointer;transition:transform .2s var(--ease)}
+.post:hover{transform:translateY(-2px)}
+.post img{aspect-ratio:9/12;object-fit:cover;width:100%}
+.post .p-tx{padding:6px 7px}
+.post .p-tx b{display:block;font-size:11.5px;line-height:1.3}
+.post .red{font-size:10px;color:var(--oro)}
+.videos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:1024px){.videos{grid-template-columns:repeat(4,1fr)}}
+.video{border-radius:16px;overflow:hidden;background:var(--tarjeta);border:1px solid var(--linea);cursor:pointer;text-align:left;width:100%;transition:transform .25s var(--ease),border-color .25s}
+.video:hover{transform:translateY(-3px);border-color:var(--linea-2)}
+.video .cover{position:relative;aspect-ratio:9/14;overflow:hidden}
+.video .cover img{width:100%;height:100%;object-fit:cover}
+.video .nota{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:600 15px var(--serif);background:rgba(10,7,5,.8);border:2px solid var(--oro);color:var(--oro-brillo)}
+.video .nota.media{border-color:var(--aviso)}
+.video .play{position:absolute;inset:0;display:grid;place-items:center}
+.video .play i{width:44px;height:44px;border-radius:50%;background:rgba(10,7,5,.55);display:grid;place-items:center;border:1px solid rgba(255,255,255,.3)}
+.video .v-tx{padding:10px 12px}
+.video .v-tx b{display:block;font-size:13.5px}
+.video .v-tx span{font-size:12px;color:var(--texto-2)}
+.check{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.check li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;padding:9px 11px;border-radius:11px;background:var(--tarjeta-2)}
+.check li .m{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.check li.si .m{background:rgba(139,196,138,.18);color:var(--bien)}
+.check li.no .m{background:rgba(224,114,126,.18);color:var(--alerta)}
+.check li.mas .m{background:rgba(230,180,80,.18);color:var(--aviso)}
+.campo{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.campo label{font-size:12px;font-weight:600;color:var(--texto-2);letter-spacing:.04em}
+.campo input,.campo select,.campo textarea{background:var(--cafe);border:1px solid var(--linea-2);border-radius:12px;padding:11px 12px;font-size:14px;outline:none;width:100%}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--oro-viejo)}
+.campo textarea{min-height:110px;resize:vertical;line-height:1.45}
+.resultado-ia{white-space:pre-line;font-size:14px;line-height:1.55;padding:14px;border-radius:14px;background:var(--cafe);border:1px solid rgba(217,184,119,.35);min-height:120px}
+.ideas{display:grid;gap:10px}
+@media(min-width:700px){.ideas{grid-template-columns:repeat(3,1fr)}}
+.idea{padding:14px;border-radius:14px;background:var(--tarjeta);border:1px solid var(--linea)}
+.idea .tipo{font-size:11px;font-weight:600;color:var(--oro);letter-spacing:.1em;text-transform:uppercase}
+.idea b{display:block;margin:6px 0 4px;font-family:var(--serif);font-weight:500;font-size:16px}
+.idea p{margin:0;font-size:13px;color:var(--texto-2)}
+
+/* ---------- CAMPAÑAS ---------- */
+.anio{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:700px){.anio{grid-template-columns:repeat(4,1fr)}}
+.temp{position:relative;padding:14px;border-radius:16px;background:var(--tarjeta);border:1px solid var(--linea);text-align:left;width:100%;overflow:hidden;transition:transform .25s var(--ease),border-color .25s}
+.temp:hover{transform:translateY(-2px);border-color:var(--linea-2)}
+.temp.activa{border-color:var(--oro);background:linear-gradient(160deg,rgba(217,184,119,.16),var(--tarjeta) 60%)}
+.temp .em{font-size:24px}
+.temp b{display:block;font-family:var(--serif);font-weight:500;font-size:16px;margin:6px 0 2px}
+.temp span{font-size:12px;color:var(--texto-2)}
+.temp .chip{position:absolute;top:12px;right:12px}
+.promo-prev{border-radius:20px;padding:20px;background:#16100C;border:1px solid rgba(217,184,119,.45);position:relative;overflow:hidden;text-align:center}
+.promo-prev::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 70% at 50% 0%,rgba(217,184,119,.18),transparent 70%);pointer-events:none}
+.promo-prev .versal{display:block;margin-bottom:6px}
+.promo-prev h3{font-size:24px;margin-bottom:6px}
+.promo-prev .precio{font:500 44px/1 var(--serif);margin:8px 0}
+.promo-prev .hasta{font-size:12.5px;color:var(--texto-2)}
+.promo-prev .pill{display:inline-block;margin-top:12px;padding:10px 18px;border-radius:999px;background:var(--oro-metal);color:#2B1F17;font-weight:600;font-size:13px}
+.slider-f{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-bottom:14px}
+.slider-f label{font-size:13px;color:var(--texto-2)}
+.slider-f output{font:500 18px var(--serif);color:var(--oro)}
+.slider-f input{grid-column:1/-1;width:100%;accent-color:var(--oro)}
+.calc{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:700px){.calc{grid-template-columns:repeat(4,1fr)}}
+.calc div{padding:12px;border-radius:12px;background:var(--cafe);border:1px solid var(--linea)}
+.calc small{display:block;font-size:11.5px;color:var(--texto-3)}
+.calc b{font:500 22px var(--serif)}
+.piezas{display:grid;gap:10px}
+@media(min-width:700px){.piezas{grid-template-columns:repeat(2,1fr)}}
+.pieza{padding:14px;border-radius:14px;background:var(--tarjeta-2);border:1px solid var(--linea)}
+.pieza .cab-t{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-weight:600;font-size:13.5px}
+.pieza p{margin:0;font-size:13.5px;color:var(--texto-2);white-space:pre-line}
+
+/* ---------- RESEÑAS ---------- */
+.nota-g{display:flex;align-items:center;gap:16px}
+.nota-g .grande{font:500 54px/1 var(--serif)}
+.estrellas{color:#F2C14E;letter-spacing:2px;font-size:15px}
+.resena{padding:14px;border-radius:16px;background:var(--tarjeta);border:1px solid var(--linea);margin-bottom:10px}
+.resena .cab-r{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.resena .cab-r b{font-size:14px}
+.resena .cab-r .der{margin-left:auto}
+.resena p{margin:0 0 10px;font-size:14px;color:var(--texto)}
+.resena .resp{border-left:2px solid var(--oro-viejo);padding:8px 12px;border-radius:0 12px 12px 0;background:var(--cafe);font-size:13.5px;color:var(--texto-2);white-space:pre-line}
+.resena .resp textarea{width:100%;min-height:90px;background:transparent;border:0;outline:none;color:var(--texto);font-size:13.5px;line-height:1.5;resize:vertical}
+.revision{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.objetivo{height:12px;border-radius:6px;background:#3b2e24;overflow:hidden;margin:10px 0 6px}
+.objetivo i{display:block;height:100%;width:0;background:var(--oro-metal);border-radius:6px;transition:width 1.2s var(--ease)}
+
+/* ---------- avisos y hoja de marketing ---------- */
+#aviso{position:fixed;left:50%;bottom:100px;transform:translateX(-50%) translateY(20px);z-index:80;background:#0b0806;border:1px solid var(--oro-viejo);color:var(--texto);padding:12px 18px;border-radius:999px;font-size:13.5px;font-weight:500;opacity:0;pointer-events:none;transition:all .35s var(--ease);max-width:calc(100% - 30px);text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#aviso.on{opacity:1;transform:translateX(-50%)}
+@media(min-width:1024px){#aviso{bottom:30px}}
+.menu-mk{position:fixed;inset:0;z-index:55;display:none}
+.menu-mk.on{display:block}
+.menu-mk .velo{position:absolute;inset:0;background:rgba(5,3,2,.55)}
+.menu-mk .caja{position:absolute;left:10px;right:10px;bottom:calc(86px + env(safe-area-inset-bottom));background:var(--tarjeta);border:1px solid var(--linea-2);border-radius:20px;padding:10px;display:grid;gap:6px;animation:sube .35s var(--ease)}
+@keyframes sube{from{transform:translateY(16px);opacity:0}}
+.menu-mk .caja button{display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;background:var(--tarjeta-2);font-weight:600;text-align:left}
+.menu-mk .caja button svg{width:22px;height:22px;color:var(--oro)}
+.menu-mk .caja button span{display:block;font-weight:400;font-size:12px;color:var(--texto-2)}
+.nota-real{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--texto-2);padding:10px 12px;border-radius:12px;background:rgba(230,180,80,.07);border:1px solid rgba(230,180,80,.25);margin-top:12px}
+.nota-real b{color:var(--aviso)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.paso-e .t small{display:block;margin:2px 0 0}
+@media(max-width:699px){
+  .semana{grid-template-columns:1fr;overflow:visible}
+  .dia{min-height:0;display:grid;grid-template-columns:50px 1fr;gap:10px;align-items:start}
+  .dia h4{margin:0}
+  .post{display:grid;grid-template-columns:64px 1fr;align-items:center}
+  .post img{aspect-ratio:1;height:64px}
+  .post .p-tx b{font-size:13px}
+}
+.hilo{min-height:0}#zonaProp,.chat .cab-chat{flex:none}
+
+/* pestañas Web | Trastienda */
+:root{--pest:38px}
+.pest-demo{position:sticky;top:0;z-index:45;height:var(--pest);display:flex;justify-content:center;align-items:flex-end;gap:4px;background:#0e0907;border-bottom:1px solid rgba(217,184,119,.22);padding:0 10px}
+.pest-demo a{position:relative;display:flex;align-items:center;height:30px;padding:0 22px;border-radius:10px 10px 0 0;font:600 12.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--texto-2);transition:color .2s,background .2s}
+.pest-demo a:hover{color:var(--texto);background:rgba(217,184,119,.07)}
+.pest-demo a[aria-current]{color:var(--oro);background:rgba(217,184,119,.12)}
+.pest-demo a[aria-current]::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:2px;border-radius:2px;background:var(--oro)}
+.cabeza{top:var(--pest)}
+.cabeza .yo{margin-left:auto}
+@media(min-width:1024px){.cabeza{display:none}.lateral{top:var(--pest);height:calc(100vh - var(--pest))}}
+</style>
+</head>
+<body>
+<div class="pest-demo" role="navigation" aria-label="Cambiar de vista"><a href="../index.html">Web</a><a href="#hoy" aria-current="page">Trastienda</a></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-hoy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z"/><path d="M8.5 11h7M8.5 14h4"/></symbol>
+    <symbol id="i-cli" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.4.1 4.3 1.6 5 4.3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4a1 1 0 0 0 1 1h2l6 4V5L7 9H5a1 1 0 0 0-1 1z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></symbol>
+    <symbol id="i-redes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor"/></symbol>
+    <symbol id="i-camp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+    <symbol id="i-ia" viewBox="0 0 24 24" fill="currentColor"><path d="M11 2.5c.6 3.9 2.6 5.9 6.5 6.5-3.9.6-5.9 2.6-6.5 6.5-.6-3.9-2.6-5.9-6.5-6.5 3.9-.6 5.9-2.6 6.5-6.5zM18.5 14c.3 2 1.3 3 3.3 3.3-2 .3-3 1.3-3.3 3.3-.3-2-1.3-3-3.3-3.3 2-.3 3-1.3 3.3-3.3z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></symbol>
+    <symbol id="i-atras" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5V20h14v-7.5M12 8.5V20M12 8.5C10 4 6.5 4.5 7.5 7c.5 1.2 2.6 1.5 4.5 1.5zM12 8.5c2-4.5 5.5-4 4.5-1.5-.5 1.2-2.6 1.5-4.5 1.5z"/></symbol>
+    <symbol id="i-silueta" viewBox="0 0 60 120" fill="currentColor"><circle cx="30" cy="12" r="9"/><path d="M18 26c4-3 20-3 24 0 4 3 5 16 4 26-1 7-4 9-6 10 1 8 5 18 4 30-1 10-3 22-4 28h-6l-2-34h-4l-2 34h-6c-1-6-3-18-4-28-1-12 3-22 4-30-2-1-5-3-6-10-1-10 0-23 4-26z"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <aside class="lateral" aria-label="Menú">
+    <img class="logo" src="media/glow-logo-dorado.png" alt="Glow Biosthetic" width="900" height="773">
+    <div class="quien">
+      <img class="yo" src="media/johanna.jpg" alt="Johanna" width="88" height="88">
+      <div><b style="font-family:var(--serif);font-weight:500;font-size:16px">Johanna</b><div class="mini">Tu trastienda</div></div>
+    </div>
+    <nav id="navLat"></nav>
+    <div class="pie-lat">Solo la ves tú. Tus clientas ven <a href="../index.html">tu web</a>.</div>
+  </aside>
+
+  <div>
+    <header class="cabeza">
+      <img class="logo" src="media/glow-logo-dorado.png" alt="Glow Biosthetic" width="900" height="773">
+      <img class="yo" src="media/johanna.jpg" alt="Johanna" width="88" height="88">
+    </header>
+
+    <main id="main">
+      <div class="demo-aviso"><b>Demo</b> Las clientas, mensajes y reseñas de esta demo son inventados. Ninguno es real.</div>
+
+      <!-- ================= HOY ================= -->
+      <section class="seccion" id="s-hoy" aria-labelledby="t-hoy">
+        <div class="saludo">
+          <div class="brillo"></div>
+          <img class="yo" src="media/johanna.jpg" alt="" width="128" height="128">
+          <div>
+            <div class="versal" id="fechaHoy"></div>
+            <h1 id="t-hoy"><span id="saludoTx">Buenos días</span>, <span class="firma dorado" style="font-size:1.35em">Johanna</span></h1>
+            <p id="resumenHoy"></p>
+          </div>
+        </div>
+
+        <div class="rejilla r4 mt" id="kpis"></div>
+
+        <div class="r-21 mt">
+          <div class="tarjeta">
+            <div class="cab-t"><span class="ic" style="color:var(--oro)"><svg width="20" height="20"><use href="#i-ia"/></svg></span><div><h2>Tu asistente te ha preparado</h2><div class="mini">Tú decides: nada sale sin tu visto bueno.</div></div></div>
+            <ul class="tareas" id="tareas"></ul>
+          </div>
+          <div class="tarjeta">
+            <div class="cab-t"><h2>Tu agenda de hoy</h2><span class="der chip" id="huecos"></span></div>
+            <ul class="agenda" id="agenda"></ul>
+            <div class="mini" style="margin-top:8px">Las citas se siguen dando en tu agenda de siempre.</div>
+          </div>
+        </div>
+
+        <div class="tarjeta mt">
+          <div class="cab-t"><div><div class="versal">Tu web, ahora mismo</div><h2>Lo que ven tus clientas</h2></div></div>
+          <div class="web-vivo">
+            <div class="movil" id="movilWeb">
+              <div class="pant">
+                <img src="media/johanna-retrato.jpg" alt="" width="400" height="700">
+                <div class="sobre"><small id="movilVersal">Felices fiestas · Glow</small><div class="firma">Johanna</div><span class="pill">Tu primera experiencia · 50 €</span></div>
+              </div>
+            </div>
+            <div class="estado-web">
+              <div class="fila"><span class="ic">🎄</span><div><b id="ewTemp">Temporada: Navidad</b><span id="ewTempSub">Guirnaldas, nieve dorada y música navideña hasta el 6 de enero.</span></div></div>
+              <div class="fila"><span class="ic">✨</span><div><b>Oferta activa: Glow Body Experience · 50 €</b><span id="ewOferta">Se quita sola el 6 de enero a medianoche.</span></div><button class="btn peq der" data-ir="campanas">Cambiar</button></div>
+              <div class="fila"><span class="ic">🎵</span><div><b>Música: Navidad (jazz suave)</b><span>Suena al entrar; la clienta la quita con un toque.</span></div></div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn oro" id="verWeb"><svg><use href="#i-web"/></svg>Ver tu web aquí</button><a class="btn" href="../index.html">Ir a tu web</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rejilla r2 mt">
+          <div class="tarjeta">
+            <div class="cab-t"><div><div class="versal">Últimos 7 días</div><h2>Visitas a tu web</h2></div><span class="der chip bien" id="visitasTotal"></span></div>
+            <div class="cols" id="colsVisitas"></div>
+            <div class="cols-et" id="colsEt"></div>
+            <table class="oculto" id="tablaVisitas"></table>
+          </div>
+          <div class="tarjeta">
+            <div class="cab-t"><div><div class="versal">Lo que más miran</div><h2>Tratamientos más vistos</h2></div></div>
+            <div class="barras" id="barTrat"></div>
+          </div>
+          <div class="tarjeta">
+            <div class="cab-t"><div><div class="versal">Lo que hacen</div><h2>De la visita al WhatsApp</h2></div></div>
+            <div class="barras" id="barAcc"></div>
+            <div class="mini" style="margin-top:10px">Se cuenta sin cookies y sin saber quién es cada persona: solo números.</div>
+          </div>
+          <div class="tarjeta">
+            <div class="cab-t"><div><div class="versal">De dónde llegan</div><h2>Por dónde te encuentran</h2></div></div>
+            <div class="barras" id="barOrigen"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MENSAJES ================= -->
+      <section class="seccion" id="s-mensajes" aria-labelledby="t-men">
+        <div class="titulo"><div><h1 id="t-men">Mensajes</h1><p>Tu asistente te deja escrita la respuesta a cada WhatsApp, con tu forma de hablar. Tú la revisas y la envías: nada sale sin ti.</p></div></div>
+        <div class="pestanas" role="tablist">
+          <button class="on" data-pp="m-bandeja">Bandeja</button>
+          <button data-pp="m-auto">Recordatorios y seguimiento</button>
+          <button data-pp="m-asis">Cómo contesta</button>
+        </div>
+        <div class="panel-p on" id="m-bandeja">
+          <div class="chat-app" id="chatApp">
+            <div class="bandeja">
+              <div class="filtros" id="filtrosMsg" style="margin-bottom:4px"></div>
+              <div id="listaConv" style="display:flex;flex-direction:column;gap:6px"></div>
+            </div>
+            <div class="chat" id="chat"></div>
+          </div>
+        </div>
+        <div class="panel-p" id="m-auto">
+          <div class="rejilla r2" id="autos"></div>
+          <div class="nota-real"><span>ℹ️</span><div><b>Cómo se envían.</b> Cada día te dejo preparados los mensajes que tocan y los mandas tú con un toque desde tu WhatsApp Business. Que salgan solos necesitaría la API oficial de WhatsApp, que cobra por mensaje: eso se decide más adelante.</div></div>
+        </div>
+        <div class="panel-p" id="m-asis">
+          <div class="rejilla r2">
+            <div class="tarjeta">
+              <h2>Su forma de hablar</h2>
+              <p class="suave" style="font-size:13.5px;margin:4px 0 14px">Escribe como tú. Elige el tono que prefieres para sus propuestas.</p>
+              <div class="slider-f"><label for="tono">Más profesional ⟷ Más cercana</label><output id="tonoOut">Cercana</output><input type="range" id="tono" min="0" max="2" value="1"></div>
+              <div class="mini" style="margin-bottom:8px">Así saludaría:</div>
+              <div class="burbuja mia" id="tonoEj" style="max-width:100%"></div>
+              <div class="interruptor mt"><div class="tx"><b>Respuestas rápidas</b><span>Horario, dónde estás y precios de tu carta, listos para mandar con un toque.</span></div><label class="sw"><input type="checkbox" id="swSola" checked><i></i></label></div>
+              <div class="interruptor mt"><div class="tx"><b>Mensaje fuera de horario</b><span>El de ausencia de WhatsApp Business: saluda y dice cuándo contestas.</span></div><label class="sw"><input type="checkbox" checked><i></i></label></div>
+            </div>
+            <div class="tarjeta">
+              <h2>Lo que nunca te propone</h2>
+              <p class="suave" style="font-size:13.5px;margin:4px 0 14px">En estas conversaciones no escribe nada: te avisa con «Responde tú».</p>
+              <ul class="reglas">
+                <li><span class="ic">🩺</span><div><b>Salud</b>: embarazo, medicación, enfermedades, alergias. Contestas tú, y lo que te cuente va a su ficha, no al chat.</div></li>
+                <li><span class="ic">📏</span><div><b>Promesas de resultados</b>: nunca dice centímetros, kilos ni «en X sesiones».</div></li>
+                <li><span class="ic">🎁</span><div><b>Bono regalo</b>: no cuenta qué lleva ni cuánto vale. Pregunta para quién es y te lo pasa.</div></li>
+                <li><span class="ic">💶</span><div><b>Precios que no están en tu carta</b>, descuentos o cambios de precio.</div></li>
+                <li><span class="ic">😟</span><div><b>Quejas</b> o una clienta molesta: te avisa enseguida.</div></li>
+                <li><span class="ic">🔒</span><div><b>Datos de otras clientas</b>: jamás.</div></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CLIENTAS ================= -->
+      <section class="seccion" id="s-clientas" aria-labelledby="t-cli">
+        <div class="titulo"><div><h1 id="t-cli">Tus clientas</h1><p>Todas en un sitio: qué se han hecho, su bono, cuándo vuelven y de dónde vinieron.</p></div>
+          <div class="acciones"><button class="btn" data-aviso="Para empezar, se importa tu lista de clientas desde un Excel.">Importar tu lista</button><button class="btn oro" data-aviso="Demo: aquí se abre el formulario de nueva clienta.">+ Nueva clienta</button></div></div>
+        <div class="buscador"><svg><use href="#i-bus"/></svg><input id="busca" type="search" placeholder="Buscar por nombre, pueblo o tratamiento" autocomplete="off"></div>
+        <div class="filtros" id="filtrosCli"></div>
+        <div class="lista-c" id="listaCli"></div>
+      </section>
+
+      <!-- ================= CAPTACIÓN ================= -->
+      <section class="seccion" id="s-captacion" aria-labelledby="t-cap">
+        <div class="titulo"><div><h1 id="t-cap">Clientas nuevas</h1><p>De dónde llegan, en qué paso se quedan y a quién hay que escribir hoy.</p></div></div>
+        <div class="r-21">
+          <div class="tarjeta">
+            <div class="cab-t"><div><div class="versal">Este mes</div><h2>El camino de la clienta nueva</h2></div></div>
+            <div class="embudo" id="embudo"></div>
+            <div class="nota-real"><span>💡</span><div><b>Dónde se pierden:</b> <span id="pierden"></span></div></div>
+          </div>
+          <div class="tarjeta">
+            <div class="cab-t"><div><div class="versal">Cuánto cuesta</div><h2>Una clienta nueva</h2></div></div>
+            <div class="calc" style="grid-template-columns:1fr 1fr">
+              <div><small>Gastado en anuncios</small><b>300 €</b></div>
+              <div><small>Clientas nuevas</small><b id="cnNuevas">14</b></div>
+              <div><small>Te cuesta cada una</small><b id="cnCoste">21 €</b></div>
+              <div><small>Te dejan de media</small><b>142 €</b></div>
+            </div>
+            <p class="mini" style="margin-top:10px">El dato que importa no es cuántos «me gusta», sino cuánto te cuesta cada clienta que viene y cuánto te deja.</p>
+          </div>
+        </div>
+
+        <div class="tarjeta mt">
+          <div class="cab-t"><div><div class="versal">Para saber de dónde viene cada una</div><h2>Palabras clave por canal</h2></div></div>
+          <p class="suave" style="font-size:13.5px;margin:0 0 12px">Cada sitio lleva su palabra. Cuando una clienta te escribe «GLOW», sabes que viene del anuncio, sin herramientas caras.</p>
+          <div class="palabras" id="palabras"></div>
+        </div>
+
+        <div class="tarjeta mt">
+          <div class="cab-t"><div><div class="versal">Arrastra cada tarjeta</div><h2>Interesadas, paso a paso</h2></div><span class="der mini">En el móvil, usa las flechas</span></div>
+          <div class="kanban" id="kanban"></div>
+        </div>
+
+        <div class="rejilla r2 mt">
+          <div class="tarjeta">
+            <div class="cab-t"><span style="color:var(--oro)"><svg width="22" height="22"><use href="#i-gift"/></svg></span><div><h2>Trae a una amiga</h2><div class="mini">Las dos reciben un detalle, no un descuento.</div></div></div>
+            <div class="barras" id="barAmigas"></div>
+            <button class="btn mt" data-aviso="Demo: se prepara la tarjeta para imprimir y el mensaje de WhatsApp.">Preparar tarjetas y mensaje</button>
+          </div>
+          <div class="tarjeta">
+            <div class="cab-t"><div><div class="versal">De qué pueblo vienen</div><h2>Tu zona <span class="mini" style="font-family:var(--sans)">· clientas por pueblo</span></h2></div></div>
+            <div class="barras" id="barPueblos"></div>
+            <p class="mini" style="margin-top:10px">Si de Motril o Albuñol ya vienen varias, merece la pena un anuncio allí.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= REDES ================= -->
+      <section class="seccion" id="s-redes" aria-labelledby="t-red">
+        <div class="titulo"><div><h1 id="t-red">Redes y vídeos</h1><p>Qué publicar cada día, cómo mejorar tus vídeos y textos listos para copiar.</p></div></div>
+        <div class="pestanas">
+          <button class="on" data-pp="r-semana">Tu semana</button>
+          <button data-pp="r-videos">Tus vídeos</button>
+          <button data-pp="r-mejora">Mejorar un texto</button>
+          <button data-pp="r-ideas">Ideas</button>
+        </div>
+        <div class="panel-p on" id="r-semana">
+          <div class="semana" id="semana"></div>
+          <div class="nota-real"><span>📲</span><div><b>Publicar:</b> abres la publicación, copias el texto y lo programas en Meta Business Suite (Instagram y Facebook a la vez). TikTok, desde su app.</div></div>
+        </div>
+        <div class="panel-p" id="r-videos">
+          <div class="videos" id="videos"></div>
+        </div>
+        <div class="panel-p" id="r-mejora">
+          <div class="rejilla r2">
+            <div class="tarjeta">
+              <h2>Tu texto</h2>
+              <p class="suave" style="font-size:13.5px;margin:4px 0 12px">Pega lo que ibas a publicar o escríbelo como te salga.</p>
+              <div class="campo"><label for="txOrig">Texto</label><textarea id="txOrig">hoy maderoterapia con una clienta, me encanta como queda la piel!! venid a probar</textarea></div>
+              <div class="campo"><label for="txRed">Para</label><select id="txRed"><option>Instagram</option><option>TikTok</option><option>Facebook</option><option>Estado de WhatsApp</option></select></div>
+              <button class="btn oro" id="mejorar"><svg><use href="#i-ia"/></svg>Mejorar</button>
+            </div>
+            <div class="tarjeta">
+              <h2>Así queda</h2>
+              <div class="resultado-ia mt" id="txNuevo">Pulsa «Mejorar».</div>
+              <div class="check mt" id="txCheck"></div>
+              <div style="display:flex;gap:8px;margin-top:12px"><button class="btn" id="copiarTx"><svg><use href="#i-copy"/></svg>Copiar</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel-p" id="r-ideas">
+          <div class="filtros" id="filtrosIdeas"></div>
+          <div class="ideas" id="ideas"></div>
+        </div>
+      </section>
+
+      <!-- ================= CAMPAÑAS ================= -->
+      <section class="seccion" id="s-campanas" aria-labelledby="t-cam">
+        <div class="titulo"><div><h1 id="t-cam">Campañas y promociones</h1><p>Cada temporada, todo a la vez: tu web, un mensaje para tus clientas, publicaciones y anuncio.</p></div></div>
+        <div class="pestanas">
+          <button class="on" data-pp="c-anio">Tu año</button>
+          <button data-pp="c-promo">Crear una promoción</button>
+          <button data-pp="c-anuncios">Anuncios</button>
+        </div>
+        <div class="panel-p on" id="c-anio">
+          <div class="anio" id="anio"></div>
+          <div class="tarjeta mt" id="campDet"></div>
+        </div>
+        <div class="panel-p" id="c-promo">
+          <div class="rejilla r2">
+            <div class="tarjeta">
+              <h2>Tu promoción</h2>
+              <div class="campo mt"><label for="pTrat">Tratamiento</label><select id="pTrat"></select></div>
+              <div class="rejilla r2" style="gap:10px"><div class="campo"><label for="pPrecio">Precio de la promoción (€)</label><input id="pPrecio" type="number" min="0" value="45"></div><div class="campo"><label for="pFin">Termina el</label><input id="pFin" type="date"></div></div>
+              <div class="campo"><label for="pPara">Para quién</label><select id="pPara"><option value="nuevas">Clientas nuevas</option><option value="todas">Todas</option><option value="dormidas">Las que no vienen hace más de 2 meses</option></select></div>
+              <div class="campo"><label for="pFrase">Frase</label><input id="pFrase" value="Empieza el año pensando en ti"></div>
+              <p class="mini">Se quita sola de la web el día que termina. Los mensajes solo van a quien aceptó promociones.</p>
+            </div>
+            <div class="tarjeta">
+              <div class="versal" style="margin-bottom:10px">Así sale en tu web</div>
+              <div class="promo-prev" id="promoPrev"></div>
+              <div class="pieza mt"><div class="cab-t"><svg width="18" height="18" style="color:var(--wa)"><use href="#i-wa"/></svg><span>Mensaje para <span id="pParaTx"></span></span></div><p id="pMsg"></p></div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn oro" data-aviso="Demo: la promoción quedaría programada en tu web y el mensaje preparado.">Programar</button><button class="btn" id="pCopiar"><svg><use href="#i-copy"/></svg>Copiar mensaje</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel-p" id="c-anuncios">
+          <div class="rejilla r2">
+            <div class="tarjeta">
+              <h2>Borrador de anuncio</h2>
+              <p class="suave" style="font-size:13.5px;margin:4px 0 14px">Instagram y Facebook, con el botón de WhatsApp. Cifras orientativas: las tuyas se sabrán a las 3-4 semanas.</p>
+              <div class="slider-f"><label for="aDia">Euros al día</label><output id="aDiaO"></output><input type="range" id="aDia" min="5" max="30" step="1" value="10"></div>
+              <div class="slider-f"><label for="aDias">Días</label><output id="aDiasO"></output><input type="range" id="aDias" min="7" max="60" step="1" value="30"></div>
+              <div class="slider-f"><label for="aKm">Distancia alrededor de Glow</label><output id="aKmO"></output><input type="range" id="aKm" min="10" max="60" step="5" value="30"></div>
+              <div class="mini" id="aZona"></div>
+            </div>
+            <div class="tarjeta">
+              <h2>Lo que podrías esperar</h2>
+              <div class="calc mt" id="aCalc"></div>
+              <div class="nota-real"><span>⚠️</span><div><b>Reglas de Meta para estética:</b> solo mayores de 18, nada de antes y después en anuncios, y sin hablar de kilos ni de centímetros.</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= RESEÑAS ================= -->
+      <section class="seccion" id="s-resenas" aria-labelledby="t-res">
+        <div class="titulo"><div><h1 id="t-res">Reseñas de Google</h1><p>Tu asistente te propone una respuesta para cada reseña; tú la revisas, la copias y la pegas en Google.</p></div></div>
+        <div class="rejilla r3">
+          <div class="tarjeta"><div class="nota-g"><div class="grande">4,9</div><div><div class="estrellas">★★★★★</div><div class="mini" id="numRes"></div></div></div></div>
+          <div class="tarjeta"><div class="versal">Objetivo: 50 nuevas en 90 días</div><div class="objetivo"><i id="objBar"></i></div><div class="mini" id="objTx"></div></div>
+          <div class="tarjeta" style="display:flex;gap:14px;align-items:center"><svg class="qr" viewBox="0 0 29 29" id="qrRes" aria-label="Código QR de ejemplo"></svg><div><b style="font-size:14px">QR del mostrador</b><div class="mini">Se pide a todas las clientas por igual, sin nada a cambio.</div><button class="btn peq mt" data-aviso="Demo: se descargaría el cartel con tu QR real de Google.">Descargar cartel</button></div></div>
+        </div>
+        <div class="filtros mt" id="filtrosRes"></div>
+        <div id="listaRes"></div>
+        <div class="nota-real"><span>ℹ️</span><div><b>Publicar en Google:</b> «Copiar para Google» y pegarla en tu ficha. Publicar desde aquí solo sería posible si Google aprueba el acceso a tu ficha.</div></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<nav class="abajo" id="navAbajo" aria-label="Menú"></nav>
+<div class="menu-mk" id="menuMk"><div class="velo" data-cierra></div><div class="caja" id="menuMkCaja"></div></div>
+<div class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hojaTit"><div class="velo" data-cierra></div><div class="caja" id="hojaCaja"></div></div>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script>(() => {
+'use strict';
+const $ = (s, c = document) => c.querySelector(s);
+const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ico = (id, w) => `<svg${w ? ` width="${w}" height="${w}"` : ''}><use href="#i-${id}"/></svg>`;
+const WEB = '../index.html';
+
+/* ---------- fecha de Madrid ---------- */
+const ahoraMad = (() => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return new Date(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute);
+})();
+const HOY = new Date(ahoraMad.getFullYear(), ahoraMad.getMonth(), ahoraMad.getDate());
+const diasA = n => { const d = new Date(HOY); d.setDate(d.getDate() + n); return d };
+const fmt = (d, o) => d.toLocaleDateString('es-ES', o);
+const fCorta = d => fmt(d, { day: 'numeric', month: 'short' }).replace('.', '');
+const DSEM = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
+
+/* ---------- aviso ---------- */
+let tAviso;
+function aviso(t) { const a = $('#aviso'); a.textContent = t; a.classList.add('on'); clearTimeout(tAviso); tAviso = setTimeout(() => a.classList.remove('on'), 2600) }
+document.addEventListener('click', e => { const b = e.target.closest('[data-aviso]'); if (b) aviso(b.dataset.aviso) });
+function copiar(t, msg) { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => aviso(msg || 'Copiado'), () => aviso('No se pudo copiar: selecciónalo y cópialo a mano')) }
+
+/* =========================================================
+   DATOS DE EJEMPLO (inventados)
+   ========================================================= */
+const TRAT = [
+  ['gbe', 'Glow Body Experience', 50], ['madero', 'Maderoterapia (bono 5)', 379], ['drenante', 'Plan drenante y moldeador', 300],
+  ['limpieza', 'Limpieza facial profunda', 50], ['lifting', 'Lifting facial sin cirugía', 85], ['m-relcc', 'Masaje relajante cuerpo completo', 50],
+  ['m-piedras', 'Masaje con piedras calientes', 60], ['peeling', 'Peeling', 45], ['preso', 'Presoterapia', 20], ['lift-pest', 'Lifting de pestañas', 25],
+  ['micro-cejas', 'Micropigmentación de cejas', 150], ['abdomen', 'Plan abdomen y cintura', 450]
+];
+const TN = Object.fromEntries(TRAT.map(t => [t[0], t[1]]));
+
+const CLI = [
+  { id: 1, n: 'Lucía M.', ini: 'LM', col: '', pue: 'El Ejido', tel: '600 000 001', desde: 'mar 2024', origen: 'AMIGA', ult: -9, prox: 2, bono: { t: 'madero', u: 3, de: 5 }, gasto: 812, visitas: 14, cumple: '03-01', etq: ['bono'], hist: [['madero', -9], ['madero', -16], ['madero', -23], ['limpieza', -60], ['gbe', -270]], perm: { rgpd: 1, com: 1, fotos: 1 }, med: [[-23, 'Sesión 1'], [-9, 'Sesión 3']], nota: 'Prefiere las tardes. Le encanta el masaje craneofacial.' },
+  { id: 2, n: 'Rocío F.', ini: 'RF', col: 'b', pue: 'Roquetas de Mar', tel: '600 000 002', desde: 'nov 2026', origen: 'GLOW', ult: -4, prox: null, bono: null, gasto: 50, visitas: 1, cumple: '07-19', etq: ['nueva'], hist: [['gbe', -4]], perm: { rgpd: 1, com: 1, fotos: 1 }, med: [[-4, 'Primera visita']], nota: 'Le recomendé el plan drenante. Lo está pensando.' },
+  { id: 3, n: 'Carmen L.', ini: 'CL', col: 'c', pue: 'Vícar', tel: '600 000 003', desde: 'ene 2025', origen: 'MAPS', ult: -71, prox: null, bono: null, gasto: 410, visitas: 7, cumple: '12-22', etq: ['dormida', 'cumple'], hist: [['limpieza', -71], ['peeling', -110], ['limpieza', -160]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: '' },
+  { id: 4, n: 'Ana Belén R.', ini: 'AR', col: 'd', pue: 'Adra', tel: '600 000 004', desde: 'jun 2025', origen: 'HOLA', ult: -2, prox: 0, bono: { t: 'drenante', u: 4, de: 5 }, gasto: 520, visitas: 9, cumple: '04-11', etq: ['bono', 'hoy'], hist: [['drenante', -2], ['drenante', -9], ['drenante', -16], ['drenante', -23], ['m-relcc', -80]], perm: { rgpd: 1, com: 1, fotos: 1 }, med: [[-23, 'Sesión 1'], [-2, 'Sesión 4']], nota: 'Le queda una sesión: ofrecer mantenimiento.' },
+  { id: 5, n: 'María José G.', ini: 'MG', col: '', pue: 'El Ejido', tel: '600 000 005', desde: 'sep 2023', origen: 'AMIGA', ult: -35, prox: 9, bono: null, gasto: 1240, visitas: 22, cumple: '12-28', etq: ['fiel', 'cumple'], hist: [['lift-pest', -35], ['limpieza', -70], ['micro-cejas', -200]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: 'Ha traído a 3 amigas.' },
+  { id: 6, n: 'Sara M.', ini: 'SM', col: 'b', pue: 'Motril', tel: '600 000 006', desde: 'dic 2026', origen: 'REGALO', ult: null, prox: 4, bono: null, gasto: 0, visitas: 0, cumple: '09-02', etq: ['nueva'], hist: [], perm: { rgpd: 1, com: 0, fotos: 0 }, nota: 'Viene con el bono regalo que le hizo su pareja.' },
+  { id: 7, n: 'Isabel T.', ini: 'IT', col: 'c', pue: 'La Mojonera', tel: '600 000 007', desde: 'abr 2025', origen: 'GLOW', ult: -95, prox: null, bono: null, gasto: 230, visitas: 4, cumple: '05-30', etq: ['dormida'], hist: [['m-piedras', -95], ['gbe', -140]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: '' },
+  { id: 8, n: 'Patricia N.', ini: 'PN', col: 'd', pue: 'Almerimar', tel: '600 000 008', desde: 'feb 2026', origen: 'HOLA', ult: -12, prox: 0, bono: { t: 'abdomen', u: 2, de: 5 }, gasto: 450, visitas: 5, cumple: '12-19', etq: ['bono', 'hoy', 'cumple'], hist: [['abdomen', -12], ['abdomen', -19], ['gbe', -40]], perm: { rgpd: 1, com: 1, fotos: 1 }, med: [[-19, 'Sesión 1'], [-12, 'Sesión 2']], nota: '' },
+  { id: 9, n: 'Elena S.', ini: 'ES', col: '', pue: 'Berja', tel: '600 000 009', desde: 'oct 2024', origen: 'MAPS', ult: -21, prox: null, bono: null, gasto: 380, visitas: 8, cumple: '08-14', etq: [], hist: [['m-relcc', -21], ['limpieza', -55]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: '' },
+  { id: 10, n: 'Noelia C.', ini: 'NC', col: 'b', pue: 'Albuñol', tel: '600 000 010', desde: 'nov 2026', origen: 'HOLA', ult: -18, prox: null, bono: null, gasto: 50, visitas: 1, cumple: '02-25', etq: ['nueva', 'seguir'], hist: [['gbe', -18]], perm: { rgpd: 1, com: 1, fotos: 1 }, med: [[-18, 'Primera visita']], nota: 'Le recomendé maderoterapia. Escribirle.' },
+  { id: 11, n: 'Raquel J.', ini: 'RJ', col: 'c', pue: 'Santa María del Águila', tel: '600 000 011', desde: 'jul 2025', origen: 'AMIGA', ult: -6, prox: 0, bono: null, gasto: 290, visitas: 6, cumple: '11-03', etq: ['hoy'], hist: [['peeling', -6], ['limpieza', -48]], perm: { rgpd: 1, com: 1, fotos: 0 }, nota: '' },
+  { id: 12, n: 'Cristina V.', ini: 'CV', col: 'd', pue: 'Roquetas de Mar', tel: '600 000 012', desde: 'may 2026', origen: 'GLOW', ult: -64, prox: null, bono: { t: 'madero', u: 5, de: 5 }, gasto: 429, visitas: 6, cumple: '06-08', etq: ['dormida'], hist: [['madero', -64], ['madero', -71], ['gbe', -120]], perm: { rgpd: 1, com: 1, fotos: 1 }, nota: 'Terminó su bono. Ofrecer mantenimiento.' }
+];
+const CPID = Object.fromEntries(CLI.map(c => [c.id, c]));
+const esCumpleMes = c => +c.cumple.slice(0, 2) === HOY.getMonth() + 1;
+
+/* =========================================================
+   NAVEGACIÓN
+   ========================================================= */
+const SECC = [
+  { id: 'hoy', t: 'Hoy', i: 'hoy' },
+  { id: 'mensajes', t: 'Mensajes', i: 'msg', n: 0 },
+  { id: 'clientas', t: 'Clientas', i: 'cli' },
+  { id: 'captacion', t: 'Captación', i: 'cap' },
+  { id: 'redes', t: 'Redes y vídeos', i: 'redes', mk: 1 },
+  { id: 'campanas', t: 'Campañas', i: 'camp', mk: 1 },
+  { id: 'resenas', t: 'Reseñas', i: 'star', mk: 1, n: 0 }
+];
+function pintaNav() {
+  $('#navLat').innerHTML = SECC.map(s => `<button data-ir="${s.id}">${ico(s.i)}<span>${s.t}</span>${s.n ? `<span class="cuenta">${s.n}</span>` : ''}</button>`).join('');
+  const mkN = SECC.filter(s => s.mk).reduce((a, s) => a + (s.n || 0), 0);
+  $('#navAbajo').innerHTML = SECC.filter(s => !s.mk).map(s => `<button data-ir="${s.id}">${ico(s.i)}${s.id === 'captacion' ? 'Captar' : s.t}${s.n ? `<span class="punto">${s.n}</span>` : ''}</button>`).join('')
+    + `<button data-mk>${ico('mk')}Marketing${mkN ? `<span class="punto">${mkN}</span>` : ''}</button>`;
+  $('#menuMkCaja').innerHTML = SECC.filter(s => s.mk).map(s => `<button data-ir="${s.id}">${ico(s.i)}<div>${s.t}${s.n ? ` <span class="chip alerta" style="display:inline-flex">${s.n}</span>` : ''}<span>${{ redes: 'Qué publicar y cómo mejorar tus vídeos', campanas: 'Temporadas, promociones y anuncios', resenas: 'Contestar tus reseñas de Google' }[s.id]}</span></div></button>`).join('');
+  marcaNav();
+}
+let actual = 'hoy';
+function marcaNav() {
+  $$('[data-ir]', $('#navLat')).forEach(b => b.classList.toggle('on', b.dataset.ir === actual));
+  $$('#navAbajo button').forEach(b => b.classList.toggle('on', b.dataset.ir === actual || (b.hasAttribute('data-mk') && SECC.find(s => s.id === actual)?.mk)));
+}
+function ir(id, sinHist) {
+  if (!$('#s-' + id)) id = 'hoy';
+  actual = id;
+  $$('.seccion').forEach(s => s.classList.toggle('on', s.id === 's-' + id));
+  marcaNav();
+  $('#menuMk').classList.remove('on');
+  cierraHoja();
+  scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
+  if (!sinHist) history.replaceState(null, '', '#' + id);
+  const f = ENTRA[id]; f && f();
+}
+const ENTRA = {};
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-ir]'); if (b) { e.preventDefault(); ir(b.dataset.ir); return }
+  if (e.target.closest('[data-mk]')) $('#menuMk').classList.add('on');
+  if (e.target.closest('#menuMk [data-cierra]')) $('#menuMk').classList.remove('on');
+});
+/* pestañas internas */
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-pp]'); if (!b) return;
+  const grupo = b.parentElement;
+  $$('button', grupo).forEach(x => x.classList.toggle('on', x === b));
+  const sec = grupo.closest('.seccion');
+  $$('.panel-p', sec).forEach(p => p.classList.toggle('on', p.id === b.dataset.pp));
+  const f = ENTRA[b.dataset.pp]; f && f();
+});
+
+/* animación de barras al entrar en pantalla */
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.querySelectorAll('[data-w]').forEach(el => el.style.width = el.dataset.w); x.target.querySelectorAll('[data-h]').forEach(el => el.style.height = el.dataset.h); io.unobserve(x.target) } }), { threshold: .2 }) : null;
+function anima(el) { if (io) io.observe(el); else { el.querySelectorAll('[data-w]').forEach(x => x.style.width = x.dataset.w); el.querySelectorAll('[data-h]').forEach(x => x.style.height = x.dataset.h) } }
+
+function barras(el, datos, suf = '', fmtv = v => v) {
+  const max = Math.max(...datos.map(d => d[1]));
+  el.innerHTML = datos.map(([et, v, tip]) => `<div class="barra-f" tabindex="0"><span class="et">${esc(et)}</span><span class="pista base-eje"><span class="relleno" data-w="${Math.max(2, v / max * 100)}%"></span></span><span class="v">${fmtv(v)}${suf}</span>${tip ? `<span class="tooltip-b">${esc(tip)}</span>` : ''}</div>`).join('');
+  anima(el);
+}
+
+/* =========================================================
+   HOY
+   ========================================================= */
+function pintaHoy() {
+  const h = ahoraMad.getHours();
+  $('#saludoTx').textContent = h < 13 ? 'Buenos días' : h < 21 ? 'Buenas tardes' : 'Buenas noches';
+  $('#fechaHoy').textContent = fmt(HOY, { weekday: 'long', day: 'numeric', month: 'long' });
+
+  const AG = [
+    ['10:00', CPID[4], 'drenante', 'Sesión 5 de 5'], ['11:15', null], ['12:00', CPID[11], 'peeling', ''],
+    ['16:30', CPID[8], 'abdomen', 'Sesión 3 de 5 · ¡cumple esta semana!'], ['17:45', CPID[6], 'gbe', 'Primera vez · viene con bono regalo'], ['19:00', null]
+  ];
+  const domingo = false;
+  const ag = domingo ? [] : AG;
+  const libres = ag.filter(a => !a[1]).length;
+  $('#huecos').textContent = domingo ? 'Cerrado' : `${libres} huecos libres`;
+  const hm = h * 60 + ahoraMad.getMinutes();
+  $('#agenda').innerHTML = domingo ? '<li><span class="h">—</span><span class="q"><b>Hoy cierras. ¡A descansar!</b></span></li>' : ag.map(([hh, c, t, n]) => {
+    const [a, b] = hh.split(':').map(Number), m = a * 60 + b;
+    const ahora = hm >= m && hm < m + 70;
+    return c ? `<li class="${ahora ? 'ahora' : ''}"><span class="h">${hh}</span><span class="q"><b>${esc(c.n)}</b><span>${esc(TN[t])}${n ? ' · ' + esc(n) : ''}</span></span><button class="btn peq" data-ficha="${c.id}">Ficha</button></li>`
+      : `<li class="libre"><span class="h">${hh}</span><span class="q"><b>Hueco libre</b><span>Para ofrecérselo a quien pregunte</span></span><span></span></li>`;
+  }).join('');
+
+  const porContestar = CONV.filter(c => c.pend).length;
+  const resSin = RES.filter(r => !r.resp).length;
+  SECC[1].n = porContestar; SECC[6].n = resSin; pintaNav();
+  const citas = ag.filter(a => a[1]).length;
+  $('#resumenHoy').textContent = domingo ? 'Hoy es domingo. Aquí tienes cómo va tu semana.' : `Hoy tienes ${citas} citas, ${porContestar} mensajes esperando y ${resSin} reseñas nuevas.`;
+
+  const K = [
+    ['cal', citas, 'Citas hoy', `${libres} huecos libres`, 'hoy'],
+    ['msg', porContestar, 'Mensajes por contestar', 'Respuestas ya escritas', 'mensajes'],
+    ['star', resSin, 'Reseñas sin contestar', '4,9 de media', 'resenas'],
+    ['cap', 14, 'Clientas nuevas este mes', '+5 que el mes pasado', 'captacion']
+  ];
+  $('#kpis').innerHTML = K.map(([i, n, q, v, d]) => `<button class="kpi" data-ir="${d}"><div class="ic">${ico(i)}</div><div class="num">${n}</div><div class="que">${q}</div><div class="var">${v}</div></button>`).join('');
+
+  const TAREAS = [
+    ['msg', '3 recordatorios de cita para mañana', 'Listos para mandar por WhatsApp', 'm-auto'],
+    ['cli', 'Noelia vino hace 18 días y no ha vuelto', 'Mensaje de seguimiento preparado', 'seguir'],
+    ['gift', `${CLI.filter(esCumpleMes).length} clientas cumplen años este mes`, 'Felicitación con un detalle', 'cumple'],
+    ['star', `${resSin} reseñas con respuesta escrita`, 'Revisar y publicar', 'resenas'],
+    ['redes', 'Publicación de hoy lista', 'Vídeo + texto para Instagram', 'redes']
+  ];
+  $('#tareas').innerHTML = TAREAS.map(([i, b, s, d], k) => `<li data-t="${k}"><span class="ic">${ico(i)}</span><span class="tx"><b>${b}</b><span>${s}</span></span><button class="btn peq oro" data-tarea="${d}">Ver</button></li>`).join('');
+
+  /* web: visitas 7 días */
+  const V = [38, 45, 41, 52, 61, 74, 58];
+  const max = Math.max(...V);
+  const dias = V.map((_, i) => diasA(i - 6));
+  $('#colsVisitas').innerHTML = V.map((v, i) => `<div class="c${i === 6 ? ' hoy' : ''}" tabindex="0"><span class="tip">${fmt(dias[i], { weekday: 'long' })}: ${v} visitas</span><i data-h="${v / max * 100}%"></i></div>`).join('');
+  $('#colsEt').innerHTML = dias.map((d, i) => `<span>${i === 6 ? 'hoy' : DSEM[d.getDay()]}</span>`).join('');
+  $('#tablaVisitas').innerHTML = '<caption>Visitas por día</caption>' + V.map((v, i) => `<tr><td>${fCorta(dias[i])}</td><td>${v}</td></tr>`).join('');
+  $('#visitasTotal').textContent = V.reduce((a, b) => a + b) + ' visitas · +18 %';
+  anima($('#colsVisitas'));
+  barras($('#barTrat'), [['Glow Body Experience', 142], ['Maderoterapia', 96], ['Limpieza facial', 61], ['Lifting facial', 44], ['Plan drenante', 39], ['Pestañas', 27]]);
+  barras($('#barAcc'), [['Entraron en la web', 369], ['Miraron la carta', 211], ['Hicieron el test', 38, '38 hicieron «Descubre tu tratamiento»'], ['Abrieron el mapa', 52], ['Pulsaron WhatsApp', 29, '29 abrieron un chat contigo desde la web']]);
+  barras($('#barOrigen'), [['Instagram', 151], ['Google y Maps', 98], ['TikTok', 54], ['Directo (enlace o QR)', 47], ['Facebook', 19]]);
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-tarea]'); if (!t) return;
+  const d = t.dataset.tarea, li = t.closest('li');
+  if (d === 'm-auto') { ir('mensajes'); $('[data-pp="m-auto"]').click() }
+  else if (d === 'seguir') { ir('mensajes'); abreConv('noelia') }
+  else if (d === 'cumple') { ir('clientas'); filtroCli = 'cumple'; pintaCli() }
+  else ir(d);
+  li && li.classList.add('hecha');
+});
+$('#verWeb').addEventListener('click', () => {
+  const m = $('#movilWeb');
+  if (m.querySelector('iframe')) return;
+  const f = document.createElement('iframe');
+  f.src = WEB; f.title = 'Tu web, como la ve la clienta'; f.loading = 'lazy';
+  m.appendChild(f);
+  $('#verWeb').innerHTML = ico('web') + 'Tu web, en vivo';
+  aviso('Es tu web real: tócala para moverte por ella');
+});
+
+/* =========================================================
+   MENSAJES
+   ========================================================= */
+const CONV = [
+  { id: 'rocio', c: 2, hora: '9:41', canal: 'GLOW', pend: 1, tipo: 'cierre',
+    hilo: [['dia', 'Hace 4 días'], ['ella', 'Hola! He visto el anuncio de la primera experiencia de 50 €. ¿Qué incluye?', '18:02'], ['yo', '¡Hola, guapa! 😊 Incluye valoración, medidas, fotos (sin cara) y una sesión de 60 minutos pensada para ti. ¿Te viene mejor mañana o tarde?', '18:09'], ['ella', 'Por la tarde. El jueves puedo', '18:15'], ['yo', 'Perfecto, te espero el jueves a las 17:45 ✨', '18:16'], ['dia', 'Hoy'], ['ella', 'Hola Johanna! Me encantó la sesión. Lo que me dijiste del plan drenante… ¿cómo sería?', '9:41']],
+    props: ['¡Qué alegría leerte, Rocío! 🥰 Me encantó tenerte aquí.\nEl plan drenante y moldeador son 5 sesiones (300 €): drenaje linfático, vacumterapia y presoterapia, una por semana. En cada sesión miramos cómo vas, con tus medidas.\n¿Quieres que te reserve la primera? Tengo hueco el martes a las 11:15 o el jueves a las 19:00.',
+      '¡Hola, Rocío! Gracias a ti 💛\nTe cuento: son 5 sesiones de drenaje, vacumterapia y presoterapia (300 €), una a la semana, y te voy midiendo para que veas tu evolución.\n¿Te guardo el martes a las 11:15?'] },
+  { id: 'nueva', nombre: 'Yolanda', ini: 'YO', col: 'c', hora: '9:12', canal: 'MAPS', pend: 1, tipo: 'precio',
+    hilo: [['dia', 'Hoy'], ['ella', 'Buenas, cuánto cuesta la limpieza facial? Y tenéis algo esta semana?', '9:12']],
+    props: ['¡Hola, Yolanda! Soy Johanna, de Glow 😊\nLa limpieza facial profunda son 50 €: limpieza, extracción, hidratación, mascarilla y luz LED. Sales con la piel fresca y luminosa.\nEsta semana tengo hueco hoy a las 11:15 o el viernes a las 12:00. ¿Cuál te viene mejor?',
+      '¡Hola, Yolanda! La limpieza facial profunda son 50 € y dura una hora, con luz LED al final ✨\n¿Te viene bien hoy a las 11:15 o prefieres el viernes?'] },
+  { id: 'embarazo', nombre: 'Marta', ini: 'MA', col: 'd', hora: '8:55', canal: 'HOLA', pend: 1, tipo: 'salud', bloqueo: 'Responde tú: habla de embarazo, que es un tema de salud. Tu asistente no escribe nada.',
+    hilo: [['dia', 'Hoy'], ['ella', 'Hola! Estoy embarazada de 5 meses y tengo las piernas muy hinchadas. ¿Puedo hacerme el drenaje linfático?', '8:55']],
+    props: [''] },
+  { id: 'regalo', nombre: 'Javier', ini: 'JA', col: 'b', hora: 'ayer', canal: 'REGALO', pend: 1, tipo: 'regalo',
+    hilo: [['dia', 'Ayer'], ['ella', 'Hola, quiero regalarle a mi mujer el bono regalo de Navidad. ¿Qué lleva exactamente y cuánto vale?', '21:30'], ['auto', 'Fuera de horario: ¡Hola! Soy el asistente de Johanna. Mañana a partir de las 10:00 te contesta ella. ¡Gracias por escribir! ✨', '21:30']],
+    props: ['¡Hola, Javier! Qué regalo tan bonito 🎁\nEl bono regalo es una experiencia que preparo a medida para ella, y lo que lleva es una sorpresa. Cuéntame un poco cómo es (si le gusta más relajarse o cuidarse la piel) y te lo preparo. Lo puedes recoger aquí o te lo mando en bonito por WhatsApp.'] },
+  { id: 'noelia', c: 10, hora: 'sugerido', canal: 'HOLA', pend: 1, tipo: 'seguir', sugerido: 'Vino hace 18 días y no ha reservado. Tu asistente propone escribirle.',
+    hilo: [['dia', 'Hace 18 días'], ['yo', '¡Gracias por venir, Noelia! Aquí tienes tu plan, guapa: maderoterapia, 5 sesiones. Cuando quieras empezamos 💛', '19:40'], ['ella', 'Gracias a ti! Lo miro y te digo', '20:02']],
+    props: ['¡Hola, Noelia! ¿Cómo estás? 😊 Me acordaba de ti. Si quieres empezar el plan antes de las fiestas, esta semana me quedan dos huecos: el jueves a las 19:00 y el sábado a las 10:00. ¿Te guardo alguno?'] },
+  { id: 'lucia', c: 1, hora: 'ayer', canal: 'AMIGA', pend: 0, tipo: 'ok',
+    hilo: [['dia', 'Ayer'], ['ella', '¿Me puedes cambiar la cita del martes al miércoles?', '12:10'], ['yo', '¡Claro, Lucía! Te paso al miércoles a las 17:00. ¡Nos vemos! ✨', '12:14'], ['ella', 'Genial, gracias!! 😘', '12:15']], props: [] }
+];
+const CNOM = c => c.c ? CPID[c.c].n : c.nombre;
+const CINI = c => c.c ? CPID[c.c].ini : c.ini;
+const CCOL = c => c.c ? CPID[c.c].col : c.col;
+const ETQ = { cierre: ['oro', 'Quiere reservar'], precio: ['oro', 'Pregunta precio'], salud: ['alerta', 'Salud: contestas tú'], regalo: ['aviso', 'Bono regalo'], seguir: ['', 'Seguimiento sugerido'], ok: ['bien', 'Resuelto'] };
+let filtroMsg = 'todas', convAbierta = null;
+const propIdx = {};
+function pintaBandeja() {
+  const F = [['todas', 'Todas'], ['pend', 'Por contestar'], ['tu', 'Te tocan a ti']];
+  $('#filtrosMsg').innerHTML = F.map(([k, t]) => `<button data-fm="${k}" class="${filtroMsg === k ? 'on' : ''}">${t}</button>`).join('');
+  const L = CONV.filter(c => filtroMsg === 'todas' || (filtroMsg === 'pend' ? c.pend : c.bloqueo || c.tipo === 'regalo'));
+  $('#listaConv').innerHTML = L.map(c => {
+    const u = c.hilo.filter(h => h[0] !== 'dia').slice(-1)[0];
+    const [cl, tx] = ETQ[c.tipo];
+    return `<button class="conv${convAbierta === c.id ? ' on' : ''}" data-conv="${c.id}"><span class="ini ${CCOL(c)}">${CINI(c)}</span><span class="tx"><b>${esc(CNOM(c))}${c.pend ? ' <span style="width:8px;height:8px;border-radius:50%;background:var(--oro);display:inline-block"></span>' : ''}<span class="hora">${c.hora}</span></b><span class="ult">${esc(u[1])}</span><span class="estado"><span class="chip ${cl}">${tx}</span><span class="chip">${c.canal}</span></span></span></button>`;
+  }).join('') || '<p class="mini" style="padding:12px">Nada por aquí. ¡Todo contestado!</p>';
+}
+$('#filtrosMsg').addEventListener('click', e => { const b = e.target.closest('[data-fm]'); if (b) { filtroMsg = b.dataset.fm; pintaBandeja() } });
+$('#listaConv').addEventListener('click', e => { const b = e.target.closest('[data-conv]'); if (b) abreConv(b.dataset.conv) });
+function burb([t, x, h]) { return t === 'dia' ? `<span class="dia-sep">${esc(x)}</span>` : `<div class="burbuja ${t === 'yo' ? 'mia' : t}">${esc(x)}<small>${t === 'auto' ? 'Automático · ' : ''}${h || ''}</small></div>` }
+function abreConv(id, rapido) {
+  const c = CONV.find(x => x.id === id); if (!c) return;
+  convAbierta = id; pintaBandeja();
+  $('#chatApp').classList.add('abierto');
+  const cli = c.c ? CPID[c.c] : null;
+  $('#chat').innerHTML = `<div class="cab-chat"><button class="volver" aria-label="Volver">${ico('atras', 18)}</button><span class="ini ${CCOL(c)}">${CINI(c)}</span><div><b>${esc(CNOM(c))}</b><span>${cli ? esc(cli.pue) + ' · ' + cli.visitas + (cli.visitas === 1 ? ' visita' : ' visitas') : 'Clienta nueva · llegó por ' + c.canal}</span></div>${cli ? `<button class="btn peq" style="margin-left:auto" data-ficha="${cli.id}">Ficha</button>` : `<button class="btn peq" style="margin-left:auto" data-aviso="Demo: se crea su ficha con nombre, teléfono y de dónde vino.">Crear ficha</button>`}</div>
+    <div class="hilo" id="hilo">${c.sugerido ? `<span class="dia-sep" style="color:var(--oro)">✦ ${esc(c.sugerido)}</span>` : ''}${c.hilo.map(burb).join('')}</div>
+    <div id="zonaProp"></div>`;
+  $('#chat .volver').onclick = () => { $('#chatApp').classList.remove('abierto'); convAbierta = null; pintaBandeja() };
+  const hilo = $('#hilo'); hilo.scrollTop = hilo.scrollHeight;
+  if (c.props.length) {
+    const z = $('#zonaProp');
+    if (rapido || RM) pintaProp(c);
+    else { z.innerHTML = `<div class="propuesta"><div class="cab-p">${ico('ia', 14)} Tu asistente está escribiendo…</div><span class="escritura"><i></i><i></i><i></i></span></div>`; setTimeout(() => convAbierta === id && pintaProp(c), 900) }
+  }
+  if (innerWidth < 1024) $('#chat').scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' });
+}
+function pintaProp(c) {
+  const i = propIdx[c.id] || 0, t = c.props[i % c.props.length];
+  $('#zonaProp').innerHTML = `<div class="propuesta${c.bloqueo ? ' bloqueo' : ''}"><div class="cab-p">${c.bloqueo ? ico('lock', 14) + ' ' + esc(c.bloqueo) : ico('ia', 14) + ' Respuesta preparada con tu forma de hablar'}</div>
+    <textarea id="txProp" aria-label="Respuesta"${c.bloqueo ? ' placeholder="Escribe tú la respuesta…"' : ''}>${esc(t)}</textarea>
+    <div class="bots"><button class="btn wa" id="enviarProp">${ico('wa')}Enviar por WhatsApp</button>${c.props.length > 1 ? '<button class="btn" id="otraProp">Otra versión</button>' : ''}<button class="btn" id="copiaProp">${ico('copy')}Copiar</button></div>
+    ${c.bloqueo ? '<div class="mini" style="margin-top:8px">Lo que te cuente de su salud se apunta en su ficha, no se queda en el chat.</div>' : ''}</div>`;
+  $('#otraProp') && ($('#otraProp').onclick = () => { propIdx[c.id] = i + 1; pintaProp(c) });
+  $('#copiaProp').onclick = () => copiar($('#txProp').value);
+  $('#enviarProp').onclick = () => {
+    const tx = $('#txProp').value.trim(); if (!tx) return;
+    c.hilo.push(['yo', tx, ahoraMad.toTimeString().slice(0, 5)]); c.props = []; c.pend = 0; c.tipo = c.tipo === 'salud' ? 'salud' : 'ok';
+    abreConv(c.id, true); pintaHoy();
+    aviso('Demo: en la versión real se abre WhatsApp con el texto escrito y lo envías tú');
+  };
+}
+ENTRA.mensajes = () => { pintaBandeja(); if (!convAbierta && innerWidth >= 1024) abreConv(CONV[0].id) };
+
+/* automáticos */
+const AUTOS = [
+  ['📅', 'Recordatorio el día antes', '«¡Hola, Lucía! Te recuerdo tu cita mañana a las 17:00 ✨ ¿Me confirmas?»', 1, '3 listos para mañana'],
+  ['⏰', 'Recordatorio unas horas antes', '«¡Te espero a las 17:00! Si te retrasas, avísame 😊»', 1, ''],
+  ['💛', 'Cómo estás, a los 3 días', '«¿Qué tal te sientes después de la sesión?»', 1, '2 esta semana'],
+  ['📋', 'Tu plan, a los 10 días', 'Para quien vino una vez y no ha reservado: le recuerda su plan.', 1, 'Noelia y 1 más'],
+  ['🎂', 'Felicitación de cumpleaños', 'Con un detalle para su próxima visita.', 1, `${CLI.filter(esCumpleMes).length} este mes`],
+  ['🌙', 'Te echo de menos', 'Para quien lleva más de 2 meses sin venir y aceptó promociones.', 0, `${CLI.filter(c => c.ult !== null && c.ult < -60).length} clientas`],
+  ['⭐', 'Reseña después de la visita', 'A todas las clientas, el mismo mensaje, sin regalos a cambio.', 1, ''],
+  ['🎁', 'Bono regalo: «ya puedes usarlo»', 'A quien recibe un bono, con cómo reservar.', 1, '']
+];
+function pintaAutos() {
+  $('#autos').innerHTML = AUTOS.map(([e, t, d, on, n]) => `<div class="interruptor"><span style="font-size:22px">${e}</span><div class="tx"><b>${t}${n ? ` <span class="chip oro" style="margin-left:4px">${n}</span>` : ''}</b><span>${esc(d)}</span></div><label class="sw"><input type="checkbox" ${on ? 'checked' : ''} aria-label="${esc(t)}"><i></i></label></div>`).join('');
+}
+const TONOS = [['Profesional', 'Buenos días, Rocío. Gracias por escribir a Glow Biosthetic. Te explico con gusto el plan drenante.'], ['Cercana', '¡Hola, Rocío! 😊 Qué alegría leerte. Te cuento cómo es el plan drenante.'], ['Muy cercana', '¡Hola, hola, guapa! 🥰 ¡Qué ilusión que me escribas! Te cuento todo del plan drenante.']];
+function pintaTono() { const v = +$('#tono').value; $('#tonoOut').textContent = TONOS[v][0]; $('#tonoEj').textContent = TONOS[v][1] }
+$('#tono').addEventListener('input', pintaTono);
+$('#swSola').addEventListener('change', e => aviso(e.target.checked ? 'Respuestas rápidas activadas' : 'Respuestas rápidas desactivadas'));
+
+/* =========================================================
+   CLIENTAS
+   ========================================================= */
+let filtroCli = 'todas';
+const FCLI = [
+  ['todas', 'Todas', () => true], ['hoy', 'Vienen hoy', c => c.prox === 0], ['nueva', 'Nuevas', c => c.etq.includes('nueva')],
+  ['bono', 'Con bono', c => c.bono && c.bono.u < c.bono.de], ['dormida', 'Sin venir +2 meses', c => c.ult !== null && c.ult < -60],
+  ['cumple', 'Cumplen este mes', esCumpleMes], ['seguir', 'Por seguir', c => c.etq.includes('seguir') || (c.visitas === 1 && !c.prox)]
+];
+function haceDias(n) { if (n === null) return 'Aún no ha venido'; if (n === 0) return 'Hoy'; const a = -n; return a === 1 ? 'Ayer' : a < 30 ? `Hace ${a} días` : `Hace ${Math.round(a / 30)} ${Math.round(a / 30) === 1 ? 'mes' : 'meses'}` }
+function pintaCli() {
+  const q = ($('#busca').value || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  const fn = FCLI.find(f => f[0] === filtroCli)[2];
+  $('#filtrosCli').innerHTML = FCLI.map(([k, t, f]) => `<button data-fc="${k}" class="${filtroCli === k ? 'on' : ''}">${t}<span class="n">${CLI.filter(f).length}</span></button>`).join('');
+  const norm = s => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  const L = CLI.filter(fn).filter(c => !q || norm(c.n + ' ' + c.pue + ' ' + c.hist.map(h => TN[h[0]]).join(' ')).includes(q));
+  $('#listaCli').innerHTML = L.map(c => {
+    const chips = [];
+    if (c.prox === 0) chips.push('<span class="chip oro">Hoy</span>');
+    else if (c.prox) chips.push(`<span class="chip">Cita ${fCorta(diasA(c.prox))}</span>`);
+    if (c.bono) chips.push(`<span class="chip ${c.bono.u >= c.bono.de ? 'aviso' : ''}">Bono ${c.bono.u}/${c.bono.de}</span>`);
+    if (esCumpleMes(c)) chips.push('<span class="chip">🎂</span>');
+    if (c.ult !== null && c.ult < -60) chips.push('<span class="chip alerta">Te echa de menos</span>');
+    return `<button class="cli" data-ficha="${c.id}"><span class="ini ${c.col}">${c.ini}</span><span class="tx"><b>${esc(c.n)}</b><span>${esc(c.pue)} · ${haceDias(c.ult)}</span></span><span class="lado">${chips.join('')}</span></button>`;
+  }).join('') || '<p class="suave">No hay ninguna clienta con esa búsqueda.</p>';
+}
+$('#busca').addEventListener('input', pintaCli);
+$('#filtrosCli').addEventListener('click', e => { const b = e.target.closest('[data-fc]'); if (b) { filtroCli = b.dataset.fc; pintaCli() } });
+
+const ORIG = { GLOW: 'Anuncio de Instagram', HOLA: 'Instagram o TikTok', AMIGA: 'Se lo dijo una amiga', REGALO: 'Bono regalo', MAPS: 'Google Maps' };
+function ficha(id) {
+  const c = CPID[id]; if (!c) return;
+  const bono = c.bono ? `<div class="tarjeta"><div class="cab-t"><h3>Bono · ${esc(TN[c.bono.t])}</h3><span class="der chip ${c.bono.u >= c.bono.de ? 'aviso' : 'oro'}">${c.bono.u} de ${c.bono.de}</span></div><div class="bono-barra">${Array.from({ length: c.bono.de }, (_, i) => `<i class="${i < c.bono.u ? 'u' : ''}"></i>`).join('')}</div><div class="mini">${c.bono.u >= c.bono.de ? 'Terminado: buen momento para ofrecerle mantenimiento.' : `Le quedan ${c.bono.de - c.bono.u} sesiones.`}</div></div>` : '';
+  const P = c.perm;
+  const prot = c.med ? `<div class="protegido"><div class="cab-t">${ico('lock', 15)} Seguimiento · datos protegidos, solo los ves tú</div>
+      <table class="medidas"><thead><tr><th>Zona</th>${c.med.map(m => `<th>${esc(m[1])}</th>`).join('')}</tr></thead><tbody>
+      ${['Cintura', 'Cadera', 'Muslo'].map(z => `<tr><td>${z}</td>${c.med.map(() => '<td>· · ·</td>').join('')}</tr>`).join('')}</tbody></table>
+      <div class="mini" style="margin:8px 0 10px">Un registro solo para ti, para seguir su evolución. Nunca se publica. En la demo no hay medidas ni fotos.</div>
+      <div class="siluetas"><figure>${ico('silueta')}<figcaption>Ilustración · ${esc(c.med[0][1])}</figcaption></figure><figure>${ico('silueta')}<figcaption>Ilustración · ${esc(c.med[c.med.length - 1][1])}</figcaption></figure></div></div>`
+    : `<div class="protegido"><div class="cab-t">${ico('lock', 15)} Seguimiento</div><div class="mini">${P.fotos ? 'Aún sin medidas.' : 'No ha dado permiso para fotos de seguimiento.'}</div></div>`;
+  $('#hojaCaja').innerHTML = `<div class="cab-h"><span class="versal">Ficha de clienta</span><button class="cerrar" data-cierra aria-label="Cerrar">×</button></div>
+    <div class="cuerpo-h">
+      <div class="ficha-top"><span class="ini ${c.col}">${c.ini}</span><div><h2 id="hojaTit">${esc(c.n)}</h2><div class="mini">${esc(c.pue)} · clienta desde ${c.desde}</div></div></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn wa" data-aviso="Demo: se abre su chat de WhatsApp">${ico('wa')}WhatsApp</button><button class="btn" data-aviso="Demo: se abre tu agenda para darle cita">Darle cita</button><button class="btn" data-aviso="Demo: se apunta la visita y se descuenta del bono">+ Apuntar visita</button></div>
+      <div class="datos">
+        <div><small>Última visita</small><b>${haceDias(c.ult)}</b></div>
+        <div><small>Próxima cita</small><b>${c.prox === null ? 'Sin cita' : c.prox === 0 ? 'Hoy' : fCorta(diasA(c.prox))}</b></div>
+        <div><small>Visitas</small><b>${c.visitas}</b></div>
+        <div><small>Ha gastado</small><b>${c.gasto} €</b></div>
+        <div><small>Llegó por</small><b>${ORIG[c.origen]} <span class="chip" style="margin-left:4px">${c.origen}</span></b></div>
+        <div><small>Cumpleaños</small><b>${+c.cumple.slice(3)} de ${fmt(new Date(2026, +c.cumple.slice(0, 2) - 1, 1), { month: 'long' })}</b></div>
+      </div>
+      ${bono}
+      <div class="tarjeta"><h3 style="margin-bottom:12px">Sus tratamientos</h3>${c.hist.length ? `<ul class="linea-t">${c.hist.map(([t, d]) => `<li>${esc(TN[t])}<span>${haceDias(d)} · ${fCorta(diasA(d))}</span></li>`).join('')}</ul>` : '<div class="mini">Primera cita pendiente.</div>'}</div>
+      ${prot}
+      <div class="tarjeta"><h3>Notas</h3><p class="suave" style="font-size:14px;margin:6px 0 0">${esc(c.nota || 'Sin notas.')}</p></div>
+      <div class="tarjeta"><h3 style="margin-bottom:10px">Sus permisos</h3><div class="permisos">
+        <span class="chip ${P.rgpd ? 'bien' : 'alerta'}">${P.rgpd ? '✓' : '✗'} Protección de datos firmada</span>
+        <span class="chip ${P.com ? 'bien' : 'aviso'}">${P.com ? '✓' : '✗'} Acepta promociones por WhatsApp</span>
+        <span class="chip ${P.fotos ? 'bien' : 'aviso'}">${P.fotos ? '✓' : '✗'} Fotos de seguimiento sin cara</span></div>
+        ${!P.com ? '<div class="mini" style="margin-top:8px">No se le mandan promociones: solo recordatorios de sus citas.</div>' : ''}</div>
+    </div>`;
+  $('#hoja').classList.add('on'); document.body.style.overflow = 'hidden';
+  setTimeout(() => $('#hoja .cerrar').focus(), 50);
+}
+function cierraHoja() { $('#hoja').classList.remove('on'); document.body.style.overflow = '' }
+document.addEventListener('click', e => { const f = e.target.closest('[data-ficha]'); if (f) ficha(+f.dataset.ficha); if (e.target.closest('#hoja [data-cierra]')) cierraHoja() });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { cierraHoja(); $('#menuMk').classList.remove('on') } });
+
+/* =========================================================
+   CAPTACIÓN
+   ========================================================= */
+function pintaCaptacion() {
+  const E = [['Vieron tu web o tu anuncio', 1240], ['Te escribieron por WhatsApp', 58], ['Reservaron su primera vez', 21], ['Vinieron', 18], ['Compraron un bono', 6]];
+  const max = E[0][1];
+  $('#embudo').innerHTML = E.map(([t, n], i) => {
+    const w = Math.max(3, Math.sqrt(n / max) * 100);
+    const pc = i ? Math.round(n / E[i - 1][1] * 100) + ' %' : '';
+    return `<div class="paso-e" tabindex="0" title="${pc ? pc + ' del paso anterior' : ''}"><span class="t">${t}${pc ? `<small>${pc} del paso anterior</small>` : ''}</span><span class="n">${n.toLocaleString('es-ES')}</span><span class="pista-e"><i data-w="${w}%"></i></span></div>`;
+  }).join('');
+  anima($('#embudo'));
+  $('#pierden').textContent = 'de 18 que vinieron, solo 6 compraron bono. Al terminar la primera visita, siéntate 5 minutos con ella y ofrécele su plan con dos opciones.';
+  const PAL = [['GLOW', 'Anuncios', 24, 9], ['HOLA', 'Instagram y TikTok', 15, 5], ['AMIGA', 'Recomendación', 8, 6], ['REGALO', 'Bono regalo', 6, 5], ['MAPS', 'Google', 5, 3]];
+  $('#palabras').innerHTML = PAL.map(([p, d, m, c]) => `<div class="palabra"><code>${p}</code><div class="de">${d}</div><div class="n">${m}<small>mensajes · ${c} citas</small></div></div>`).join('');
+  barras($('#barAmigas'), [['María José G.', 3, 'Ha traído a 3 amigas'], ['Lucía M.', 2], ['Raquel J.', 1], ['Elena S.', 1]]);
+  barras($('#barPueblos'), [['El Ejido', 41], ['Roquetas de Mar', 17], ['Vícar y La Mojonera', 11], ['Adra y Berja', 9], ['Almería capital', 4], ['Costa de Granada', 3]]);
+  pintaKanban();
+}
+const LEADS = [
+  { id: 'a', n: 'Yolanda', canal: 'MAPS', que: 'Limpieza facial', col: 0, sig: 'Contestar: respuesta lista' },
+  { id: 'b', n: 'Marta', canal: 'HOLA', que: 'Drenaje (embarazada)', col: 0, sig: 'Contestas tú: salud' },
+  { id: 'c', n: 'Javier (regalo)', canal: 'REGALO', que: 'Bono regalo', col: 1, sig: 'Preguntar para quién es' },
+  { id: 'd', n: 'Lorena', canal: 'WEB', que: 'Maderoterapia', col: 1, sig: 'Escribió por WhatsApp al terminar el test' },
+  { id: 'e', n: 'Sara M.', canal: 'REGALO', que: 'Glow Body Experience', col: 2, sig: `Cita ${fCorta(diasA(4))}` },
+  { id: 'f', n: 'Rocío F.', canal: 'GLOW', que: 'Plan drenante', col: 3, sig: 'Ofrecer el bono: lo está pensando' },
+  { id: 'g', n: 'Noelia C.', canal: 'HOLA', que: 'Maderoterapia', col: 3, sig: 'Seguimiento a los 18 días' },
+  { id: 'h', n: 'Patricia N.', canal: 'HOLA', que: 'Plan abdomen', col: 4, sig: 'Compró bono de 5' }
+];
+const COLS = ['Nuevas', 'Hablando', 'Con cita', 'Vino una vez', 'Clienta con bono'];
+function pintaKanban() {
+  $('#kanban').innerHTML = COLS.map((t, i) => {
+    const L = LEADS.filter(l => l.col === i);
+    return `<div class="col" data-col="${i}"><h3>${t}<span class="n">${L.length}</span></h3>${L.map(l => `<div class="lead" draggable="true" data-lead="${l.id}"><b>${esc(l.n)}</b><div class="meta"><span class="chip">${l.canal}</span><span class="chip oro">${esc(l.que)}</span></div><div class="sig">→ ${esc(l.sig)}</div><div class="mover">${i > 0 ? `<button class="btn peq" data-mv="${l.id}" data-d="-1" aria-label="Mover atrás">←</button>` : ''}${i < COLS.length - 1 ? `<button class="btn peq" data-mv="${l.id}" data-d="1" aria-label="Mover adelante">→</button>` : ''}</div></div>`).join('')}</div>`;
+  }).join('');
+}
+let arrastrando = null;
+$('#kanban').addEventListener('dragstart', e => { const l = e.target.closest('.lead'); if (!l) return; arrastrando = l.dataset.lead; l.classList.add('arrastra'); e.dataTransfer.effectAllowed = 'move'; try { e.dataTransfer.setData('text/plain', arrastrando) } catch (_) { } });
+$('#kanban').addEventListener('dragend', () => { arrastrando = null; $$('.col', $('#kanban')).forEach(c => c.classList.remove('sobre')) });
+$('#kanban').addEventListener('dragover', e => { const c = e.target.closest('.col'); if (c && arrastrando) { e.preventDefault(); $$('.col', $('#kanban')).forEach(x => x.classList.toggle('sobre', x === c)) } });
+$('#kanban').addEventListener('drop', e => { const c = e.target.closest('.col'); if (!c || !arrastrando) return; e.preventDefault(); mueveLead(arrastrando, +c.dataset.col) });
+$('#kanban').addEventListener('click', e => { const b = e.target.closest('[data-mv]'); if (!b) return; const l = LEADS.find(x => x.id === b.dataset.mv); mueveLead(l.id, l.col + +b.dataset.d) });
+function mueveLead(id, col) {
+  const l = LEADS.find(x => x.id === id); if (!l || col < 0 || col >= COLS.length || l.col === col) { pintaKanban(); return }
+  l.col = col; pintaKanban();
+  aviso(col === 4 ? `¡${l.n} ya es clienta con bono! 🎉` : `${l.n} → ${COLS[col]}`);
+}
+
+/* =========================================================
+   REDES
+   ========================================================= */
+const MED = { hab: 'media/johanna-habla-poster.jpg', mad: 'media/maderas-poster.jpg', cin: 'media/cinta-poster.jpg', apa: 'media/aparato-poster.jpg', cab: 'media/johanna-cabina.jpg', ret: 'media/johanna-retrato.jpg' };
+const PLAN = [
+  [{ img: 'hab', t: 'Johanna a cámara: «Lo que nadie te cuenta de la maderoterapia»', red: 'Instagram · TikTok' }],
+  [{ img: 'ret', t: 'Estado: «¿Ya tienes el regalo de Reyes?»', red: 'Estados de WhatsApp' }],
+  [{ img: 'mad', t: 'Las maderas, de cerca (sonido real)', red: 'Reels · TikTok' }],
+  [{ img: 'cab', t: 'Tu cabina: así es tu hora en Glow', red: 'Instagram' }],
+  [{ img: 'apa', t: 'Aparatología: para qué sirve cada aparato', red: 'Reels' }, { img: 'ret', t: 'Bono regalo: quedan pocos días', red: 'Estados de WhatsApp' }],
+  [{ img: 'cin', t: 'Reseña de una clienta, leída por ti', red: 'Instagram · Facebook' }],
+  []
+];
+function pintaSemana() {
+  const lunes = HOY;
+  $('#semana').innerHTML = PLAN.map((ps, i) => {
+    const d = new Date(lunes); d.setDate(d.getDate() + i);
+    const hoy = d.getTime() === HOY.getTime();
+    return `<div class="dia${hoy ? ' hoy' : ''}"><h4>${hoy ? 'Hoy' : fmt(d, { weekday: 'short' }).replace('.', '')}<span>${d.getDate()}</span></h4><div class="posts">${ps.map((p, k) => `<div class="post" tabindex="0" data-post="${i}-${k}"><img src="${MED[p.img]}" alt="" loading="lazy" width="200" height="266"><div class="p-tx"><span class="red">${p.red}</span><b>${esc(p.t)}</b></div></div>`).join('') || '<div class="mini" style="padding:6px">Descanso</div>'}</div></div>`;
+  }).join('');
+}
+$('#semana').addEventListener('click', e => {
+  const p = e.target.closest('[data-post]'); if (!p) return;
+  const [i, k] = p.dataset.post.split('-').map(Number), post = PLAN[i][k];
+  const tx = `${post.t.replace(/^.*?: /, '')} ✨\n\nEn Glow te atiendo yo, en persona, con aparatología de última generación y productos profesionales.\n\n📍 Paseo de las Lomas, 114 · El Ejido\n💬 Escríbeme «HOLA» por WhatsApp y te cuento\n\n#ElEjido #EsteticaElEjido #Maderoterapia #GlowBiosthetic #Almeria`;
+  $('#hojaCaja').innerHTML = `<div class="cab-h"><span class="versal">${esc(post.red)}</span><button class="cerrar" data-cierra aria-label="Cerrar">×</button></div><div class="cuerpo-h"><img src="${MED[post.img]}" alt="" style="border-radius:16px;max-height:52vh;object-fit:cover;width:100%"><h2 id="hojaTit">${esc(post.t)}</h2><div class="resultado-ia">${esc(tx)}</div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn oro" id="copiaPost">${ico('copy')}Copiar texto</button><a class="btn" href="https://business.facebook.com/latest/composer" target="_blank" rel="noopener">Abrir Meta Business Suite</a></div></div>`;
+  $('#copiaPost').onclick = () => copiar(tx, 'Texto copiado: pégalo en Meta Business Suite');
+  $('#hoja').classList.add('on'); document.body.style.overflow = 'hidden';
+});
+
+const VIDS = [
+  { img: 'hab', t: '«¡Hola, hola, guapa!»', d: '0:24 · 1.840 vistas', nota: 8.5, ok: ['Empiezas tú hablando a cámara: engancha', 'Formato vertical 9:16', 'Termina con «escríbeme»'], mal: [], mas: ['Añadir subtítulos: el 80 % lo ve sin sonido'] },
+  { img: 'mad', t: 'Maderas en acción', d: '0:15 · 960 vistas', nota: 7, ok: ['Plano bonito y bien iluminado', 'Corto: se ve entero'], mal: ['Los 2 primeros segundos no pasa nada: empieza por el gesto'], mas: ['Un texto arriba: «¿Sabes qué hace la madera?»', 'Cierra con tu cara y la palabra HOLA'] },
+  { img: 'cin', t: 'Midiendo la cintura', d: '0:12 · 710 vistas', nota: 6, ok: ['Enseña que mides: da confianza'], mal: ['Sin un texto que diga que no se prometen centímetros'], mas: ['Cuéntalo tú: «Mido para que veas tu evolución»', 'Música con licencia de Instagram'] },
+  { img: 'apa', t: 'Aparatología', d: '0:31 · 540 vistas', nota: 5.5, ok: ['Se ve el aparato de cerca'], mal: ['Largo para lo que cuenta: mejor 15 s', 'Luz fría: sube la calidez'], mas: ['Di para qué sirve en una frase', 'Pon tu voz, no solo música'] }
+];
+function pintaVideos() {
+  $('#videos').innerHTML = VIDS.map((v, i) => `<button class="video" data-vid="${i}"><div class="cover"><img src="${MED[v.img]}" alt="" loading="lazy" width="300" height="466"><span class="play"><i>${ico('play', 20)}</i></span><span class="nota${v.nota < 7 ? ' media' : ''}">${String(v.nota).replace('.', ',')}</span></div><div class="v-tx"><b>${esc(v.t)}</b><span>${v.d}</span></div></button>`).join('');
+}
+$('#videos').addEventListener('click', e => {
+  const b = e.target.closest('[data-vid]'); if (!b) return;
+  const v = VIDS[+b.dataset.vid];
+  const li = (cl, m, a) => a.map(x => `<li class="${cl}"><span class="m">${m}</span>${esc(x)}</li>`).join('');
+  $('#hojaCaja').innerHTML = `<div class="cab-h"><span class="versal">Revisión del vídeo</span><button class="cerrar" data-cierra aria-label="Cerrar">×</button></div><div class="cuerpo-h"><div style="display:flex;gap:14px;align-items:center"><img src="${MED[v.img]}" alt="" style="width:90px;border-radius:12px;aspect-ratio:9/14;object-fit:cover"><div><h2 id="hojaTit">${esc(v.t)}</h2><div class="mini">${v.d}</div><div style="font:500 30px var(--serif);color:var(--oro);margin-top:4px">${String(v.nota).replace('.', ',')}<span class="mini"> / 10</span></div></div></div>
+    <h3>Lo que funciona</h3><ul class="check">${li('si', '✓', v.ok)}</ul>${v.mal.length ? `<h3>Lo que frena</h3><ul class="check">${li('no', '!', v.mal)}</ul>` : ''}<h3>Para subir la nota</h3><ul class="check">${li('mas', '+', v.mas)}</ul>
+    <div class="nota-real"><span>🎬</span><div><b>¿Te lo montamos?</b> Mándanos el vídeo en bruto y te lo devolvemos con subtítulos, música y tu cierre, como el de la Glow Body Experience.</div></div></div>`;
+  $('#hoja').classList.add('on'); document.body.style.overflow = 'hidden';
+});
+
+/* mejorar texto: plantilla de la demo (en la versión real, lo escribe la IA) */
+$('#mejorar').addEventListener('click', () => {
+  const o = $('#txOrig').value.trim(), red = $('#txRed').value;
+  const tema = /madero/i.test(o) ? 'maderoterapia' : /facial|limpieza|cara/i.test(o) ? 'limpieza facial' : /drenaj/i.test(o) ? 'drenaje linfático' : /masaje/i.test(o) ? 'masaje' : 'tratamiento';
+  const gancho = { maderoterapia: '¿Sabes lo que hace la madera en tu piel? 🌿', 'limpieza facial': 'Tu piel después de una hora solo para ella ✨', 'drenaje linfático': 'Piernas ligeras otra vez 🍃', masaje: 'Una hora solo para ti 🤍', tratamiento: 'Hoy en Glow… ✨' }[tema];
+  const corto = red === 'Estado de WhatsApp';
+  const nuevo = corto ? `${gancho}\nHoy, ${tema} en la cabina. ¿Te apetece? Escríbeme «HOLA» 💬`
+    : `${gancho}\n\nHoy, sesión de ${tema} con una clienta. Me encanta ver cómo queda la piel: más suave, con más luz.\n\nEn Glow te atiendo yo, en persona, con aparatología de última generación y productos profesionales.\n\n💬 Escríbeme «HOLA» por WhatsApp y te preparo tu valoración gratis.\n📍 Paseo de las Lomas, 114 · El Ejido${red === 'TikTok' ? '\n\n#maderoterapia #estetica #elejido #almeria' : '\n\n#ElEjido #EsteticaElEjido #' + tema.replace(/\s/g, '') + ' #GlowBiosthetic #Almeria #Roquetas'}`;
+  const out = $('#txNuevo'); out.textContent = '';
+  let i = 0; const paso = () => { out.textContent = nuevo.slice(0, i += 4); if (i < nuevo.length) requestAnimationFrame(paso) }; RM ? out.textContent = nuevo : paso();
+  $('#txCheck').innerHTML = [['si', '✓', 'Empieza con una pregunta o un gancho'], ['si', '✓', 'Llamada clara: la palabra «HOLA»'], ['si', '✓', 'Sin prometer centímetros ni kilos'], ['mas', '+', red === 'TikTok' ? 'Dilo tú a cámara en los 2 primeros segundos' : 'Acompáñalo con un vídeo corto de la sesión (sin cara de la clienta)']].map(([c, m, t]) => `<li class="${c}"><span class="m">${m}</span>${t}</li>`).join('');
+});
+$('#copiarTx').addEventListener('click', () => copiar($('#txNuevo').textContent));
+
+const IDEAS = [
+  ['navidad', 'Navidad', 'Bono regalo en 15 s', 'Tú envolviendo el sobre dorado: «El regalo que de verdad le apetece». Sin decir qué lleva.'],
+  ['navidad', 'Navidad', 'Tu cabina con luces', 'Un plano lento de la cabina con la guirnalda encendida y música navideña.'],
+  ['navidad', 'Navidad', 'Antes de la cena de empresa', 'Limpieza facial: «Llega a la cena con la piel luminosa».'],
+  ['siempre', 'Siempre funciona', 'Responde una pregunta', '«¿Duele la maderoterapia?» Contesta tú a cámara en 20 segundos.'],
+  ['siempre', 'Siempre funciona', 'Un día contigo', 'Desde que abres hasta la primera clienta, en 10 planos.'],
+  ['siempre', 'Siempre funciona', 'Lee una reseña', 'Lee una reseña real de Google y da las gracias. Cercano y creíble.'],
+  ['enero', 'Enero', 'Empieza por ti', 'Plan de 5 sesiones para empezar el año cuidándote. Sin prometer kilos.'],
+  ['enero', 'Enero', 'Tu piel después de las fiestas', 'Limpieza y peeling: renovar la piel tras diciembre.'],
+  ['verano', 'Primavera y verano', 'Piernas ligeras', 'Drenaje y presoterapia para el calor de Almería.']
+];
+let filtroIdea = 'navidad';
+function pintaIdeas() {
+  const F = [['navidad', 'Navidad'], ['enero', 'Enero'], ['verano', 'Verano'], ['siempre', 'Siempre funcionan']];
+  $('#filtrosIdeas').innerHTML = F.map(([k, t]) => `<button data-fi="${k}" class="${filtroIdea === k ? 'on' : ''}">${t}</button>`).join('');
+  $('#ideas').innerHTML = IDEAS.filter(i => i[0] === filtroIdea).map(([, tp, b, p]) => `<div class="idea"><span class="tipo">${tp}</span><b>${b}</b><p>${p}</p></div>`).join('');
+}
+$('#filtrosIdeas').addEventListener('click', e => { const b = e.target.closest('[data-fi]'); if (b) { filtroIdea = b.dataset.fi; pintaIdeas() } });
+
+/* =========================================================
+   CAMPAÑAS
+   ========================================================= */
+const TEMPS = [
+  { id: 'navidad', em: '🎄', t: 'Navidad y Reyes', f: '1 dic – 6 ene', d: [12, 1, 1, 6], web: 'Guirnaldas, nieve dorada y música navideña. Oferta: Glow Body Experience a 50 €.', wa: '¡Hola, guapa! 🎄 Este año regala algo que de verdad apetece: el bono regalo de Glow. Te lo preparo a medida y en bonito. ¿Para quién sería?', post: 'Vídeo del bono regalo + cabina con luces.', ad: 'Bono regalo · 30 km · hasta el 5 de enero.' },
+  { id: 'enero', em: '✨', t: 'Empieza por ti', f: '7 – 31 ene', d: [1, 7, 1, 31], web: 'Web limpia y luminosa. Plan de 5 sesiones para empezar el año.', wa: '¡Feliz año! ✨ Si este año quieres empezar por ti, te preparo un plan a tu medida. ¿Hablamos?', post: 'Johanna a cámara: «Tu plan para este año».', ad: 'Valoración gratis · mujeres 25-55 · 30 km.' },
+  { id: 'sanvalentin', em: '💛', t: 'San Valentín', f: '1 – 14 feb', d: [2, 1, 2, 14], web: 'Detalles en granate. Bono regalo para parejas.', wa: 'Este San Valentín, regala una hora solo para ella 💛', post: 'Masaje relajante: «el regalo que no acaba en un cajón».', ad: 'Bono regalo · público: parejas.' },
+  { id: 'madre', em: '🌷', t: 'Día de la Madre', f: '15 abr – 3 may', d: [4, 15, 5, 3], web: 'Tonos florales. Bono regalo para madres.', wa: '¿Y si este año le regalas a tu madre un momento para ella? 🌷', post: 'Reel con hijas que regalan a sus madres (con permiso).', ad: 'Bono regalo · hijas 25-45.' },
+  { id: 'verano', em: '☀️', t: 'Piernas ligeras', f: '15 may – 15 jul', d: [5, 15, 7, 15], web: 'Luz de verano. Plan drenante destacado.', wa: 'Con el calor llegan las piernas cansadas ☀️ Te preparo tu plan drenante.', post: 'Drenaje + presoterapia: «piernas ligeras para el verano».', ad: 'Plan drenante · 30 km.' },
+  { id: 'agosto', em: '🌊', t: 'Verano en la costa', f: '16 jul – 31 ago', d: [7, 16, 8, 31], web: 'Horario de verano. Faciales con protección solar.', wa: 'Cuida tu piel este verano 🌊', post: 'Consejos de piel y sol en 20 s.', ad: 'Costa: Almerimar, Balerma, Adra.' },
+  { id: 'vuelta', em: '🍂', t: 'Vuelta a ti', f: 'septiembre', d: [9, 1, 9, 30], web: 'Tonos otoño. Limpieza y peeling tras el sol.', wa: 'Después del verano tu piel pide mimos 🍂', post: 'Peeling: renovar la piel tras el verano.', ad: 'Facial · 30 km.' },
+  { id: 'black', em: '🖤', t: 'Black Friday', f: 'última sem. nov', d: [11, 23, 11, 30], web: 'Negro y oro puro. Bonos con un detalle extra.', wa: '🖤 Esta semana, tu bono con un detalle extra de regalo.', post: 'Cuenta atrás en estados de WhatsApp.', ad: 'Bonos · clientas antiguas.' }
+];
+const enTemp = t => { const m = HOY.getMonth() + 1, d = HOY.getDate(), v = m * 100 + d, a = t.d[0] * 100 + t.d[1], b = t.d[2] * 100 + t.d[3]; return a <= b ? v >= a && v <= b : v >= a || v <= b };
+let tempSel = (TEMPS.find(enTemp) || TEMPS[0]).id;
+function pintaAnio() {
+  $('#anio').innerHTML = TEMPS.map(t => { const act = enTemp(t); return `<button class="temp${act ? ' activa' : ''}" data-temp="${t.id}" aria-pressed="${tempSel === t.id}" style="${tempSel === t.id && !act ? 'border-color:var(--oro-viejo)' : ''}"><span class="em">${t.em}</span><b>${t.t}</b><span>${t.f}</span>${act ? '<span class="chip oro">En marcha</span>' : ''}</button>` }).join('');
+  const t = TEMPS.find(x => x.id === tempSel);
+  $('#campDet').innerHTML = `<div class="cab-t"><span style="font-size:28px">${t.em}</span><div><div class="versal">${t.f}</div><h2>${t.t}</h2></div><span class="der">${enTemp(t) ? '<span class="chip oro">En marcha</span>' : '<span class="chip">Preparada</span>'}</span></div>
+    <div class="piezas">
+      <div class="pieza"><div class="cab-t">${ico('web', 18)} Tu web</div><p>${esc(t.web)}</p></div>
+      <div class="pieza"><div class="cab-t"><svg width="18" height="18" style="color:var(--wa)"><use href="#i-wa"/></svg> Mensaje a tus clientas</div><p>${esc(t.wa)}</p></div>
+      <div class="pieza"><div class="cab-t">${ico('redes', 18)} Publicaciones</div><p>${esc(t.post)}</p></div>
+      <div class="pieza"><div class="cab-t">${ico('mk', 18)} Anuncio</div><p>${esc(t.ad)}</p></div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" data-copia-wa>${ico('copy')}Copiar mensaje</button>${enTemp(t) ? '' : '<button class="btn oro" data-aviso="Demo: quedaría programada para que se encienda sola en su fecha.">Programar</button>'}</div>
+    ${t.id === 'navidad' ? '<div class="mini" style="margin-top:10px">Tu web ya cambia sola: el 7 de enero se quita la Navidad y la oferta sin que hagas nada.</div>' : ''}`;
+}
+$('#anio').addEventListener('click', e => { const b = e.target.closest('[data-temp]'); if (b) { tempSel = b.dataset.temp; pintaAnio() } });
+$('#campDet').addEventListener('click', e => { if (e.target.closest('[data-copia-wa]')) copiar(TEMPS.find(x => x.id === tempSel).wa, 'Mensaje copiado') });
+
+/* promoción */
+const PTRAT = [['madero', 'Maderoterapia · bono 5 sesiones', 379], ['limpieza', 'Limpieza facial profunda', 50], ['lifting', 'Lifting facial sin cirugía', 85], ['drenante', 'Plan drenante y moldeador', 300], ['m-piedras', 'Masaje con piedras calientes', 60], ['gbe', 'Glow Body Experience', 50]];
+$('#pTrat').innerHTML = PTRAT.map(([k, t, p]) => `<option value="${k}" data-p="${p}">${t}</option>`).join('');
+$('#pTrat').value = 'limpieza';
+$('#pFin').value = (() => { const d = diasA(30); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` })();
+function pintaPromo() {
+  const o = $('#pTrat').selectedOptions[0], nombre = o.textContent, pr = +$('#pPrecio').value || 0, base = +o.dataset.p;
+  const fin = $('#pFin').value ? new Date($('#pFin').value + 'T12:00') : null;
+  const para = $('#pPara').value, frase = $('#pFrase').value.trim();
+  $('#promoPrev').innerHTML = `<span class="versal">${esc(frase || 'Promoción')}</span><h3>${esc(nombre)}</h3><div class="precio dorado">${pr} €</div><div class="hasta">${fin ? 'Hasta el ' + fmt(fin, { day: 'numeric', month: 'long' }) : ''}${para === 'nuevas' ? ' · Para tu primera vez' : ''}</div><span class="pill">Lo quiero · WhatsApp</span>${pr > base ? '<div class="mini" style="margin-top:10px;color:var(--aviso)">Ojo: es más caro que en tu carta (' + base + ' €).</div>' : ''}`;
+  $('#pParaTx').textContent = { nuevas: 'quien te escriba', todas: 'todas tus clientas (con permiso)', dormidas: 'las que no vienen hace más de 2 meses' }[para];
+  const n = { nuevas: 'quien escriba', todas: CLI.filter(c => c.perm.com).length + ' clientas', dormidas: CLI.filter(c => c.perm.com && c.ult !== null && c.ult < -60).length + ' clientas' }[para];
+  $('#pMsg').textContent = `${para === 'dormidas' ? '¡Hola! Hace tiempo que no te veo y te echo de menos 🤍 ' : '¡Hola, guapa! ✨ '}${frase ? frase + ': ' : ''}${nombre.toLowerCase()} a ${pr} €${fin ? ' hasta el ' + fmt(fin, { day: 'numeric', month: 'long' }) : ''}. ¿Te guardo un hueco?\n\n(Se prepara uno a uno para ${n}, y lo mandas tú. Las que no aceptaron promociones no lo reciben.)`;
+}
+['pTrat', 'pPrecio', 'pFin', 'pPara', 'pFrase'].forEach(id => $('#' + id).addEventListener('input', pintaPromo));
+$('#pCopiar').addEventListener('click', () => copiar($('#pMsg').textContent.split('\n\n(')[0], 'Mensaje copiado'));
+
+/* calculadora de anuncios (rango del plan de captación: 8–35 € por conversación) */
+function pintaAnuncio() {
+  const dia = +$('#aDia').value, dias = +$('#aDias').value, km = +$('#aKm').value, tot = dia * dias;
+  $('#aDiaO').textContent = dia + ' €'; $('#aDiasO').textContent = dias; $('#aKmO').textContent = km + ' km';
+  $('#aZona').textContent = km <= 15 ? 'El Ejido, Almerimar, Santa María del Águila y Balerma.' : km <= 30 ? 'El Ejido, Roquetas, Vícar, La Mojonera, Berja, Dalías y Adra.' : km <= 45 ? 'Todo el Poniente y Almería capital.' : 'Poniente, Almería capital y costa de Granada (Albuñol, Castell de Ferro).';
+  const lo = Math.round(tot / 20), hi = Math.round(tot / 12);
+  const c = n => Math.round(n * .38 * .8);
+  $('#aCalc').innerHTML = `<div><small>Inviertes</small><b>${tot} €</b></div><div><small>Conversaciones</small><b>${lo}–${hi}</b></div><div><small>Vendrían</small><b>${c(lo)}–${c(hi)}</b></div><div><small>Cada clienta te cuesta</small><b>${c(hi) ? Math.round(tot / c(hi)) : '—'}–${c(lo) ? Math.round(tot / c(lo)) : '—'} €</b></div>`;
+}
+['aDia', 'aDias', 'aKm'].forEach(id => $('#' + id).addEventListener('input', pintaAnuncio));
+
+/* =========================================================
+   RESEÑAS (ejemplos inventados)
+   ========================================================= */
+const RES = [
+  { id: 1, n: 'Clienta de ejemplo A', e: 5, h: 'hace 2 días', t: 'Johanna es un amor. Me hice la limpieza facial y salí con la piel increíble. El sitio es precioso y te tratan como en casa.', resp: null,
+    prop: '¡Muchas gracias por tus palabras! 🤍 Me alegra muchísimo que salieras tan contenta con tu limpieza facial. Aquí tienes tu casa siempre que quieras. ¡Un abrazo!\nJohanna' },
+  { id: 2, n: 'Clienta de ejemplo B', e: 5, h: 'hace 5 días', t: 'Llevo 3 sesiones del plan de maderoterapia y estoy encantada. Me mide cada vez y lo explica todo con mucha paciencia.', resp: null,
+    prop: '¡Gracias de corazón! ✨ Es un gusto acompañarte en tu plan. Seguimos juntas en las próximas sesiones. ¡Te espero!\nJohanna' },
+  { id: 3, n: 'Clienta de ejemplo C', e: 4, h: 'hace 1 semana', t: 'Muy buen trato y el masaje genial. Le pongo 4 porque me costó aparcar.', resp: null,
+    prop: '¡Gracias por venir y por tu reseña! 😊 Qué bien que disfrutaras del masaje. Lo del aparcamiento te entiendo: en el Paseo de las Lomas suele haber sitio en las calles de detrás. ¡Te espero pronto!\nJohanna' },
+  { id: 4, n: 'Clienta de ejemplo D', e: 5, h: 'hace 3 semanas', t: 'Me regalaron el bono y fue una maravilla. Repetiré seguro.', resp: '¡Qué ilusión leerte! 🎁 Gracias por confiar en mí. ¡Te espero para la próxima!\nJohanna' }
+];
+const PROHIBIDAS = [/\bcm\b|cent[ií]metro|kilo|\bkg\b/i, /m[eé]dic|diagn[oó]stic|enfermedad|embaraz/i, /descuento|regalo a cambio|gratis si/i];
+function revisa(t) {
+  return [
+    [!PROHIBIDAS[0].test(t), 'Sin promesas de medidas'],
+    [!PROHIBIDAS[1].test(t), 'Sin temas de salud'],
+    [!PROHIBIDAS[2].test(t), 'Sin regalos a cambio'],
+    [/johanna/i.test(t), 'Firmada por ti'],
+    [t.length < 600, 'Corta']
+  ];
+}
+let filtroRes = 'pend';
+function pintaRes() {
+  const sin = RES.filter(r => !r.resp).length;
+  $('#filtrosRes').innerHTML = [['pend', 'Sin contestar', sin], ['todas', 'Todas', RES.length]].map(([k, t, n]) => `<button data-fr="${k}" class="${filtroRes === k ? 'on' : ''}">${t}<span class="n">${n}</span></button>`).join('');
+  const L = RES.filter(r => filtroRes === 'todas' || !r.resp);
+  $('#listaRes').innerHTML = L.map(r => `<article class="resena"><div class="cab-r"><span class="ini b">${r.n.slice(-1)}</span><div><b>${esc(r.n)}</b><div class="estrellas" aria-label="${r.e} estrellas">${'★'.repeat(r.e)}<span style="color:#4a3a2c">${'★'.repeat(5 - r.e)}</span></div></div><span class="der mini">${r.h}</span></div><p>${esc(r.t)}</p>
+    ${r.resp ? `<div class="resp"><span class="versal" style="display:block;margin-bottom:4px">Tu respuesta</span>${esc(r.resp)}</div>` : `<div class="resp"><span class="versal" style="display:flex;gap:6px;align-items:center;margin-bottom:4px">${ico('ia', 12)} Respuesta propuesta</span><textarea data-rt="${r.id}" aria-label="Respuesta">${esc(r.prop)}</textarea></div><div class="revision" data-rv="${r.id}"></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn oro peq" data-rcop="${r.id}">${ico('copy')}Copiar para Google</button><button class="btn peq" data-rpub="${r.id}">Ya la he publicado</button></div>`}</article>`).join('') || '<p class="suave">¡Todas contestadas! 🎉</p>';
+  $$('[data-rt]').forEach(t => { const f = () => pintaRev(t.dataset.rt, t.value); t.addEventListener('input', f); f() });
+  const total = 37, nuevas = 18;
+  $('#numRes').textContent = `${total} reseñas en Google (ejemplo)`;
+  $('#objBar').style.width = '0'; requestAnimationFrame(() => setTimeout(() => $('#objBar').style.width = nuevas / 50 * 100 + '%', 60));
+  $('#objTx').textContent = `${nuevas} de 50 · faltan ${50 - nuevas} en ${90 - 34} días`;
+  SECC[6].n = sin; pintaNav();
+}
+function pintaRev(id, t) {
+  const ok = revisa(t), el = $(`[data-rv="${id}"]`); if (!el) return;
+  el.innerHTML = ok.map(([b, x]) => `<span class="chip ${b ? 'bien' : 'alerta'}">${b ? '✓' : '!'} ${x}</span>`).join('');
+  const bien = ok.slice(0, 3).every(x => x[0]); [`[data-rpub="${id}"]`, `[data-rcop="${id}"]`].forEach(s => { const b = $(s); if (b) b.disabled = !bien });
+}
+$('#filtrosRes').addEventListener('click', e => { const b = e.target.closest('[data-fr]'); if (b) { filtroRes = b.dataset.fr; pintaRes() } });
+$('#listaRes').addEventListener('click', e => {
+  const p = e.target.closest('[data-rpub]'), c = e.target.closest('[data-rcop]');
+  if (c) copiar($(`[data-rt="${c.dataset.rcop}"]`).value, 'Copiado: pégalo en tu ficha de Google');
+  if (p) {
+    const r = RES.find(x => x.id === +p.dataset.rpub); const t = $(`[data-rt="${r.id}"]`).value.trim();
+    if (!confirm('¿Ya has pegado esta respuesta en Google?\n\n' + t)) return;
+    r.resp = t; pintaRes(); pintaHoy(); aviso('Apuntada como contestada');
+  }
+});
+/* QR decorativo (no lleva a ningún sitio en la demo) */
+(function qr() {
+  const s = $('#qrRes'); let r = 7; const sq = (x, y, w, f) => `<rect x="${x}" y="${y}" width="${w}" height="${w}" fill="${f}"/>`;
+  let o = '';
+  const ojo = (x, y) => sq(x, y, 7, '#111') + sq(x + 1, y + 1, 5, '#fff') + sq(x + 2, y + 2, 3, '#111');
+  for (let y = 0; y < 29; y++) for (let x = 0; x < 29; x++) { if ((x < 8 && y < 8) || (x > 20 && y < 8) || (x < 8 && y > 20)) continue; r = (r * 1103515245 + 12345) & 0x7fffffff; if (r % 100 < 47) o += sq(x, y, 1, '#111') }
+  s.innerHTML = o + ojo(0, 0) + ojo(22, 0) + ojo(0, 22);
+})();
+
+/* =========================================================
+   ARRANQUE
+   ========================================================= */
+ENTRA.hoy = pintaHoy;
+ENTRA.clientas = pintaCli;
+ENTRA.captacion = pintaCaptacion;
+ENTRA.redes = () => { pintaSemana(); pintaVideos(); pintaIdeas() };
+ENTRA['m-auto'] = pintaAutos;
+ENTRA.campanas = () => { pintaAnio(); pintaPromo(); pintaAnuncio() };
+ENTRA.resenas = pintaRes;
+pintaTono(); pintaAutos();
+pintaHoy();
+ir((location.hash || '#hoy').slice(1), true);
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h && h !== actual) ir(h, true) });
+})();
+</script>
+</body>
+</html>

@@ -718,6 +718,16 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
 @media(min-width:1024px){.hero-foto .acebo{left:calc(50% - 310px);right:auto;top:90px;bottom:auto;width:140px;transform:rotate(-24deg)}}
 .t-navidad .hero-txt .versal{color:#E8C98A}
 
+/* pestañas Web | Trastienda (demo) */
+:root{--pest:38px;--cab:calc(60px + var(--pest))}
+@media(min-width:1024px){:root{--cab:calc(76px + var(--pest))}}
+#cab .envoltura{height:calc(100% - var(--pest))}
+.pest-demo{height:var(--pest);display:flex;justify-content:center;align-items:flex-end;gap:4px;background:#0e0907;border-bottom:1px solid rgba(217,184,119,.22);padding:0 10px}
+.pest-demo a{position:relative;display:flex;align-items:center;height:30px;padding:0 22px;border-radius:10px 10px 0 0;font:600 12.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--texto-2);transition:color .2s,background .2s}
+.pest-demo a:hover{color:var(--texto);background:rgba(217,184,119,.07)}
+.pest-demo a[aria-current]{color:var(--oro);background:rgba(217,184,119,.12)}
+.pest-demo a[aria-current]::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:2px;border-radius:2px;background:var(--oro)}
+
 </style>
 </head>
 <body>
@@ -747,6 +757,7 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
 
 <!-- 1 · CABECERA -->
 <header id="cab">
+  <div class="pest-demo" role="navigation" aria-label="Cambiar de vista"><a href="#inicio" aria-current="page">Web</a><a href="trastienda/index.html">Trastienda</a></div>
   <div class="envoltura">
     <a class="logo" href="#inicio" aria-label="Glow Biosthetic, inicio"><img src="media/glow-biosthetic-dorado.png" alt="Glow Biosthetic" width="68" height="42"></a>
     <nav aria-label="Principal">
