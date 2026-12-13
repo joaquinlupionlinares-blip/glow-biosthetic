@@ -745,21 +745,6 @@ body:not(.zona-sel) #selPill.on{opacity:0;transform:translateY(16px);pointer-eve
 <div id="halo" aria-hidden="true"></div>
 <div id="motas" aria-hidden="true"></div>
 
-<!-- 0 · PUERTA -->
-<div id="puerta" role="dialog" aria-modal="true" aria-label="Bienvenida a Glow">
-  <div class="hoja izq"></div><div class="hoja der"></div><div class="junta"></div>
-  <canvas class="polvo" data-n="24"></canvas>
-  <div class="guirnalda" data-hebras="1" data-caida="55" data-bolas="3"></div>
-  <div class="puerta-c">
-    <img src="media/glow-biosthetic-dorado.png" alt="Glow Biosthetic" width="900" height="560">
-    <p class="versal sube" style="transition-delay:.9s" data-navidad="Felices fiestas · El&nbsp;Ejido">Estética facial y corporal · El&nbsp;Ejido</p>
-    <h2 class="sube" style="transition-delay:1.02s">Bienvenida a <em class="dorado visto">Glow</em></h2>
-    <p class="t sube" style="transition-delay:1.14s">Ponte cómoda, que empezamos.</p>
-    <button class="btn oro sube" id="entrar" style="transition-delay:1.26s">Entrar</button>
-    <p class="nota sube" style="transition-delay:1.4s">♪ Con música suave · puedes quitarla en la esquina</p>
-  </div>
-</div>
-
 <!-- 1 · CABECERA -->
 <header id="cab">
   <div class="envoltura">
@@ -1476,27 +1461,13 @@ document.addEventListener('visibilitychange', () => {
   else if (reanudar) { reanudar = false; suena() }
 });
 
-/* ---------- puerta ---------- */
-const puerta = $('#puerta'), barra = $('#barra'), flot = $('#flotantes');
-function abrir() {
-  if (!quitada()) { audio.src = `media/musica-${pista}.mp3`; suena() }
-  ss.set('glowPuerta', '1'); ls.set('glowVisto', '1');
-  puerta.classList.add('abre'); document.body.classList.remove('bloq');
-  setTimeout(() => { const g = G('#inicio'); g && g.encender() }, RM ? 0 : 500);
-  setTimeout(() => { puerta.remove(); barra.classList.add('on'); flot.classList.remove('baja'); if (sonando) globo('Toca aquí para quitar la música') }, RM ? 300 : 1300);
-}
-const entraDirecto = location.hash.length > 1 && !!document.getElementById(location.hash.slice(1));
-if (ss.get('glowPuerta') || ls.get('glowVisto') || entraDirecto) {
-  puerta.remove(); barra.classList.add('on'); setTimeout(() => { const g = G('#inicio'); g && g.encender() }, 200);
-  if (!quitada()) suena();
-}
-else {
-  document.body.classList.add('bloq'); flot.classList.add('baja');
-  requestAnimationFrame(() => setTimeout(() => { puerta.classList.add('lista'); const g = G('#puerta'); g && g.encender() }, 60));
-  $('#entrar').addEventListener('click', abrir);
-  addEventListener('keydown', function k(e) { if (!document.body.contains(puerta) || puerta.classList.contains('abre')) return removeEventListener('keydown', k); if (e.key === 'Enter' || e.key === 'Escape') { e.preventDefault(); abrir() } });
-  setTimeout(() => $('#entrar').focus({ preventScroll: true }), 1400);
-}
+/* ---------- entrada directa ---------- */
+const puerta = null, barra = $('#barra'), flot = $('#flotantes');
+barra.classList.add('on');
+setTimeout(() => { const g = G('#inicio'); g && g.encender() }, RM ? 0 : 300);
+/* la primera vez que suena, se avisa de dónde quitarla */
+audio.addEventListener('playing', function av() { audio.removeEventListener('playing', av); if (!ss.get('glowAvisoMus')) { ss.set('glowAvisoMus', '1'); setTimeout(() => globo('Toca aquí para quitar la música'), 600) } });
+if (!quitada()) suena();
 
 /* ---------- cabecera y menú ---------- */
 const cab = $('#cab'); let yAnt = scrollY;
